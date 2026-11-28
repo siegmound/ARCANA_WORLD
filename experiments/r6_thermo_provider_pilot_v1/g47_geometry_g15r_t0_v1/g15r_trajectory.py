@@ -52,7 +52,7 @@ def compare_checkpoints(left,right,limit):
   with np.load(left/filename) as x,np.load(right/filename) as y:
    p.need(set(x.files)==set(y.files),'RESTART_FIELD_INVENTORY')
    for key in x.files:
-    p.need(x[key].shape==y[key].shape,'RESTART_SHAPE');fields[filename+':'+key]=float(np.linalg.norm(x[key]-y[key])/max(np.linalg.norm(x[key]),1.))
+    p.need(x[key].shape==y[key].shape,'RESTART_SHAPE');fields[filename+':'+key]=a.g30.rel(y[key],x[key])
  z=g11.g4.unseal(left/'geometry.json');w=g11.g4.unseal(right/'geometry.json');distance=g11.distance(z,w)
  return {'screen_pass':bool(max(fields.values())<=limit and distance<=1e-5),'fields_relative':fields,'position_m':distance,'limit':limit,'clock_years':lm['elapsed_years']}
 

@@ -56,3 +56,10 @@ def test_ten_decisions_remain_unassigned():
  rows=program.read(P/'g46_constrained_gauge_v1/mantle_T0_decision_matrix.json')['rows']
  assert len(rows)==10 and all(r['author_choice'] is None and r['assigned_value'] is None for r in rows)
  assert program.SCOPE['WORLD_HISTORY_advance_years']==0
+
+
+def test_small_velocity_difference_is_relative_not_unit_floor():
+ import numpy as np
+ reference=np.array([1e-12,2e-12])
+ assert adapter.g30.rel(reference*1.01,reference)>1e-3
+ assert adapter.g30.rel(reference,reference)==0.
