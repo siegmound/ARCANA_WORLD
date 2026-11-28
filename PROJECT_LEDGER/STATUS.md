@@ -1,3 +1,9 @@
+# CURRENT ADDENDUM — 2026-11-29
+
+P1 family selection: **SOURCE_CALIBRATED_ORIGINAL_ARCANA — CONFIRMED BY AUTHOR**. Earth benchmarks independent; all numerical parameters and materials remain unassigned. P2/P3 not selected. No new execution or promotion. [Selection and next campaign proposal](../docs/arcana/R6_P1B_AUTHOR_SELECTION_AND_T0_REFERENCE_HANDOFF_20261129.md). Historical closure below remains unchanged; its statement that all choices were null describes the sealed G47 campaign, not this subsequent author decision.
+
+---
+
 # CURRENT — 2026-11-29 — G47 BLOCKED / G15-R162yr PASS / T0 ready
 
 Campagne scientifiche concluse e sigillate, nessun solve in corso. FAIR diretto; baseline20e8dd90, branch r6/g36r2-fair-repair-20261127, codice scientifico12827b21af294a5dd0891a4595da277a6f026a4c. Pubblicazione LFS completa e nuovo download remoto verificati integralmente; ricevuta finale g47_fair_receipt_v1.json.
