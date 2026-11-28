@@ -63,3 +63,27 @@ def test_small_velocity_difference_is_relative_not_unit_floor():
  reference=np.array([1e-12,2e-12])
  assert adapter.g30.rel(reference*1.01,reference)>1e-3
  assert adapter.g30.rel(reference,reference)==0.
+
+
+def checkpoint_fixture(folder,velocity=1e-12,residual=1.):
+ import numpy as np
+ folder.mkdir()
+ program.write(folder/'MANIFEST.json',{'elapsed_years':1.})
+ program.write(folder/'geometry.json',adapter.g4.seal({'radius_m':1.,'canonical_unit_xyz':[[1.,0.,0.]]}))
+ np.savez(folder/'thermal.npz',energy=np.array([100.]))
+ np.savez(folder/'mechanical.npz',velocity=np.array([velocity]),free_residual=np.array([residual]),A_pre=np.array([1000.]),A_post=np.array([1000.]),b_pre=np.array([100.]),b_post=np.array([100.]))
+ return folder
+
+
+def test_independent_provider_residual_noise_is_not_physical_field(tmp_path):
+ import g15r_trajectory as controller
+ left=checkpoint_fixture(tmp_path/'left');right=checkpoint_fixture(tmp_path/'right',residual=1.1)
+ r=controller.compare_checkpoints(left,right,1e-10)
+ assert r['screen_pass'] and r['all_numeric_diagnostics_relative']['mechanical.npz:free_residual']>.01
+ assert not controller.compare_checkpoints(left,right,1e-12,scope='same_provider_restart')['screen_pass']
+
+
+def test_checkpoint_comparison_rejects_small_velocity_relative_error(tmp_path):
+ import g15r_trajectory as controller
+ left=checkpoint_fixture(tmp_path/'left');right=checkpoint_fixture(tmp_path/'right',velocity=1.01e-12)
+ assert not controller.compare_checkpoints(left,right,1e-10)['screen_pass']

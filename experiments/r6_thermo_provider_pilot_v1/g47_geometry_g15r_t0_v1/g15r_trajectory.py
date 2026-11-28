@@ -6,8 +6,10 @@ sys.path.insert(0,str(Path(__file__).parents[1]));import arcana_g47_program as p
 sys.path.insert(0,str(p.CODE));import g15r_adapter as a
 from g15r_adapter import g15,g11,g14,g8,g7
 ROOT=p.ROOTS['B'];DETAIL_PIN='c17306a2050fdf004ef6eb92db7f88d2208244f917d2e28b96f05bfd3e72cf8c'
+SUPPLEMENT_PINS={'checkpoint_adjudication_contract.json': '8c4b4d42fef92a6f0eb32b5171c46a11d54c0d28cc153593ed9f5a205cdb6c8c', 'parallel_branches_contract.json': '0656daa820d35ff9b50aa94f352a909789533bda552c1744e86444727f7812ad'}
 
 def gates():
+ for name,pin in SUPPLEMENT_PINS.items():p.need(p.sha(p.CODE/name)==pin and p.sha(ROOT/name)==pin,'FROZEN_SUPPLEMENT_DRIFT:'+name)
  p.check('B');p.need(p.sha(p.CODE/'g15r_trajectory_details_contract.json')==DETAIL_PIN and p.sha(ROOT/'g15r_trajectory_details_contract.json')==DETAIL_PIN,'TRAJECTORY_CONTRACT_DRIFT');p.need(p.read(ROOT/'T0_GATE.json')['screen_pass'] and p.read(ROOT/'ADAPTER_NEGATIVE_GATE.json')['screen_pass'],'T0_AND_NEGATIVES_REQUIRED')
 
 def configure(provider):

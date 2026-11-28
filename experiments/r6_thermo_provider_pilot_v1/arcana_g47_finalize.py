@@ -43,7 +43,7 @@ def prepare(attempt):
  for lane in p.ROOTS:p.check(lane)
  a=p.read(p.ROOTS['A']/'GEOMETRY_REPORT.json');b=p.read(p.ROOTS['B']/('TRAJECTORY_REPORT_'+attempt+'.json'));c=p.read(p.ROOTS['C']/'REPORT.json')
  p.need(p.read(p.ROOTS['A']/'GEOMETRY_NEGATIVES_NEW01/REPORT.json')['screen_pass'],'GEOMETRY_NEGATIVES');p.need(p.read(p.ROOTS['B']/('REGIONAL_AUDIT_'+attempt+'.json'))['screen_pass'],'REGIONAL_AUDIT')
- tests=(p.ROOTS['C']/'FOCUSED_TESTS.stdout').read_text();p.need('23 passed' in tests and 'failed' not in tests.lower(),'FOCUSED_TESTS')
+ tests=(p.ROOTS['C']/'FOCUSED_TESTS.stdout').read_text();p.need('26 passed' in tests and 'failed' not in tests.lower(),'FOCUSED_TESTS')
  guard=guards()
  for lane,root in p.ROOTS.items():
   p.write(root/'FINAL_GUARDS.json',guard);p.write(root/'HARDWARE_AFTER.json',p.previous.prior.old.g44.host())
@@ -54,7 +54,7 @@ def prepare(attempt):
    for path in paths:
     if 'g47' not in path.lower():continue
     raw=subprocess.check_output(['git','show',rev+':'+path]);target=dest/rev/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
-  report={'lane':lane,'status':{'A':a['status'],'B':b['status'],'C':c['status']}[lane],'completed_authorized_campaign':True,'all_three_scientific_gates_pass':False,'code_commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'geometry_native_cases':1,'regional_native_solves':b['native_regional_solves'],'accepted_regional_experimental_years':b['accepted_regional_experimental_years'],'G47_restart_variant_qualified':False,'G46_restart_scope_carried_unchanged':True,'original_tolerances_unchanged':True,'focused_tests_passed':23,'failure_preservation':'all preliminary failures, failed trials and raw data retained; later adjudications separate','delivery':'full independent inventories and LFS archive; publication receipt outside sealed roots',**p.SCOPE}
+  report={'lane':lane,'status':{'A':a['status'],'B':b['status'],'C':c['status']}[lane],'completed_authorized_campaign':True,'all_three_scientific_gates_pass':False,'code_commit':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'geometry_native_cases':1,'regional_native_solves':b['native_regional_solves'],'accepted_regional_experimental_years':b['accepted_regional_experimental_years'],'G47_restart_variant_qualified':False,'G46_restart_scope_carried_unchanged':True,'original_tolerances_unchanged':True,'focused_tests_passed':26,'failure_preservation':'all preliminary failures, failed trials and raw data retained; later adjudications separate','delivery':'full independent inventories and LFS archive; publication receipt outside sealed roots',**p.SCOPE}
   p.write(root/'CAMPAIGN_CLOSURE_REPORT.json',report)
  print('G47_THREE_LANES_PREPARED',flush=True)
 
@@ -71,4 +71,4 @@ def seal():
     files[rel]=cache[key]
   p.write(root/'MANIFEST.json',{'status':report['status'],'files':files,'symlink_targets':links,'closure_report_sha256':p.sha(root/'CAMPAIGN_CLOSURE_REPORT.json'),**p.SCOPE});print('SEALED',lane,p.sha(root/'MANIFEST.json'),len(files),flush=True)
 if __name__=='__main__':
- ap=argparse.ArgumentParser();ap.add_argument('action',choices=['prepare','seal']);ap.add_argument('--attempt',default='NEW02');x=ap.parse_args();prepare(x.attempt) if x.action=='prepare' else seal()
+ ap=argparse.ArgumentParser();ap.add_argument('action',choices=['prepare','seal']);ap.add_argument('--attempt',default='NEW03');x=ap.parse_args();prepare(x.attempt) if x.action=='prepare' else seal()
