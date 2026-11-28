@@ -17,3 +17,6 @@ G47 ongoing roots: R6_G47_GEOMETRY_COMPATIBILITY_20261128_NEW01/GEOMETRY_REPORT.
 
 
 New retained adjudications: B/TRUE_RELATIVE_CHECKPOINT_ADJUDICATION_INITIAL.json (original broad diagnostic rejection), TRUE_RELATIVE_PHYSICAL_FIELDS_ADJUDICATION.json (original physical gate PASS), NEW02_COORDINATOR_PAUSED_FOR_CHECKER_ADJUDICATION.json. C/FOCUSED_TESTS_NEW02.stdout:26PASS. A/MAP_JACOBIAN_NEW01:292actual Q4 maps positive at declared3/5/7volume quadratures, reflected-map negative rejected; sampled-only scope.
+
+
+Live G15-R: R6_G15R_CORRECTED_REGIONAL_20261128_NEW01/TRAJECTORY_DRIVER_NEW03.stdout, TRAJECTORY_NEW03, SAME_STATE_PARITY_NEW03, NATIVE_SOLVE_LEDGER; milestone2yr/50completed, nextstage54reserved. ALL_PRE_POST_T0_PARITY_ADJUDICATION.json:532assemblies,maxA/b0. COORDINATOR_MODULE_PROVENANCE distinguishes loaded scripts from per-job Git HEAD. C/FOCUSED_TESTS_NEW03.stdout26PASS; PORTABLE_ARCHIVE_FIXTURE_NEW01 PASS. Final independent validation/archive not yet claimed.

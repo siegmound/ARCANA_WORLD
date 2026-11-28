@@ -18,3 +18,6 @@ G47 gate update: nested Q1 mechanical boundary prerequisite FAIL; curved compati
 
 
 G15-R compute schedule amendment before NEW03: independent coarse/half chains on52/53 band,54/55 CSR; coordinators60/61;32GiB reserved maximum native PSS. Same-state CSR solve reused only when all7native input files match exact bytes, with full iteration/final parity still evaluated; otherwise fresh solve. No change to scientific method, native288 cap,162yr cap or tolerances.
+
+
+G15-R corrected-region milestone2yr accepted; proceed independently through original macro schedule to162maximum under288calls, then true same-provider checkpoint restart gate. G47 remains math-prerequisite BLOCKED, pressure/raw-rank unchanged; T0 author packs ready independently. Full world history remains the target; synthetic/regional qualification is not physical global admission.

@@ -1589,3 +1589,6 @@ Full handoff read. Program2cafffa6, geometry8a97043d, G15-Rb892962c, decision-pa
 
 
 2026-11-28 — G15-R checkpoint checker adjudication: unit-floor norm corrected; independent-provider raw free_residual percent difference is diagnostic, not physical G7 field parity. Actual half-state physical/matrix parity<=5.661e-14. Own NEW02 coordinator pidfd-paused before acceptance, children continue unchanged; reuse qualified first-macro trials in NEW03. New supplements freeze exact-input same-state CSR reuse and disjoint coarse/half chains52..55; original numeric criteria unchanged. 26 focused tests PASS.
+
+
+2026-11-28 — G15-R NEW03 accepts2regional experimental years after matched halving/doubled-resolution, physical parity and native assembly checks.50native completed at gate, next10yr interval running. Corrected T0 all532pre/post/final A,b equal; earlier overly broad file glob parser failure preserved/corrected.26tests PASS. Portable archive fixture retains directory aliases without inventoring duplicate files. Final pipeline waits; no global/canonical advancement.
