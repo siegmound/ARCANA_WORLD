@@ -1,0 +1,58 @@
+{
+  "budgets": {
+    "compile_jobs": 1,
+    "host_reserve": "max64GiB,25%initialMemAvailable",
+    "job_swap_MiB": 64,
+    "max_ranks": 8,
+    "sample_s": 0.5,
+    "sampled_PSS_GiB": 16,
+    "timeout_s": 600
+  },
+  "candidates": [
+    {
+      "definition": "root polynomial map degree<=2; child geometry strict parent restriction; actual Cartesian Q2 rigid reproduction; enforce same native mechanical no-normal meaning, do not substitute radial normals in flux",
+      "expected_tradeoff": "exact nested trace and coordinate strain possible; nonspherical polynomial boundary may preclude three tangent rotations; reject at boundary/kernel gate before solves",
+      "id": "NESTED_SUBPARAMETRIC"
+    },
+    {
+      "definition": "evaluate requirements of exact spherical geometry with velocity pullback/enrichment and a consistent variational no-normal treatment; do not claim old Cartesian Q2 provider supports this",
+      "execution_gate": "only instantiate if actual native FE/operator candidate is justified; otherwise DESIGN_BLOCKED, not surrogate PASS",
+      "id": "COMPATIBLE_CURVED_SPACE_DESIGN"
+    }
+  ],
+  "first_stage": "native Q4/Q2 paired coarse/subface/fine geometry, trace H and oriented measure audit on L1+1,1rank; reuse G46 operator data",
+  "id": "G47_A_GEOMETRY_FIRST_V1",
+  "max_candidate_branches": 2,
+  "max_static_native_cases": 24,
+  "negative_gates": [
+    "wrong_subface_permutation",
+    "reversed_normal",
+    "missing_face",
+    "duplicate_face",
+    "changed_geometry",
+    "stale_ghost",
+    "wrong_H",
+    "wrong_C_or_affine_lift"
+  ],
+  "preserve_G46_gates": true,
+  "stage_extension": "A2 exact/declared non-null operator, pressure and compatibility prerequisites first; only after PASS1/4/8/2rank and L2/L3 original regression matrix",
+  "synthetic_positive_time_authorized": false,
+  "tolerances": {
+    "CBF_native_or_declared_oracle": 1e-10,
+    "H_C_lift": 1e-12,
+    "datum_projected": 0.005,
+    "divergence_null_relative": 1e-10,
+    "force_moment_work": 0.0001,
+    "forcing_compatibility": 1e-10,
+    "full_saddle_action": 1e-10,
+    "geometry_pair_scaled": 1e-10,
+    "native_nonlinear": 1e-06,
+    "operator_null_relative": 1e-10,
+    "oriented_internal_flux_scaled": 1e-10,
+    "positive_Jacobians": true,
+    "raw_rank_velocity": 0.0001,
+    "strain_null_relative": 1e-12,
+    "trace_restriction": 1e-12
+  },
+  "variant_restart": "UNQUALIFIED_NO_NEW_POSITIVE_TIME"
+}

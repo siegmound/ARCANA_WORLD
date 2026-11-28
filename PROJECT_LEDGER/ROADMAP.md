@@ -10,3 +10,5 @@
 6. D-024 minimo sottosistema fisicamente chiuso→Physical T1→WORLD_HISTORY210Ma→0ka, ultimi200ka inclusi. Risorse naturali/Deep, clima/acqua/erosione/suoli/biomi, flora/fauna e popolazioni/civiltà; HistoryStore causale con query e raffinamento regione-epoca-processo, lineage/convergenza/incertezza,12anchor/CHA-1/H0 e500000000000byte provvisori. Nessun gate universale di tutti gli engine.
 
 A_FULL_MANTLE_ADAPTIVE; D_024=D_025=ACTIVE; physical_T1=null; scientific_promotion=false; physical_acceptance=false; mantle_initial_state_admitted=false; mantle_provider_qualified=false; global_solve_authorized=false; WORLD_HISTORY_PRODUCTION_AUTHORIZED=false; material_assignments=M01_engine_executions=ARCANA_solves=additional_time_advance_years=0.
+
+G47/G15-R/T0 newly authorized2026-11-28: separate frozen contracts in g47_geometry_g15r_t0_v1. Geometry static only, conditional regional162yr/288solves after corrected T0 gate, T0 decision packs only. Disjoint A0..49, B60/61, offline62, compile63; previous G46 verdict unchanged. Fresh write-once roots per lane; preflight underway, no new solve result yet.

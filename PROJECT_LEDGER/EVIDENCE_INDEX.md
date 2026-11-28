@@ -9,3 +9,5 @@ G15_EXECUTABLE_CONTRACT/G15_CONTRACT_PREFLIGHT andT0_DECISION_MATRIX:design and 
 A_FULL_MANTLE_ADAPTIVE; D-024/D-025 ACTIVE; physical_T1=null; all scientific and production flags false; ARCANA_solves=material_assignments=M01_engine_executions=additional_time_advance_years=0.
 
 GitHub evidence published and fresh-clone download verified: branch `evidence/g46-20261128-new01`, commit `a7de1364637fb4f1de1f6cf0f61d753fcee0b735`; complete archive SHA256`c091fc6e6b1916fc97bcfda21a1ec4a676ac258b310dfcb56f8d72d90250c7f6`,438568344bytes. Final delivery receipt `experiments/r6_thermo_provider_pilot_v1/g46_fair_receipt_v1.json`.
+
+G47/G15-R/T0 newly authorized2026-11-28: separate frozen contracts in g47_geometry_g15r_t0_v1. Geometry static only, conditional regional162yr/288solves after corrected T0 gate, T0 decision packs only. Disjoint A0..49, B60/61, offline62, compile63; previous G46 verdict unchanged. Fresh write-once roots per lane; preflight underway, no new solve result yet.

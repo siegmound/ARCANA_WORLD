@@ -1,0 +1,57 @@
+{
+  "authority": "explicit author prompt: G47 synthetic geometry; G15-R adapter plus corrected T0 band/CSR and conditional max162yr trajectory; T0 decision packs only",
+  "baseline_commit": "20e8dd90af187c98847179274877f4a5902334e1",
+  "historical_SOURCE_and_runtime_readonly": true,
+  "id": "G47_THREE_INDEPENDENT_TRACKS_V1",
+  "parent_full_inventory_before_and_after": true,
+  "parents": {
+    "R6_G43_T0_MANTLE_HANDOFF_NEW01": "44bac8b010a6fbdcf31ba1bcb1ab4dd7cada7148d0f7960b4a8135a561d43a62",
+    "R6_G44_HPC_FULL_MANTLE_20261128_NEW01": "8ef9676aa03875ea09452286e82edb20f755ab785f7a4f6d2b11d746a0322422",
+    "R6_G45_DISTRIBUTED_AMR_CBF_20261128_NEW01": "440c7366c47519a87124f6b6ccaf43939ef63740b3b54a7791cba8e1d26e6074",
+    "R6_G46_CONSTRAINED_GAUGE_DATUM_NEW01": "0beac13818951c0d28c366d8bed6741b506e8e4d69190d2c9699e5d4135fa96f",
+    "R6_G46_DELIVERY_VALIDATION_NEW01": "095b24bd1de73d01f71db5185e9b01bbfdf0f17f5963a279f2071cb86a471e0e",
+    "R6_THERMO_G11_ADAPTIVE_PILOT_NEW01": "4308c734eeee3bcac48410b160ae4e2bec4dbde809ad2f327067f1bc4f02a09c",
+    "R6_THERMO_G12_JOINT_PROFILE_EXTENDED_NEW01": "38e77544e72253ea83c7b7260c83fccb54519288099f08a35dc4eaaeb1215059",
+    "R6_THERMO_G13_CN_MULTISCALE_NEW01": "db1da82d2845805f90557f7b9a1c18bb784fb2c200b9e7dc45ce8d190b4876ec",
+    "R6_THERMO_G14_ADAPTIVE_TRAJECTORY_NEW01": "cd1f3637b194107309af51e0658986eba3d976beb25b1bfec6004d941f5fbd4d",
+    "R6_THERMO_G15_MIDPOINT_COUPLING_NEW01": "5dc476169e04a2bc31f79addfb04ee8804209e677efa2ee4c4ce5de0edc7d619",
+    "R6_THERMO_G30_REGIONAL_METRIC_REGRESSION_NEW01": "3298f0b7ef41083068ada52e71d62a0238a96076372625cc8fa42dd210d7cee2",
+    "R6_THERMO_G31_CORRECTED_DIRECT_CSR_NEW01": "28ebbee110fa1e3e96f1842e7542deef6c26277cac9ee0ec535b3a267f9ee7fb",
+    "R6_THERMO_G4_CONTROLLED_TRANSPORT_NEW01": "9207eefd69425a013a32e117a8f515b40682a269a0cf5495b238a87898af3747",
+    "R6_THERMO_G5_COLUMN_HEAT_NEW01": "48fbfb6d452840c0086517d557acb6d1cc76850d500c4225aae007f75aeeec14"
+  },
+  "preserve_ALL_failed_outputs": true,
+  "resource_partition": {
+    "A_native_physical_cpus": [
+      0,
+      16,
+      32,
+      48,
+      1,
+      17,
+      33,
+      49
+    ],
+    "B_CSR_cpu": 61,
+    "B_band_cpu": 60,
+    "C_offline_cpu": 62,
+    "single_compile_cpu": 63,
+    "verify_allocation_before_runs": true
+  },
+  "scope": {
+    "ARCANA_global_solves": 0,
+    "D_024": "ACTIVE",
+    "D_025": "ACTIVE",
+    "M01_engine_executions": 0,
+    "WORLD_HISTORY_PRODUCTION_AUTHORIZED": false,
+    "WORLD_HISTORY_advance_years": 0,
+    "architecture": "A_FULL_MANTLE_ADAPTIVE",
+    "global_solve_authorized": false,
+    "mantle_initial_state_admitted": false,
+    "mantle_provider_qualified": false,
+    "material_assignments": 0,
+    "physical_T1": null,
+    "physical_acceptance": false,
+    "scientific_promotion": false
+  }
+}

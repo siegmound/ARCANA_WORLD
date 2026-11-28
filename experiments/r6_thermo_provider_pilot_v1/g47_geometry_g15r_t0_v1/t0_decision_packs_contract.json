@@ -1,0 +1,71 @@
+{
+  "M01_execution_authorized": false,
+  "all_author_choices_and_values_null": true,
+  "id": "G47_C_T0_DECISION_PACKS_V1",
+  "no_geological_or_spinup_run": true,
+  "packs": [
+    {
+      "decisions": [
+        "T0-01",
+        "T0-04",
+        "T0-02",
+        "T0-05"
+      ],
+      "id": "interior_EOS_composition_pressure"
+    },
+    {
+      "decisions": [
+        "T0-03",
+        "T0-06",
+        "T0-07",
+        "T0-08"
+      ],
+      "id": "thermal_rheology_heating_initialization"
+    },
+    {
+      "decisions": [
+        "T0-09",
+        "T0-10"
+      ],
+      "id": "interface_history_masks"
+    }
+  ],
+  "physical_assignments_authorized": false,
+  "requirements": [
+    "2-3coherent alternatives per dependent pack",
+    "primary scientific references with applicability and uncertainty",
+    "original ARCANA alternative not populated by invented constants",
+    "explicit coupled P,T,EOS/composition closure, not fictitious acyclic physical dependence",
+    "recommended coherent candidate for author decision only",
+    "schema contract for common frame/OneBar budgets/HistoryStore now; real physical transfer remains dependent"
+  ],
+  "source_budget": "retain cited primary sources metadata and reproducible extracts/DOI; copyright-compliant summaries only",
+  "world_history": {
+    "CHA_1_Ma": 66,
+    "H0": "sealed unchanged",
+    "anchors_ka": [
+      200,
+      125,
+      120,
+      20,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      5,
+      0
+    ],
+    "budget_bytes": 500000000000,
+    "domains": [
+      "natural resources including marine/aquatic",
+      "Deep separate law and energy authority",
+      "climate/hydrology/erosion/soils/biomes",
+      "flora/fauna",
+      "populations/settlements/civilizations"
+    ],
+    "queries": "region/epoch/process; derived refinement with lineage, uncertainty, convergence, native checkpoint and anchor consistency",
+    "range": "210Ma->0ka including late200ka"
+  }
+}
