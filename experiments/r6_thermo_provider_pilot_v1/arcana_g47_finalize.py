@@ -73,6 +73,6 @@ def seal():
     st=file.stat();key=(st.st_dev,st.st_ino,st.st_size,st.st_mtime_ns)
     if key not in cache:cache[key]=p.sha(file)
     files[rel]=cache[key]
-  p.write(root/'MANIFEST.json',{'status':report['status'],'files':files,'symlink_targets':links,'closure_report_sha256':p.sha(root/'CAMPAIGN_CLOSURE_REPORT.json'),**p.SCOPE});print('SEALED',lane,p.sha(root/'MANIFEST.json'),len(files),flush=True)
+  p.write(root/'MANIFEST.json',{'status':report['status'],'source_sha':p.previous.prior.old.g25.SOURCE,'code_commit':report['code_commit'],'files':files,'symlink_targets':links,'closure_report_sha256':p.sha(root/'CAMPAIGN_CLOSURE_REPORT.json'),**p.SCOPE});print('SEALED',lane,p.sha(root/'MANIFEST.json'),len(files),flush=True)
 if __name__=='__main__':
  ap=argparse.ArgumentParser();ap.add_argument('action',choices=['prepare','seal']);ap.add_argument('--attempt',default='NEW03');x=ap.parse_args();prepare(x.attempt) if x.action=='prepare' else seal()

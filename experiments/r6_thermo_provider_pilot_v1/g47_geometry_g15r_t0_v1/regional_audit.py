@@ -31,7 +31,7 @@ def main(attempt='NEW02'):
  for provider,rows in index['providers'].items():
   prev=-1.
   for row in rows:
-   cp=Path(row['path']);st=a.g11.load(cp,row['pin']);p.need(st[1]['elapsed_years']==row['regional_years'] and prev<row['regional_years']<st[1]['event_horizon_year'],'ACCEPTED_EVENT_OR_CLOCK');prev=row['regional_years'];p.need(p.sha(Path(row['companion']))==row['companion_sha256'],'COMPANION_DRIFT')
+   cp=Path(row['path']);p.need(p.sha(cp/'package.json')==p.sha(a.c10.OUT/'COMPLETE_CANDIDATE_INPUT_PACKAGE.json'),'SOURCE_MASK_OR_PACKAGE_CHANGED');st=a.g11.load(cp,row['pin']);p.need(st[1]['elapsed_years']==row['regional_years'] and prev<row['regional_years']<st[1]['event_horizon_year'],'ACCEPTED_EVENT_OR_CLOCK');prev=row['regional_years'];p.need(p.sha(Path(row['companion']))==row['companion_sha256'],'COMPANION_DRIFT')
    with np.load(cp/'thermal.npz') as state,np.load(ROOT/('checkpoint_t0_'+provider)/'thermal.npz') as seed:
     for k in a.CON['seed']['thermal_initial_arrays']:p.need(np.array_equal(seed[k],state[k]),'ACCEPTED_STOCK_CHANGED')
  import g15r_trajectory as controller
