@@ -133,7 +133,7 @@ def main(attempt,reuse_first=None):
       p.need(all((base/'corrector_deck'/n).read_bytes()==(right/'corrector_deck'/n).read_bytes() for n in names),'HASH_BYTE_IDENTITY');target.mkdir();cmp=a.parity(base/'corrector_mechanics',right/'corrector_mechanics');cmp.update(exact_native_input_reused=True,existing_CSR_work=str(right/'corrector_mechanics'),all_native_input_hashes=hashes)
      else:
       a.mechanics(target,base/'corrector_deck','CSR');cmp=a.parity(base/'corrector_mechanics',target);cmp.update(exact_native_input_reused=False,all_native_input_hashes=hashes)
-     a.enforce_parity(cmp);p.write(target/'SAME_STATE_PARITY.json',cmp)
+     cmp['band_source_work']=str(base/'corrector_mechanics');a.enforce_parity(cmp);p.write(target/'SAME_STATE_PARITY.json',cmp)
     for name in current:
      for row in results[name]['baseline']['half_checkpoints']:history[name].append(companion(Path(row['path']),row['pin'],name,True))
      current[name]={'path':results[name]['accepted_checkpoint'],'pin':results[name]['accepted_pin']}

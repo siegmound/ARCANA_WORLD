@@ -39,6 +39,17 @@ def main(attempt='NEW02'):
  left=index['providers']['band'];right=index['providers']['CSR'];p.need(len(left)==len(right),'ACCEPTED_MATCHED_INVENTORY')
  for l,r in zip(left,right):
   row=controller.compare_checkpoints(Path(l['path']),Path(r['path']),1e-10);p.need(row['screen_pass'],'FINAL_TRUE_RELATIVE_PARITY');parity.append(row)
- report={'screen_pass':True,'scope':'input/lineage/conservation diagnostic audit, NOT override of trajectory qualification','trajectory_verdict':trajectory['status'],'accepted_regional_years':trajectory['accepted_regional_experimental_years'],'native_regional_solves_reserved':len(native),'complete_generated_checkpoints_verified':checkpoint_count,'fresh_T0_array_identity_verified':True,'D12_boundary_mask_runtime_and_reporting_identity_verified':True,'event_horizons_preserved_in_accepted_states':True,'independent_provider_true_relative_parity':parity,'mechanical_audits':mechanics,'thermal_geometry_step_gates':step_gates,'feedback_diagnostics':feedback,'relative_stress_power_is_not_thermodynamic_heat':True,'failed_trials_not_accepted':True,**p.SCOPE}
+ full_matrix_parity=[]
+ pair=a.parity(ROOT/'t0_band',ROOT/'t0_CSR');a.enforce_parity(pair);full_matrix_parity.append({'pair':'T0','result':pair})
+ for file in sorted(ROOT.glob('SAME_STATE_PARITY_'+attempt+'/*/SAME_STATE_PARITY.json')):
+  old=p.read(file)
+  if old.get('exact_native_input_reused'):
+   right=Path(old['existing_CSR_work']);base=Path(str(right).replace('/CSR/','/band/'))
+  else:
+   right=file.parent
+   # Locate the deck bound by the actual supervised native work's original controls.
+   base=Path(old['band_source_work'])
+  pair=a.parity(base,right);a.enforce_parity(pair);full_matrix_parity.append({'pair':str(file.relative_to(ROOT)),'result':pair})
+ report={'screen_pass':True,'scope':'input/lineage/conservation diagnostic audit, NOT override of trajectory qualification','trajectory_verdict':trajectory['status'],'accepted_regional_years':trajectory['accepted_regional_experimental_years'],'native_regional_solves_reserved':len(native),'complete_generated_checkpoints_verified':checkpoint_count,'fresh_T0_array_identity_verified':True,'D12_boundary_mask_runtime_and_reporting_identity_verified':True,'event_horizons_preserved_in_accepted_states':True,'all_pre_and_post_iteration_matrix_parity':full_matrix_parity,'independent_provider_true_relative_parity':parity,'mechanical_audits':mechanics,'thermal_geometry_step_gates':step_gates,'feedback_diagnostics':feedback,'relative_stress_power_is_not_thermodynamic_heat':True,'failed_trials_not_accepted':True,**p.SCOPE}
  p.write(ROOT/('REGIONAL_AUDIT_'+attempt+'.json'),report);print('G15R_INPUT_LINEAGE_AUDIT_PASS',len(mechanics),checkpoint_count,flush=True)
 if __name__=='__main__':main(sys.argv[1] if len(sys.argv)>1 else 'NEW02')
