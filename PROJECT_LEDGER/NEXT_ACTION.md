@@ -1,3 +1,11 @@
+# CURRENT — 2026-11-29 — P1-B author selection CONFIRMED
+
+Author selects SOURCE_CALIBRATED_ORIGINAL_ARCANA as the interior/EOS/composition/pressure family, using PREM/REM1D only as independent Earth controls. A_FULL_MANTLE_ADAPTIVE remains the computational architecture. P1 family selection is not numerical/material authority. P2/P3 selections and all new physical values remain open. Next: source data/validity and candidate static 1D coupled reference contract, then isolated candidate calculations only under explicit separate authorization. See [author selection and T0 handoff](../docs/arcana/R6_P1B_AUTHOR_SELECTION_AND_T0_REFERENCE_HANDOFF_20261129.md). Independent G48 geometrical/mechanical formulation design; no solve or rank expansion before prerequisites and separate authority. G15-R 162yr remains PASS and sealed. All physical/global/history gates closed; D024/D025 active.
+
+---
+
+Historical entry (before P1-B choice):
+
 # CURRENT — Next scientific step after complete G47/G15-R/T0 delivery,2026-11-29
 
 Delivery complete; no solver or upload remains running. Review the concrete T0 packs and obtain the author's P1interior/EOS/composition/pressure family choice, then conditionalP2 and P3first closed subsystem. Values/materials remain unassigned until separately authorized. In the independent G47 design lane, specify an actual stable native curved/weak-normal or explicit non-null formulation and its small-operator prerequisite contract; no rank expansion or fitted correction before those gates. Corrected G15-R stops at its qualified162yr cap; continuation requires new scope. Preserve all sealed roots, historical runtimes, D024/D025 and A_FULL_MANTLE_ADAPTIVE. No global physical/M01/material/canonical/WORLD_HISTORY authority inferred. See final handoff, receipt and evidence index.
