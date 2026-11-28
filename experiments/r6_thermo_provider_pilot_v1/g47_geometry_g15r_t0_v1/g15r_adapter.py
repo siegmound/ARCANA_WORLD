@@ -42,16 +42,21 @@ def source_and_seed_gate(meta):
  return True
 
 def init_providers():
- out=ROOT/'providers';out.mkdir()
+ out=ROOT/'providers';out.mkdir(exist_ok=True)
  for name,parentname in PROVIDERS.items():
-  source=p.EV/parentname/'build';identity=p.read(source/'BUILD_IDENTITY.json');dest=out/name;dest.mkdir()
+  source=p.EV/parentname/'build';identity=p.read(source/'BUILD_IDENTITY.json');dest=out/name;dest.mkdir(exist_ok=True)
   p.need(p.sha(source/'solve.exe')==identity['exe_sha256'],'PROVIDER_BINARY_DRIFT')
   p.need('slopey = slopey + zA * dYSP(j, m, i) / sinA' in (source/'MOD_Shells.f90').read_text(),'WRONG_FB2_METRIC')
-  for f,pin in identity['source_sha256'].items():p.need(p.sha(source/f)==pin,'PROVIDER_SOURCE_DRIFT:'+f);shutil.copy2(source/f,dest/f)
-  shutil.copy2(source/'solve.exe',dest/'solve.exe');p.write(dest/'BUILD_IDENTITY.json',identity)
+  for f,pin in identity['source_sha256'].items():p.need(p.sha(source/f)==pin,'PROVIDER_SOURCE_DRIFT:'+f);
+  for f in identity['source_sha256']:
+   if (dest/f).exists():p.need(p.sha(dest/f)==identity['source_sha256'][f],'RETRY_PROVIDER_COPY_DRIFT')
+   else:shutil.copy2(source/f,dest/f)
+  
+  if not (dest/'solve.exe').exists():shutil.copy2(source/'solve.exe',dest/'solve.exe')
+  if not (dest/'BUILD_IDENTITY.json').exists():p.write(dest/'BUILD_IDENTITY.json',identity)
  for file in g7.DECK:p.need((c10.OUT/file).exists(),'T0_NATIVE_DECK_MISSING')
  m=p.read(c10.OUT/'MANIFEST.json');p.need(p.sha(c10.OUT/'MANIFEST.json')==a.PIN,'C10_PIN')
- for name,pin in m['files'].items():p.need(p.sha(c10.OUT/name)==pin,'C10_FILE_DRIFT:'+name)
+ for name,pin in m['files'].items():p.need(p.sha(c10.OUT/name)==(pin['sha256'] if isinstance(pin,dict) else pin),'C10_FILE_DRIFT:'+name)
  p.write(ROOT/'C10_ADDITIONAL_PARENT_VERIFIED.json',{'path':str(c10.OUT),'manifest_sha256':a.PIN,'full_member_hashes_verified':True,'members':len(m['files'])})
 
 def reserve_solve(work,provider):
@@ -120,4 +125,7 @@ if __name__=='__main__':
  elif args.native_child:sys.exit(native_child(args.work,args.native_child,args.exe))
  else:
   try:t0()
-  except Exception as e:p.write(ROOT/'T0_GATE_FAILURE_NEW01.json',{'screen_pass':False,'error':repr(e),'traceback':traceback.format_exc(),**p.SCOPE});raise
+  except Exception as e:
+   i=1
+   while (ROOT/f'T0_GATE_FAILURE_NEW{i:02d}.json').exists():i+=1
+   p.write(ROOT/f'T0_GATE_FAILURE_NEW{i:02d}.json',{'screen_pass':False,'error':repr(e),'traceback':traceback.format_exc(),**p.SCOPE});raise
