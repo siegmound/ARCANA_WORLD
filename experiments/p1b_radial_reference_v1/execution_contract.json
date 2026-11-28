@@ -1,0 +1,102 @@
+{
+  "G48": "design only; compare conforming geometry + compatible FE with normal multipliers, Nitsche, and non-null near-null preconditioning; no native run until concrete formulation and prerequisites presented",
+  "author_authorization": "2026-11-29 user explicitly authorizes dataset acquisition, candidate static radial/EOS calculations, sensitivities and publication; no trajectories or canonical assignments",
+  "baseline_commit": "25c45af31088e5a152e92bcc5b815408455b8bf3",
+  "budgets": {
+    "max_EOS_qualification_points": 4096,
+    "max_distinct_planet_candidate_cases": 64,
+    "max_native_ASPECT_calls": 0,
+    "max_nonlinear_iterations_each": 80,
+    "max_radial_ODE_integrations": 1024,
+    "max_regional_trajectory_calls": 0,
+    "max_time_advances": 0,
+    "max_total_ODE_rhs": 2000000
+  },
+  "physics_conventions": {
+    "EOS": "no extrapolation beyond declared source-supported P,T,X,phase domains; unsupported fields null/masked and stop whole-profile admission",
+    "benchmarks": "PREM/REM1D diagnostics only, never an optimization target for ARCANA",
+    "center": "regularity m0=0 and analytic small-radius expansion; no arbitrary central pressure or offset accepted without closure",
+    "chemistry": "bulk/reservoir element closure, omitted components explicit; DM/CC not bulk planet; no M01",
+    "external_mass_terms": "atmosphere/ocean/oblateness/rotation omitted and reported; no canonical inventory inferred",
+    "gravity": "explicit spherical nonrotating Newtonian conditional reference; canonical g9.82 may be effective and is not reinterpreted as uniquely gravitational without this hypothesis",
+    "reference_surface_pressure_candidate_Pa": [
+      0.0,
+      100000.0
+    ],
+    "surface_radius_m": 6371000.0,
+    "thermal": "conditional P2 priors only, exact source/domain to be frozen before evaluations"
+  },
+  "resources": {
+    "G48_document_cpu": 59,
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "aggregate_reserved_bytes": 4294967296,
+    "benchmark_cpu": 58,
+    "independent_EOS_cpu": 57,
+    "max_PSS_bytes_each": 2147483648,
+    "max_download_bytes_each": 268435456,
+    "max_download_requests": 48,
+    "max_parallel_scientific_jobs": 2,
+    "max_total_download_bytes": 1073741824,
+    "max_wall_seconds_each": 600,
+    "radial_cpu": 56,
+    "total_candidate_wall_seconds": 7200
+  },
+  "roots": {
+    "G48": "/home/jlpfritas/HPC-POMDP/Arcana/ARCANA_WORLD_EVIDENCE/R6/R6_G48_AMR_DESIGN_20261129_NEW01",
+    "P1B": "/home/jlpfritas/HPC-POMDP/Arcana/ARCANA_WORLD_EVIDENCE/R6/R6_T0_P1B_RADIAL_REFERENCE_20261129_NEW01"
+  },
+  "schema": "ARCANA_P1B_STATIC_REFERENCE_EXECUTION_CONTRACT_V1",
+  "scope": {
+    "ARCANA_global_solves": 0,
+    "D_024": "ACTIVE",
+    "D_025": "ACTIVE",
+    "M01_engine_executions": 0,
+    "P1_family": "SOURCE_CALIBRATED_ORIGINAL_ARCANA",
+    "P1_family_author_selected": true,
+    "P2_selected": false,
+    "P3_selected": false,
+    "WORLD_HISTORY_PRODUCTION_AUTHORIZED": false,
+    "WORLD_HISTORY_advance_years": 0,
+    "architecture": "A_FULL_MANTLE_ADAPTIVE",
+    "global_solve_authorized": false,
+    "mantle_initial_state_admitted": false,
+    "mantle_provider_qualified": false,
+    "material_assignments": 0,
+    "physical_T1": null,
+    "physical_acceptance": false,
+    "scientific_promotion": false
+  },
+  "stages": [
+    "authority_and_license_acquisition",
+    "freeze_exact_datasets_and_provider_domains_before_candidate_evaluation",
+    "manufactured_and_EOS_qualification",
+    "bounded_static_candidates_and_sensitivity",
+    "independent_benchmark_and_inventory_delivery"
+  ],
+  "stopping_rules": [
+    "contract and exact data pins/domain addendum committed before candidate calculations",
+    "reject units/dimensions/source-reference mismatch, nonpositive density/compressibility/layer, invalid EOS/phase, mass/interface failure",
+    "bounded failure retained; no tolerance relaxation or free density scaling to match g",
+    "do not mutate canonical store, old SOURCE/runtime or sealed G15R/G47/G43 evidence"
+  ],
+  "tolerances": {
+    "EOS_independent_reference_relative": 1e-06,
+    "EOS_volume_root_relative": 1e-10,
+    "ODE_refinement_rtol": [
+      1e-07,
+      1e-08,
+      1e-09
+    ],
+    "ODE_rtol_default": 1e-08,
+    "element_and_reservoir_mass_relative": 1e-10,
+    "hydrostatic_residual_relative": 1e-05,
+    "independent_mass_relative": 1e-06,
+    "interface_pressure_continuity_relative": 1e-09,
+    "manufactured_mass_gravity_pressure_relative": 1e-06,
+    "numerical_refinement_relative": 1e-05,
+    "root_scalar_rtol": 1e-10,
+    "surface_gravity_constraint_relative": 1e-06,
+    "thermodynamic_derivative_relative": 0.0001
+  }
+}

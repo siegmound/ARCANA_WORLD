@@ -7,3 +7,6 @@
 5. D024: minimum physically closed subsystem→Physical T1→WORLD_HISTORY210Ma→0ka including final200ka. Geological evolution/resources marine-aquatic, Deep with independent approved laws/energy, climate/water/erosion/soil/biomes, flora/fauna and populations/settlements/civilizations. Native HistoryStore/query by epoch-region-process, derived refinement with parent/anchor consistency, convergence and uncertainty; missing resolution explicit.12anchors,CHA-1,H0 and500000000000byte provisional budget preserved. No all-engine readiness gate.
 
 A_FULL_MANTLE_ADAPTIVE; D024/D025ACTIVE; physical_T1=null; all physical/canonical/production flags false; WORLD_HISTORY advance0. See final handoff and receipts; no new native authority inferred.
+
+
+2026-11-29 — P1-B author selection confirmed and explicit static-candidate authorization received. New execution contract frozen before acquisition/evaluation: isolated radial/EOS candidates only, max64candidate cases/1024ODE integrations/4096EOS qualification points,2jobs x2GiB on56/57, benchmarks58/design59; no M01, spin-up, trajectory, ASPECT native or canonical assignment. Exact dataset/domain addendum required before candidate evaluation. G48design-only; G15-R/G47 sealed outcomes unchanged.

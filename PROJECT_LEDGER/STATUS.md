@@ -19,3 +19,6 @@ A_FULL_MANTLE_ADAPTIVE; D024/D025ACTIVE; physical_T1=null; scientific_promotion=
 [Handoff completo](../docs/arcana/R6_G47_GEOMETRY_G15R_T0_CLOSURE_20261128.md). [Pacchetti T0](../docs/arcana/R6_G47_T0_DECISION_PACKS_20261128.md). Manifest e consegna in EVIDENCE_INDEX.
 
 Consegna finale: evidence commit `d87e06f041e47441779678bf668c9a87f82a01cd`, archivio SHA256`d91c40a3e982dd643a1dbd14a5d05bdb8ce75f60885db04a26848595e62c3bdb`,18checksum e275422membri estratti verificati da clone nuova/cache LFS vuota. [Ricevuta](../experiments/r6_thermo_provider_pilot_v1/g47_fair_receipt_v1.json). Nessun solve in corso.
+
+
+2026-11-29 — P1-B author selection confirmed and explicit static-candidate authorization received. New execution contract frozen before acquisition/evaluation: isolated radial/EOS candidates only, max64candidate cases/1024ODE integrations/4096EOS qualification points,2jobs x2GiB on56/57, benchmarks58/design59; no M01, spin-up, trajectory, ASPECT native or canonical assignment. Exact dataset/domain addendum required before candidate evaluation. G48design-only; G15-R/G47 sealed outcomes unchanged.
