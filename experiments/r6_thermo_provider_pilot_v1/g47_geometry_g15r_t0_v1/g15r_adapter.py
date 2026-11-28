@@ -99,7 +99,7 @@ def mechanics(folder,deck,provider,package=None):
 
 def parity(left,right):
  lw=left/'native';rw=right/'native';rows=[]
- pairs=[(f.name,f.name) for f in sorted(lw.glob('iter_*_*.dat'))]+[('final_pre.dat','final_pre.dat'),('final_post.dat','final_post.dat')]
+ pairs=[(f.name,f.name) for f in sorted([*lw.glob('iter_*_pre.dat'),*lw.glob('iter_*_post.dat')])]+[('final_pre.dat','final_pre.dat'),('final_post.dat','final_post.dat')]
  for name,_ in pairs:
   x,b=a.matrix(lw/name);y,c=g18.dense_for_audit(rw/name);rows.append({'file':name,'A':g30.rel(x,y),'b':g30.rel(b,c)})
  with np.load(lw/'C11B_FINAL_STATE.npz') as x,np.load(rw/'C11B_FINAL_STATE.npz') as y:fields={k:g30.rel(x[k],y[k]) for k in g7.FIELDS}
