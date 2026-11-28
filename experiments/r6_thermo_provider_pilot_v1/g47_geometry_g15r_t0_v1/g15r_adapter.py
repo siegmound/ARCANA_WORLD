@@ -71,6 +71,9 @@ def enforce_parity(row):
 def mechanics(folder,deck,provider,package=None):
  p.check('B');folder.mkdir();work=folder/'native';work.mkdir();ref=folder/'reference';ref.mkdir();viewdir=folder/g7.C10_NAME;viewdir.mkdir()
  meta=p.read(ROOT/'providers'/provider/'BUILD_IDENTITY.json');p.need(p.sha(ROOT/'providers'/provider/'solve.exe')==meta['exe_sha256'],'PROVIDER_BINARY_CHANGED');p.need(p.sha(ROOT/'providers'/provider/'MOD_Shells.f90')==meta['source_sha256']['MOD_Shells.f90'],'PROVIDER_SOURCE_CHANGED')
+ # G12 projection decks omit runtime controls; replay the qualified T0 control bytes.
+ if not (deck/'regional.in').exists():shutil.copy2(ROOT/'t0_deck/regional.in',deck/'regional.in')
+ p.need(p.sha(deck/'regional.in')==p.sha(ROOT/'t0_deck/regional.in'),'CONTROL_REPLAY')
  for name in (*g7.DECK,'regional.in',g11.SIDE):shutil.copy2(deck/name,work/name)
  p.need(p.sha(work/'controlled.bcs')==p.sha(c10.OUT/'controlled.bcs'),'D12_OR_BOUNDARY_MASK_DROPPED')
  if provider=='CSR':g18.stage_graph(work)

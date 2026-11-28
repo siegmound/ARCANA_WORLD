@@ -19,11 +19,22 @@ def evaluate(case,order):
  for k,row in top.items():
   cv=row[6:10].astype(int);fv=row[10:14].astype(int);perm=row[14:18].astype(int)
   p.need(sorted(perm)==[0,1,2,3] and np.array_equal(cv,fv[perm]),'WRONG_SUBFACE_PERMUTATION')
+ # FEFaceValues uses global face reference coordinates, whereas exported vertex
+ # incidence uses cell-local order. Undo only that known D4 reference relabelling.
+ # No physical coordinates, field values or distance minimization select a pairing.
+ raw=a.copy()
+ for key in counts:
+  ids=np.array([i for i,k in enumerate(keys) if k==key]);group=raw[ids]
+  for i in ids:
+   matches=np.flatnonzero(np.max(abs(group[:,6:8]-raw[i,4:6]),axis=1)<1e-14)
+   p.need(len(matches)==1,'REFERENCE_QUADRATURE_BIJECTION')
+   j=ids[matches[0]]
+   for lo,hi in [(3,4),(6,8),(11,14),(17,20),(23,26)]:a[i,lo:hi]=raw[j,lo:hi]
  p.need(np.all(a[:,2:4]>0),'NONPOSITIVE_FACE_JACOBIAN');n0=a[:,14:17];n1=a[:,17:20];p.need(np.max(abs(np.linalg.norm(n0,axis=1)-1))<1e-12 and np.max(abs(np.linalg.norm(n1,axis=1)-1))<1e-12,'NORMAL_LENGTH')
  gap=np.linalg.norm(a[:,8:11]-a[:,11:14],axis=1);oriented=np.linalg.norm(a[:,2,None]*n0+a[:,3,None]*n1,axis=1)/(a[:,2]+a[:,3]);du=np.linalg.norm(a[:,20:23]-a[:,23:26],axis=1)/np.maximum(np.linalg.norm(a[:,20:23],axis=1),1.)
  coarse=a[:,1]==1;regular=~coarse
  p.need(regular.any() and coarse.any(),'ACTUAL_HANGING_FACE_REQUIRED');p.need(np.max(gap[regular])<=1e-10,'CONFORMING_GEOMETRY_CHANGED');p.need(np.max(oriented[regular])<=1e-10,'REVERSED_OR_WRONG_NORMAL');p.need(np.max(du[regular])<=1e-12,'CONFORMING_TRACE_H_VIOLATION')
- return {'order':order,'pairs':len(tk),'adaptive_pairs':sum(int(r[0]) for r in t),'points':len(a),'conforming_gap_max':float(max(gap[regular])),'adaptive_gap_max':float(max(gap[coarse])),'conforming_oriented_measure_relative_max':float(max(oriented[regular])),'adaptive_oriented_measure_relative_max':float(max(oriented[coarse])),'reference_H_solution_trace_jump_max':float(max(du)),'native_geometry_pair_gate':bool(max(gap)<=1e-10 and max(oriented)<=1e-10),'no_quad_permutation_fit':True}
+ return {'order':order,'pairs':len(tk),'adaptive_pairs':sum(int(r[0]) for r in t),'points':len(a),'conforming_gap_max':float(max(gap[regular])),'adaptive_gap_max':float(max(gap[coarse])),'conforming_oriented_measure_relative_max':float(max(oriented[regular])),'adaptive_oriented_measure_relative_max':float(max(oriented[coarse])),'reference_H_solution_trace_jump_max':float(max(du)),'native_geometry_pair_gate':bool(max(gap)<=1e-10 and max(oriented)<=1e-10),'no_quad_permutation_fit':True,'reference_pairing':'unique equality of native global face UV; retained raw local-vertex permutation independently validated'}
 
 def main():
  p.check('A');rows=[evaluate(CASE,n) for n in [3,5,7]];_,b=keyed(CASE/'output/G47_NESTED_ROOT_BOUNDARY.dat',10);x=b[:,4:7];normal=b[:,7:10];w=b[:,3];radial=np.linalg.norm(x,axis=1);cross=np.cross(x,normal);tangency=np.linalg.norm(cross,axis=1)/np.maximum(radial,1e-300)

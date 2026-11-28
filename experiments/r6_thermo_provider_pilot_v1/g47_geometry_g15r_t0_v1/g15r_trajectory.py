@@ -44,7 +44,7 @@ def provider_trial(spec):
  p.write(folder/'PROVIDER_TRIAL_REPORT.json',result);return result
 
 def companion(cp,pin,provider,accepted):
- st=g11.load(cp,pin);source=p.read(cp/'MANIFEST.json');payload={'checkpoint':str(cp),'checkpoint_manifest_sha256':pin,'regional_clock_years':st[1]['elapsed_years'],'provider':provider,'metric':'FB2_slopey_divided_by_sinA','source_and_ABI':p.read(ROOT/'providers'/provider/'BUILD_IDENTITY.json'),'accepted':accepted,'predictor':False,'pressure_reference':'relative vertically integrated normal traction from original PRE/runtime; no absolute EOS admitted','field_bindings':{'geometry':'geometry.json','mass_heat_capacity_temperature_energy':'thermal.npz','velocity_stress_relative_dissipation':'mechanical.npz:velocity,strain_rate,tau_relative,quadrature_area; relative power recomputable, not asserted thermodynamic heating','boundary_contact_masks':'controlled.bcs,regional.feg,regional_reporting_plates.dat + initial source parent IDs','frame_gauge':'package.json:frame and original kinematically controlled perimeter','clock_lineage':'MANIFEST.json,geometry.json','source_law':'initial.json,original_PRE.dat,regional_PRE.dat,runtime.control,regional.in,thermal sidecar'},'complete_checkpoint_file_hashes':source['files'],**p.SCOPE};out=ROOT/'CHECKPOINT_COMPANIONS';out.mkdir(exist_ok=True);name=__import__('hashlib').sha256(str(cp).encode()).hexdigest()+'.json';p.write(out/name,payload);return {'path':str(cp),'pin':pin,'companion':str(out/name),'companion_sha256':p.sha(out/name),'regional_years':st[1]['elapsed_years']}
+ st=g11.load(cp,pin);source=p.read(cp/'MANIFEST.json');payload={'checkpoint':str(cp),'checkpoint_manifest_sha256':pin,'regional_clock_years':st[1]['elapsed_years'],'provider':provider,'metric':'FB2_slopey_divided_by_sinA','source_and_ABI':p.read(ROOT/'providers'/provider/'BUILD_IDENTITY.json'),'accepted':accepted,'predictor':False,'pressure_reference':'relative vertically integrated normal traction from original PRE/runtime; no absolute EOS admitted','field_bindings':{'geometry':'geometry.json','mass_heat_capacity_temperature_energy':'thermal.npz','velocity_stress_relative_dissipation':'mechanical.npz:velocity,strain_rate,tau_relative,quadrature_area; relative power recomputable, not asserted thermodynamic heating','boundary_contact_masks':'controlled.bcs,regional.feg,regional_reporting_plates.dat + initial source parent IDs','frame_gauge':'package.json:frame and original kinematically controlled perimeter','clock_lineage':'MANIFEST.json,geometry.json','source_law':'initial.json,original_PRE.dat,regional_PRE.dat,runtime.control,regional.in,thermal sidecar'},'complete_checkpoint_file_hashes':source['files'],**p.SCOPE};out=ROOT/'CHECKPOINT_COMPANIONS';out.mkdir(exist_ok=True);name=__import__('hashlib').sha256(str(cp).encode()).hexdigest()+'.json';p.need(p.read(out/name)==payload,'COMPANION_REUSE_DRIFT') if (out/name).exists() else p.write(out/name,payload);return {'path':str(cp),'pin':pin,'companion':str(out/name),'companion_sha256':p.sha(out/name),'regional_years':st[1]['elapsed_years']}
 
 def compare_checkpoints(left,right,limit):
  lm=p.read(left/'MANIFEST.json');rm=p.read(right/'MANIFEST.json');p.need(lm['elapsed_years']==rm['elapsed_years'],'MATCHED_CLOCK');fields={}
@@ -56,8 +56,8 @@ def compare_checkpoints(left,right,limit):
  z=g11.g4.unseal(left/'geometry.json');w=g11.g4.unseal(right/'geometry.json');distance=g11.distance(z,w)
  return {'screen_pass':bool(max(fields.values())<=limit and distance<=1e-5),'fields_relative':fields,'position_m':distance,'limit':limit,'clock_years':lm['elapsed_years']}
 
-def main():
- gates();directory=ROOT/'TRAJECTORY_NEW01';directory.mkdir();current={name:p.read(ROOT/('T0_CHECKPOINT_'+name+'.json')) for name in a.PROVIDERS};history={name:[companion(Path(row['path']),row['pin'],name,True)] for name,row in current.items()};attempts=[];regional_year=0.;restart_specs=[];failure=None
+def main(attempt):
+ gates();directory=ROOT/('TRAJECTORY_'+attempt);directory.mkdir();current={name:p.read(ROOT/('T0_CHECKPOINT_'+name+'.json')) for name in a.PROVIDERS};history={name:[companion(Path(row['path']),row['pin'],name,True)] for name,row in current.items()};attempts=[];regional_year=0.;restart_specs=[];failure=None
  def paired(dt,label):
   out=directory/label;out.mkdir();jobs=[];specs={}
   for provider,cpu in [('band',60),('CSR',61)]:
@@ -74,12 +74,12 @@ def main():
  try:
   for macro,dt in enumerate(a.CON['macrostep_years'],1):
    print('G15R_MACRO_BEGIN',macro,regional_year,dt,'native_so_far',len(list((ROOT/'NATIVE_SOLVE_LEDGER').glob('*.json'))),flush=True)
-   ok,reports,specs=paired(dt,f'macro_{macro:02d}_NEW01')
+   ok,reports,specs=paired(dt,f'macro_{macro:02d}_{attempt}')
    segments=[(reports,specs)] if ok else []
    if not ok:
     print('G15R_COMMON_BACKOFF',macro,flush=True)
     for half in [1,2]:
-     ok,r,s=paired(dt/2,f'macro_{macro:02d}_BACKOFF_half_{half}_NEW01')
+     ok,r,s=paired(dt/2,f'macro_{macro:02d}_BACKOFF_half_{half}_{attempt}')
      if not ok:raise RuntimeError('ONE_BACKOFF_EXHAUSTED:'+str(macro))
      segments.append((r,s))
      # Accept first split so the second begins from the matching state; history populated below.
@@ -88,7 +88,7 @@ def main():
    for results,inputs in segments:
     # Same-state assembly comparison on each accepted band half endpoint.
     for i in [1,2]:
-     base=Path(results['band']['spec']['folder'])/'baseline'/('half_'+str(i));target=ROOT/'SAME_STATE_PARITY'/('macro'+str(macro)+'_'+str(len(history['band']))+'_'+str(i));target.parent.mkdir(exist_ok=True)
+     base=Path(results['band']['spec']['folder'])/'baseline'/('half_'+str(i));target=ROOT/('SAME_STATE_PARITY_'+attempt)/('macro'+str(macro)+'_'+str(len(history['band']))+'_'+str(i));target.parent.mkdir(exist_ok=True)
      a.mechanics(target,base/'corrector_deck','CSR');cmp=a.parity(base/'corrector_mechanics',target);a.enforce_parity(cmp);p.write(target/'SAME_STATE_PARITY.json',cmp)
     for name in current:
      for row in results[name]['baseline']['half_checkpoints']:history[name].append(companion(Path(row['path']),row['pin'],name,True))
@@ -98,8 +98,8 @@ def main():
   p.need(regional_year==162,'REGIONAL_TARGET_NOT_REACHED')
   restart_results=[]
   for spec in restart_specs:
-   provider=spec['provider'];out=ROOT/('REGIONAL_RESTART_'+provider);p.write(ROOT/('RESTART_SPEC_'+provider+'.json'),{**spec,'folder':str(out)})
-   with (ROOT/('RESTART_'+provider+'.stdout')).open('x') as so,(ROOT/('RESTART_'+provider+'.stderr')).open('x') as se:rc=subprocess.run(['/usr/bin/taskset','-c','60' if provider=='band' else '61',sys.executable,str(Path(__file__).resolve()),'--restart-step',str(ROOT/('RESTART_SPEC_'+provider+'.json'))],stdout=so,stderr=se).returncode
+   provider=spec['provider'];out=ROOT/('REGIONAL_RESTART_'+attempt+'_'+provider);p.write(ROOT/('RESTART_SPEC_'+attempt+'_'+provider+'.json'),{**spec,'folder':str(out)})
+   with (ROOT/('RESTART_'+attempt+'_'+provider+'.stdout')).open('x') as so,(ROOT/('RESTART_'+attempt+'_'+provider+'.stderr')).open('x') as se:rc=subprocess.run(['/usr/bin/taskset','-c','60' if provider=='band' else '61',sys.executable,str(Path(__file__).resolve()),'--restart-step',str(ROOT/('RESTART_SPEC_'+attempt+'_'+provider+'.json'))],stdout=so,stderr=se).returncode
    p.need(rc==0,'REGIONAL_RESTART_PROCESS');row=compare_checkpoints(Path(spec['reference']),out/'checkpoint_endpoint',1e-12);p.need(row['screen_pass'],'REGIONAL_RESTART_PARITY');restart_results.append(row)
   status='G15_CORRECTED_REGIONAL_162YR_QUALIFICATION_PASS';qualified=True
  except Exception as e:status='G15_CORRECTED_REGIONAL_QUALIFICATION_BLOCKED';qualified=False;failure={'error':repr(e),'traceback':traceback.format_exc()};restart_results=[];print('G15R_RETAINED_BLOCK',repr(e),flush=True)
@@ -107,11 +107,11 @@ def main():
  accepted_year=max(x['regional_years'] for x in history['band']);energies={}
  for name in current:
   first=g11.load(Path(history[name][0]['path']),history[name][0]['pin']);last=g11.load(Path(history[name][-1]['path']),history[name][-1]['pin']);energies[name]={'accepted_accumulated_energy_change_J':float((last[2]['two_half_energy_increment_J']-first[2]['two_half_energy_increment_J']).sum()),'predictor_counted':False,'accepted_clock_years':last[1]['elapsed_years']}
- p.write(ROOT/'ACCEPTED_REGIONAL_CHECKPOINT_INDEX.json',{'providers':history,'not_WORLD_HISTORY':True,'predictor_states_excluded':True,**p.SCOPE});p.write(ROOT/'TRAJECTORY_REPORT.json',{'status':status,'screen_pass':qualified,'accepted_regional_experimental_years':accepted_year,'native_regional_solves':len(list((ROOT/'NATIVE_SOLVE_LEDGER').glob('*.json'))),'native_budget':288,'attempts':attempts,'restart_results':restart_results,'accepted_energy_summary':energies,'failure':failure,'legacy_additional_time_advance_years':accepted_year,'legacy_flag_interpretation':'regional experimental elapsed time only; WORLD_HISTORY advance remains0; not a global physical run',**p.SCOPE});print('G15R_TRAJECTORY_COMPLETE',status,accepted_year,flush=True)
+ p.write(ROOT/('ACCEPTED_REGIONAL_CHECKPOINT_INDEX_'+attempt+'.json'),{'providers':history,'not_WORLD_HISTORY':True,'predictor_states_excluded':True,**p.SCOPE});p.write(ROOT/('TRAJECTORY_REPORT_'+attempt+'.json'),{'status':status,'screen_pass':qualified,'accepted_regional_experimental_years':accepted_year,'native_regional_solves':len(list((ROOT/'NATIVE_SOLVE_LEDGER').glob('*.json'))),'native_budget':288,'attempts':attempts,'restart_results':restart_results,'accepted_energy_summary':energies,'failure':failure,'legacy_additional_time_advance_years':accepted_year,'legacy_flag_interpretation':'regional experimental elapsed time only; WORLD_HISTORY advance remains0; not a global physical run',**p.SCOPE});print('G15R_TRAJECTORY_COMPLETE',status,accepted_year,flush=True)
 
 if __name__=='__main__':
- ap=argparse.ArgumentParser();ap.add_argument('--trial',type=Path);ap.add_argument('--restart-step',type=Path);x=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--attempt',default='NEW02');ap.add_argument('--trial',type=Path);ap.add_argument('--restart-step',type=Path);x=ap.parse_args()
  if x.trial:provider_trial(p.read(x.trial))
  elif x.restart_step:
   spec=p.read(x.restart_step);gates();row,cp,pin=step(Path(spec['folder']),Path(spec['checkpoint']),spec['pin'],spec['years'],8,spec['provider']);p.need(row['screen_pass'],'RESTART_STEP_GATE')
- else:main()
+ else:main(x.attempt)
