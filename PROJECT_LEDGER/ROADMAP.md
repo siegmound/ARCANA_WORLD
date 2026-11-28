@@ -15,3 +15,6 @@ G47/G15-R/T0 newly authorized2026-11-28: separate frozen contracts in g47_geomet
 
 
 G47 gate update: nested Q1 mechanical boundary prerequisite FAIL; curved compatible FE formulation remains design-only, not old-Q2 qualification. Corrected regional T0 PASS permits independently authorized G15-R trajectory through162yr/288solves; T0 decision packs ready for author family selections. D-024 independent lanes preserved.
+
+
+G15-R compute schedule amendment before NEW03: independent coarse/half chains on52/53 band,54/55 CSR; coordinators60/61;32GiB reserved maximum native PSS. Same-state CSR solve reused only when all7native input files match exact bytes, with full iteration/final parity still evaluated; otherwise fresh solve. No change to scientific method, native288 cap,162yr cap or tolerances.

@@ -1586,3 +1586,6 @@ Full handoff read. Program2cafffa6, geometry8a97043d, G15-Rb892962c, decision-pa
 
 
 2026-11-28 — G47 geometry and corrected G15-R T0 gates: native mapped-interface counterexample and root-Q1 boundary rejection; no rank expansion. T0 band/CSR fresh2solves PASS,7negatives PASS; NEW01 missing-control adapter failure retained, NEW02 control replay fixed/running. T0 packs7options ready, choices null.
+
+
+2026-11-28 — G15-R checkpoint checker adjudication: unit-floor norm corrected; independent-provider raw free_residual percent difference is diagnostic, not physical G7 field parity. Actual half-state physical/matrix parity<=5.661e-14. Own NEW02 coordinator pidfd-paused before acceptance, children continue unchanged; reuse qualified first-macro trials in NEW03. New supplements freeze exact-input same-state CSR reuse and disjoint coarse/half chains52..55; original numeric criteria unchanged. 26 focused tests PASS.

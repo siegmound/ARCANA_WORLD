@@ -21,7 +21,7 @@ def guards():
  for name,pin in ri['binary_sha256'].items():p.need(p.sha(runtime/name)==pin,'HISTORIC_NATIVE_BINARY_CHANGED')
  paths=subprocess.check_output(['git','ls-tree','-r','--name-only',BASELINE,'experiments/r6_thermo_provider_pilot_v1'],text=True).splitlines();protected=0
  for path in paths:
-  if any(s in path for s in ['g46_','g46_constrained','g45_distributed','arcana_hpc_supervisor','arcana_g41_','arcana_g42_']):
+  if any(s in path for s in ['g46_','g46_constrained','g45_distributed','arcana_hpc_supervisor','arcana_g41_','arcana_g42_','arcana_g7_','arcana_g8_','arcana_g10','arcana_g11','arcana_g12','arcana_g13','arcana_g14','arcana_g15_','arcana_g17','arcana_g18','arcana_g30','arcana_g31','arcana_c11br1','c10_native','run_c10_']):
    old=subprocess.check_output(['git','show',BASELINE+':'+path]);p.need(Path(path).read_bytes()==old,'PROTECTED_CODE_CHANGED:'+path);protected+=1
  seen=set();runs=[]
  for lane,root in p.ROOTS.items():

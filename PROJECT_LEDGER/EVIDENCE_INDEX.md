@@ -14,3 +14,6 @@ G47/G15-R/T0 newly authorized2026-11-28: separate frozen contracts in g47_geomet
 
 
 G47 ongoing roots: R6_G47_GEOMETRY_COMPATIBILITY_20261128_NEW01/GEOMETRY_REPORT.json; R6_G15R_CORRECTED_REGIONAL_20261128_NEW01/{T0_GATE,ADAPTER_NEGATIVE_GATE}.json and TRAJECTORY_NEW02; R6_G47_T0_DECISION_PACKS_20261128_NEW01/{REPORT,DECISION_PACKS}.json. Unsealed until final guards; parent inventories14 verified once and shared across lanes.
+
+
+New retained adjudications: B/TRUE_RELATIVE_CHECKPOINT_ADJUDICATION_INITIAL.json (original broad diagnostic rejection), TRUE_RELATIVE_PHYSICAL_FIELDS_ADJUDICATION.json (original physical gate PASS), NEW02_COORDINATOR_PAUSED_FOR_CHECKER_ADJUDICATION.json. C/FOCUSED_TESTS_NEW02.stdout:26PASS. A/MAP_JACOBIAN_NEW01:292actual Q4 maps positive at declared3/5/7volume quadratures, reflected-map negative rejected; sampled-only scope.
