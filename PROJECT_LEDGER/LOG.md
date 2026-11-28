@@ -1583,3 +1583,6 @@ Native checkpoint and resume at1/2/4/8ranks PASS; max full-state relative6.502e-
 ## 2026-11-28 — G47/G15-R/T0 explicit three-track authorization and freeze
 
 Full handoff read. Program2cafffa6, geometry8a97043d, G15-Rb892962c, decision-packsf1aa3bf8 frozen before new execution. Author explicitly grants corrected regional T0 band/CSR and conditional162yr maximum/288native solves; original G46 proposal remains execution_authorized:false. Separate roots, disjoint physical cores, historical source/runtime/parents protected. No global ARCANA/M01/material/canonical/WORLD_HISTORY authority.
+
+
+2026-11-28 — G47 geometry and corrected G15-R T0 gates: native mapped-interface counterexample and root-Q1 boundary rejection; no rank expansion. T0 band/CSR fresh2solves PASS,7negatives PASS; NEW01 missing-control adapter failure retained, NEW02 control replay fixed/running. T0 packs7options ready, choices null.
