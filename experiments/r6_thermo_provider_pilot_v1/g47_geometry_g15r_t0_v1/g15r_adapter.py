@@ -17,7 +17,7 @@ import arcana_g7_paired_resolve as g7
 import arcana_c11br1_convergence as r1
 from experiments.r6_thermo_provider_pilot_v1 import run_c10_controlled_region as c10,c10_native as native
 from arcana_worldsim.r6.shellset_mesh.feg import parse_feg
-ROOT=p.ROOTS['B'];CON=p.read(p.CODE/'g15r_realization_contract.json');a=g11.a
+ROOT=p.ROOTS['B'];CON=p.read(p.CODE/'g15r_realization_contract.json');CON['checkpoint_fields']=p.read(Path(__file__).parents[1]/'g46_constrained_gauge_v1/g15_corrected_executable_contract.json')['checkpoint_fields'];a=g11.a
 PROVIDERS={'band':'R6_THERMO_G30_REGIONAL_METRIC_REGRESSION_NEW01','CSR':'R6_THERMO_G31_CORRECTED_DIRECT_CSR_NEW01'}
 
 def native_child(work,provider,exe):
@@ -33,7 +33,7 @@ def native_child(work,provider,exe):
  p.need(process.returncode==0 and wrc==0,'NATIVE_OR_WORKER_EXIT');return 0
 
 def source_and_seed_gate(meta):
- p.need(meta['seed_elapsed_years']==0 and meta['seed_kind']=='UNEVOlVED_GEOMETRY_THERMAL_CORRECTED_MECHANICS','CONTAMINATED_LEGACY_SEED')
+ p.need(meta['seed_elapsed_years']==0 and meta['seed_kind']=='UNEVOLVED_GEOMETRY_THERMAL_CORRECTED_MECHANICS','CONTAMINATED_LEGACY_SEED')
  p.need(meta['metric']=='FB2_slopey_divided_by_sinA','WRONG_FB2_METRIC')
  p.need(meta['predictor_in_accepted_ledger'] is False,'PREDICTOR_DOUBLE_COUNT')
  p.need(meta['mask_sha256']==p.sha(c10.OUT/'controlled.bcs'),'D12_OR_BOUNDARY_MASK_DROPPED')
@@ -104,7 +104,15 @@ def t0():
  results={}
  for name in PROVIDERS:results[name]=mechanics(ROOT/('t0_'+name),deck,name)
  q=parity(ROOT/'t0_band',ROOT/'t0_CSR');p.write(ROOT/'T0_PARITY_REPORT.json',q);p.need(q['screen_pass'],'T0_BAND_CSR_PARITY')
- metadata={'seed_elapsed_years':0,'seed_kind':'UNEVOlVED_GEOMETRY_THERMAL_CORRECTED_MECHANICS','metric':'FB2_slopey_divided_by_sinA','predictor_in_accepted_ledger':False,'mask_sha256':p.sha(c10.OUT/'controlled.bcs'),'complete_fields':CON['checkpoint_fields'],'clock_years':0,'expected_clock_years':0};source_and_seed_gate(metadata)
+ complete_t0_seed(results)
+
+def complete_t0_seed(results=None):
+ p.check('B');source=p.EV/'R6_THERMO_G4_CONTROLLED_TRANSPORT_NEW01/INITIAL_CHECKPOINT.json';s=g4.unseal(source);deck=ROOT/'t0_deck'
+ if results is None:
+  results={name:(p.read(ROOT/('t0_'+name)/'MECHANICS_REPORT.json'),ROOT/('t0_'+name)/'native/C11B_FINAL_STATE.npz') for name in PROVIDERS}
+  for name,(r,state) in results.items():p.need(r['screen_pass'] and p.read(state.parent/'RUN_EXIT.json')['exit_code']==0,'REUSED_T0_NATIVE_GATE')
+ q=p.read(ROOT/'T0_PARITY_REPORT.json');p.need(q['screen_pass'],'REUSED_T0_PARITY')
+ metadata={'seed_elapsed_years':0,'seed_kind':'UNEVOLVED_GEOMETRY_THERMAL_CORRECTED_MECHANICS','metric':'FB2_slopey_divided_by_sinA','predictor_in_accepted_ledger':False,'mask_sha256':p.sha(c10.OUT/'controlled.bcs'),'complete_fields':CON['checkpoint_fields'],'clock_years':0,'expected_clock_years':0};source_and_seed_gate(metadata)
  for name in PROVIDERS:
   cp=ROOT/('checkpoint_t0_'+name);cp.mkdir()
   for f in (*g7.DECK,'regional.in',g11.SIDE):shutil.copy2(deck/f,cp/f)
@@ -118,13 +126,13 @@ def t0():
  p.write(ROOT/'T0_GATE.json',{'screen_pass':True,'parity':q,'zero_trajectory_advance_before_this_gate':True,'fresh_corrected_native_regional_solves':2,'adapter_negative_gate_required_before_trajectory':True,**p.SCOPE});print('G15R_T0_GATE_PASS',flush=True)
 
 if __name__=='__main__':
- ap=argparse.ArgumentParser();ap.add_argument('--worker-only',choices=['band','CSR']);ap.add_argument('--native-child',choices=['band','CSR']);ap.add_argument('--work',type=Path);ap.add_argument('--exe',type=Path);args=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--worker-only',choices=['band','CSR']);ap.add_argument('--native-child',choices=['band','CSR']);ap.add_argument('--work',type=Path);ap.add_argument('--exe',type=Path);ap.add_argument('--complete-t0',action='store_true');args=ap.parse_args()
  if args.worker_only:
   if args.worker_only=='CSR':g17.read_sparse=g18.read_sparse
   sys.exit(g17.worker(args.work))
  elif args.native_child:sys.exit(native_child(args.work,args.native_child,args.exe))
  else:
-  try:t0()
+  try:complete_t0_seed() if args.complete_t0 else t0()
   except Exception as e:
    i=1
    while (ROOT/f'T0_GATE_FAILURE_NEW{i:02d}.json').exists():i+=1
