@@ -1,6 +1,6 @@
 # CURRENT — 2026-11-29 — G47 BLOCKED / G15-R162yr PASS / T0 ready
 
-Campagne scientifiche concluse e sigillate, nessun solve in corso. FAIR diretto; baseline20e8dd90, branch r6/g36r2-fair-repair-20261127, codice scientifico12827b21af294a5dd0891a4595da277a6f026a4c. Pubblicazione completa LFS e verifica di nuovo download in completamento.
+Campagne scientifiche concluse e sigillate, nessun solve in corso. FAIR diretto; baseline20e8dd90, branch r6/g36r2-fair-repair-20261127, codice scientifico12827b21af294a5dd0891a4595da277a6f026a4c. Pubblicazione LFS completa e nuovo download remoto verificati integralmente; ricevuta finale g47_fair_receipt_v1.json.
 
 - A G47: diagnosi nativa conclusa, AMR gap1.126876e-6 e misura orientata1.778628e-5>1e-10; candidato annidatoQ1 tangenza0.6976364 FAIL. Nessuna espansione rank dopo il prerequisito fallito. Seconda famiglia curva formulata soltanto a progetto, provider/stabilità nativi non qualificati. Gauge/datum/parità grezza G46 restano bloccati; restart del candidato non qualificato.
 - B G15-R: G15_CORRECTED_REGIONAL_162YR_QUALIFICATION_PASS. T0 corretto nuovo,162anni regionali sperimentali,198solve nativi/288,8macro PASS senza backoff. Halving e risoluzione raddoppiata, band/CSR e conservazioni originali PASS;16confronti same-state riusano CSR con7input identici e confronto completo. Restart same-provider band/CSR: tutti i campi NPZ, diagnostici inclusi, e posizione esattamente coincidenti, soglia1e-12. Nuovo audit contenuti:98endpoint più2T0. Nessun vecchio stato evoluto ammesso.
@@ -11,3 +11,5 @@ Campagne scientifiche concluse e sigillate, nessun solve in corso. FAIR diretto;
 A_FULL_MANTLE_ADAPTIVE; D024/D025ACTIVE; physical_T1=null; scientific_promotion=physical_acceptance=mantle_initial_state_admitted=mantle_provider_qualified=global_solve_authorized=WORLD_HISTORY_PRODUCTION_AUTHORIZED=false; ARCANA_global_solves=WORLD_HISTORY_advance_years=M01_engine_executions=material_assignments=0.162anni e198solve sono regionali sperimentali, non WORLD_HISTORY.
 
 [Handoff completo](../docs/arcana/R6_G47_GEOMETRY_G15R_T0_CLOSURE_20261128.md). [Pacchetti T0](../docs/arcana/R6_G47_T0_DECISION_PACKS_20261128.md). Manifest e consegna in EVIDENCE_INDEX.
+
+Consegna finale: evidence commit `d87e06f041e47441779678bf668c9a87f82a01cd`, archivio SHA256`d91c40a3e982dd643a1dbd14a5d05bdb8ce75f60885db04a26848595e62c3bdb`,18checksum e275422membri estratti verificati da clone nuova/cache LFS vuota. [Ricevuta](../experiments/r6_thermo_provider_pilot_v1/g47_fair_receipt_v1.json). Nessun solve in corso.

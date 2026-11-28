@@ -13,4 +13,6 @@ Complete archive1483728629bytes, SHA256`d91c40a3e982dd643a1dbd14a5d05bdb8ce75f60
 
 Native case1geometry plus198regional calls,201supervised stages incl.configure/compile;26focused tests,6geometry negatives,7initial adapter negatives plus1actual checkpoint content negative. Guard14parents+C10,15bindings,58protected files,92749historic metadata,8binaries,808PID identities, no live remaining. No source/runtime mutation or tolerance relaxation.
 
-Delivery root ARCANA_G47_DELIVERY_NEW02; branch evidence/g47-g15r-t0-20261128-new01 prepared, upload/fresh-download not yet claimed. Full parent/history pointers remain in LOG and prior handoffs; no historical bundle overwritten.
+Delivery root ARCANA_G47_DELIVERY_NEW02; branch evidence/g47-g15r-t0-20261128-new01 published, full fresh-download and extracted-inventory verification complete. Full parent/history pointers remain in LOG and prior handoffs; no historical bundle overwritten.
+
+Final evidence commit **`d87e06f041e47441779678bf668c9a87f82a01cd`**, [full payload and recovery commands](https://github.com/siegmound/ARCANA_WORLD/tree/d87e06f041e47441779678bf668c9a87f82a01cd). New network clone with initially empty private LFS storage:18published files and275422indexed extracted members verified. [Final receipt](../experiments/r6_thermo_provider_pilot_v1/g47_fair_receipt_v1.json) and [verification payload](../experiments/r6_thermo_provider_pilot_v1/g47_delivery_verification_v1.json). Scientific bundle bytes unchanged after seal;98generated endpoint contents plus2T0covered.

@@ -1,6 +1,6 @@
 # CURRENT — Roadmap after G47/G15-R/T0,2026-11-29
 
-1. Close transport of already sealed evidence: full GitHub LFS payload, fresh remote download and receipt. Scientific verdicts are independent; a delivered archive is not a physical promotion.
+1. Transport closed: full GitHub LFS payload, fresh remote download,18file checksums and275422extracted inventory members verified; final receipt published with evidence commitd87e06f041e47441779678bf668c9a87f82a01cd. Scientific verdicts remain independent; delivery is not physical promotion.
 2. G47: geometry incompatibility established and nested-Q1 prerequisite rejected. Conditional curved-space/weak-normal-reaction design and pinned API audit available. Need an actual justified stable native provider, H/C/lift/ghost and full small operator checks before rank/datum expansion; no arbitrary load or velocity correction. G46 historic near-null/datum/raw-rank blockers unchanged.
 3. Corrected G15-R regional qualification complete at162yr with198native calls and exact same-provider restart. Preserve original tolerances and all failed attempts; stop at authorization cap. This is not global T0 or a world-history window.
 4. T0 author pathway: P1original source-calibrated interior/EOS/composition/pressure, conditionalP2thermal/rheological/source/initialization family, P3interface and first closed subsystem/retention. All10choices and values remain null; no material or M01. Real noncoincident SHELLS-ASPECT transfer must qualify adjoint/force/moment/work, physical normal reaction and OneBar ownership.

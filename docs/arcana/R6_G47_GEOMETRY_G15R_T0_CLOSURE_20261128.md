@@ -108,4 +108,10 @@ Archivio completo: `G47_G15R_T0_FULL_EVIDENCE.tar.zst`, 1483728629byte, SHA256 `
 | C | `57d52d37693ede68b60f76e28fe8e692968f36fe77f7e0c87c1c63ad85c891f4` |
 | VALIDATION | `cef590495c21395415f453a7e9e42ee44c606f1811040298048c55dbbbfbdaea` |
 
-Pubblicazione GitHub LFS e nuovo download remoto: in completamento; nessuna verifica remota integrale è ancora dichiarata in questa revisione. La ricevuta finale esterna legherà il commit effettivo e i byte scaricati. Il blocco automatico per limite di utilizzo ha interrotto solo la lettura di un log; la pipeline già avviata ha completato sigilli e verifica locale.
+Pubblicazione GitHub LFS e nuovo download remoto conclusi: archivio completo e manifest scaricati in una clone nuova con storage LFS inizialmente vuoto;18checksum pubblicati e tutti275422membri dei4inventari estratti verificati. Non è stato riutilizzato il payload della cache LFS locale. Il blocco automatico per limite di utilizzo ha interrotto solo la lettura di un log; la pipeline già avviata ha completato sigilli e verifica locale.
+
+## Ricevuta finale GitHub
+
+Consegna completa il29novembre2026. Branch evidenze `evidence/g47-g15r-t0-20261128-new01`, commit **`d87e06f041e47441779678bf668c9a87f82a01cd`**, [archivio e istruzioni complete](https://github.com/siegmound/ARCANA_WORLD/tree/d87e06f041e47441779678bf668c9a87f82a01cd). Commit di chiusura del codice **`84a8070e2530924b9cfbd9c7cde156c75780bbbf`**. La storia Git della [ricevuta finale](../../experiments/r6_thermo_provider_pilot_v1/g47_fair_receipt_v1.json) identifica il commit di pubblicazione conclusivo; la [verifica dettagliata](../../experiments/r6_thermo_provider_pilot_v1/g47_delivery_verification_v1.json) conserva tutti i checksum e gli inventari del download effettivo. Nessun bundle scientifico è stato modificato dopo il sigillo.
+
+I tre esiti restano indipendenti: G47 BLOCKED, G15-R162yr PASS, T0 decisioni aperte. Nessun risultato condizionale promosso a fisica globale o storia canonica.
