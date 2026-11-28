@@ -30,6 +30,10 @@ def guards():
   for file in root.rglob('PROCESS_SAMPLES.jsonl'):
    for line in file.open():
     for row in json.loads(line)['processes']:seen.add((row['pid'],row['starttime']))
+ for root in p.ROOTS.values():
+  for f in root.glob('*COORDINATOR*json'):
+   d=p.read(f)
+   if 'pid' in d and 'starttime' in d:seen.add((d['pid'],d['starttime']))
  live=[]
  for pid,start in seen:
   try:
@@ -42,8 +46,8 @@ def guards():
 def prepare(attempt):
  for lane in p.ROOTS:p.check(lane)
  a=p.read(p.ROOTS['A']/'GEOMETRY_REPORT.json');b=p.read(p.ROOTS['B']/('TRAJECTORY_REPORT_'+attempt+'.json'));c=p.read(p.ROOTS['C']/'REPORT.json')
- p.need(p.read(p.ROOTS['A']/'GEOMETRY_NEGATIVES_NEW01/REPORT.json')['screen_pass'],'GEOMETRY_NEGATIVES');p.need(p.read(p.ROOTS['B']/('REGIONAL_AUDIT_'+attempt+'.json'))['screen_pass'],'REGIONAL_AUDIT')
- tests=(p.ROOTS['C']/'FOCUSED_TESTS_NEW02.stdout').read_text();p.need('26 passed' in tests and 'failed' not in tests.lower(),'FOCUSED_TESTS')
+ p.need(p.read(p.ROOTS['A']/'GEOMETRY_NEGATIVES_NEW01/REPORT.json')['screen_pass'],'GEOMETRY_NEGATIVES');p.need(p.read(p.ROOTS['B']/('REGIONAL_AUDIT_'+attempt+'.json'))['screen_pass'],'REGIONAL_AUDIT');p.need(p.read(p.ROOTS['A']/'MAP_JACOBIAN_NEW01/REPORT.json')['screen_pass'],'MAP_JACOBIANS');p.need(p.read(p.ROOTS['C']/'PORTABLE_ARCHIVE_FIXTURE_NEW01/REPORT.json')['screen_pass'],'PORTABLE_ARCHIVE_FIXTURE')
+ tests=(p.ROOTS['C']/'FOCUSED_TESTS_NEW03.stdout').read_text();p.need('26 passed' in tests and 'failed' not in tests.lower(),'FOCUSED_TESTS')
  guard=guards()
  for lane,root in p.ROOTS.items():
   p.write(root/'FINAL_GUARDS.json',guard);p.write(root/'HARDWARE_AFTER.json',p.previous.prior.old.g44.host())
