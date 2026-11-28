@@ -20,15 +20,40 @@ def step(folder,cp,pin,years,steps,provider):
 
 def trial(folder,cp,pin,years,factor,provider):
  folder.mkdir();start=g11.load(cp,pin);current=cp;curpin=pin;rows=[];result={'screen_pass':False,'provider':provider,'years':years,'factor':factor,'start_year':start[1]['elapsed_years']}
+ cached=parallel_chains(folder,cp,pin,years,factor,provider) if os.environ.get('ARCANA_G15R_PARALLEL_BRANCHES')=='1' else None
  for label,source,sourcepin,dt,n in [('coarse',cp,pin,years,8*factor),('half_1',cp,pin,years/2,4*factor),('half_2',None,None,years/2,4*factor)]:
   if label=='half_2':source,sourcepin=current,curpin
-  row,end,endpin=step(folder/label,source,sourcepin,dt,n,provider);result[label]=row
+  if cached is None:row,end,endpin=step(folder/label,source,sourcepin,dt,n,provider)
+  else:
+   entry=cached[label];row=entry['row'];end=Path(entry['checkpoint']) if entry['checkpoint'] else None;endpin=entry['pin']
+  result[label]=row
   if not row['screen_pass']:result['reason']=label+':'+row['reason'];p.write(folder/'TRIAL_REPORT.json',result);return result
   if label=='coarse':coarse,coarsepin=end,endpin
   else:current,curpin=end,endpin;rows.append(row)
  comparison=g11.compare(start,g11.load(coarse,coarsepin),g11.load(current,curpin));fields=g11.field_compare(cp,coarse,current);ledger=g15.ledger(start,g11.load(current,curpin),rows)
  result.update(comparison=comparison,mechanical_fields=fields,energy_ledger=ledger,accepted_checkpoint=str(current),accepted_pin=curpin,accepted_year=start[1]['elapsed_years']+years,half_checkpoints=[{'path':str(folder/('half_'+str(i))/'checkpoint_endpoint'),'pin':result['half_'+str(i)]['checkpoint_sha256']} for i in [1,2]])
  result['screen_pass']=bool(comparison['screen_pass'] and ledger['screen_pass'] and all(r['screen_pass'] for r in fields.values()));result['reason']=None if result['screen_pass'] else 'COUPLING_REFINEMENT';p.write(folder/'TRIAL_REPORT.json',result);return result
+
+def parallel_chains(folder,cp,pin,years,factor,provider):
+ contract=p.CODE/'parallel_branches_contract.json';p.need(p.sha(contract)==p.sha(ROOT/contract.name),'PARALLEL_SCHEDULE_DRIFT');allocation=p.read(contract)[provider];jobs=[]
+ for branch,cpu in [('coarse',allocation['coarse_cpu']),('halves',allocation['halves_cpu'])]:
+  spec={'branch':branch,'folder':str(folder),'checkpoint':str(cp),'pin':pin,'years':years,'factor':factor,'provider':provider,'cpu':cpu};path=folder/(branch+'_chain_spec.json');p.write(path,spec);env=os.environ.copy();env['ARCANA_G15R_JOB_CPU']=str(cpu)
+  so=(folder/(branch+'_chain.stdout')).open('x');se=(folder/(branch+'_chain.stderr')).open('x');job=subprocess.Popen(['/usr/bin/taskset','-c',str(cpu),sys.executable,str(Path(__file__).resolve()),'--chain-spec',str(path)],env=env,stdout=so,stderr=se);jobs.append((branch,job,so,se))
+ entries={};failures=[]
+ for branch,job,so,se in jobs:
+  rc=job.wait();so.close();se.close();path=folder/(branch+'_chain_result.json')
+  if rc!=0 or not path.exists():failures.append({'branch':branch,'exit_code':rc})
+  else:entries.update(p.read(path))
+ p.need(not failures,'INDEPENDENT_CHAIN_PROCESS:'+str(failures));return entries
+
+def chain(spec):
+ gates();folder=Path(spec['folder']);cp=Path(spec['checkpoint']);pin=spec['pin'];provider=spec['provider'];years=spec['years'];factor=spec['factor'];rows={}
+ stages=[('coarse',years,8*factor)] if spec['branch']=='coarse' else [('half_1',years/2,4*factor),('half_2',years/2,4*factor)]
+ for label,dt,n in stages:
+  row,end,endpin=step(folder/label,cp,pin,dt,n,provider);rows[label]={'row':row,'checkpoint':str(end) if end else None,'pin':endpin}
+  if not row['screen_pass']:break
+  cp,pin=end,endpin
+ p.write(folder/(spec['branch']+'_chain_result.json'),rows)
 
 def provider_trial(spec):
  gates();folder=Path(spec['folder']);folder.mkdir();cp=Path(spec['checkpoint']);pin=spec['pin'];provider=spec['provider'];result={'screen_pass':False,'spec':spec}
@@ -122,8 +147,9 @@ def main(attempt,reuse_first=None):
  p.write(ROOT/('ACCEPTED_REGIONAL_CHECKPOINT_INDEX_'+attempt+'.json'),{'providers':history,'not_WORLD_HISTORY':True,'predictor_states_excluded':True,**p.SCOPE});p.write(ROOT/('TRAJECTORY_REPORT_'+attempt+'.json'),{'status':status,'screen_pass':qualified,'accepted_regional_experimental_years':accepted_year,'native_regional_solves':len(list((ROOT/'NATIVE_SOLVE_LEDGER').glob('*.json'))),'native_budget':288,'attempts':attempts,'restart_results':restart_results,'accepted_energy_summary':energies,'failure':failure,'legacy_additional_time_advance_years':accepted_year,'legacy_flag_interpretation':'regional experimental elapsed time only; WORLD_HISTORY advance remains0; not a global physical run',**p.SCOPE});print('G15R_TRAJECTORY_COMPLETE',status,accepted_year,flush=True)
 
 if __name__=='__main__':
- ap=argparse.ArgumentParser();ap.add_argument('--attempt',default='NEW03');ap.add_argument('--reuse-first-trials',type=Path);ap.add_argument('--trial',type=Path);ap.add_argument('--restart-step',type=Path);x=ap.parse_args()
- if x.trial:provider_trial(p.read(x.trial))
+ ap=argparse.ArgumentParser();ap.add_argument('--attempt',default='NEW03');ap.add_argument('--chain-spec',type=Path);ap.add_argument('--reuse-first-trials',type=Path);ap.add_argument('--trial',type=Path);ap.add_argument('--restart-step',type=Path);x=ap.parse_args()
+ if x.chain_spec:chain(p.read(x.chain_spec))
+ elif x.trial:provider_trial(p.read(x.trial))
  elif x.restart_step:
   spec=p.read(x.restart_step);gates();row,cp,pin=step(Path(spec['folder']),Path(spec['checkpoint']),spec['pin'],spec['years'],8,spec['provider']);p.need(row['screen_pass'],'RESTART_STEP_GATE')
  else:main(x.attempt,x.reuse_first_trials)

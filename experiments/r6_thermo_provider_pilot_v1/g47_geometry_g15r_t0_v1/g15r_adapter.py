@@ -79,7 +79,7 @@ def mechanics(folder,deck,provider,package=None):
  if provider=='CSR':g18.stage_graph(work)
  seq=reserve_solve(work,provider);env={'PATH':os.environ['PATH'],'HOME':os.environ.get('HOME','/home/jlpfritas'),'PYTHONPATH':os.environ['PYTHONPATH'],'PYTHONDONTWRITEBYTECODE':'1','OMP_NUM_THREADS':'1','OPENBLAS_NUM_THREADS':'1','MKL_NUM_THREADS':'1'}
  print('G15R_MECHANICS',seq,provider,folder.name,flush=True)
- run=p.supervise('B',work,[sys.executable,str(Path(__file__).resolve()),'--native-child',provider,'--work',str(work),'--exe',str(ROOT/'providers'/provider/'solve.exe')],env,cpu=60 if provider=='band' else 61,pss_gib=8,timeout=120)
+ run=p.supervise('B',work,[sys.executable,str(Path(__file__).resolve()),'--native-child',provider,'--work',str(work),'--exe',str(ROOT/'providers'/provider/'solve.exe')],env,cpu=int(os.environ.get('ARCANA_G15R_JOB_CPU',60 if provider=='band' else 61)),pss_gib=8,timeout=120)
  p.need(run['exit_code']==0 and (work/'C11B_FINAL_REQUEST').exists() and not (work/'G17_WORKER_FAILED').exists(),'NATIVE_OR_WORKER_FAILURE')
  log=(work/'run.log').read_text();p.need('C11B_FINAL_REASSEMBLY_STOP_BEFORE_EXTRA_SOLVER' in log,'NATIVE_FINAL_REFRESH');package=copy.deepcopy(package or p.read(c10.OUT/'COMPLETE_CANDIDATE_INPUT_PACKAGE.json'));mesh=parse_feg((deck/'regional.feg').read_text(),mode='SHELLS_READY')
  for item,node in zip(package['G4_mapping']['nodes'],mesh.nodes,strict=True):p.need(item['local_id']==node.node_id,'NODE_BINDING');item['runtime_lat_lon_deg']=[node.latitude_deg,node.longitude_deg]

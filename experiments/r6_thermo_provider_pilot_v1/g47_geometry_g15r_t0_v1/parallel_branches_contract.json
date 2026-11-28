@@ -1,0 +1,17 @@
+{
+ "id":"G15R_DISJOINT_INDEPENDENT_BRANCH_SCHEDULE_V1",
+ "parent_program_contract":"2cafffa6b66a7f4228ea8cf69ed49c3d0fd97e8e621555124676f6513da86fb0",
+ "reason":"A native campaign stopped at its prerequisite; allocate additional free physical cores to mathematically independent G15 coarse and two-half branches",
+ "band":{"coarse_cpu":52,"halves_cpu":53},
+ "CSR":{"coarse_cpu":54,"halves_cpu":55},
+ "coordinators_and_sequential_parity":[60,61],
+ "offline_cpu":62,
+ "maximum_concurrent_native_jobs":4,
+ "per_job_PSS_GiB":8,
+ "aggregate_reserved_native_PSS_GiB":32,
+ "host_reserve":"unchanged max64GiB,25%initial available",
+ "timeout_each_native_s":120,
+ "method_unchanged":"coarse midpoint solve and the sequential two-half midpoint chain start from the same immutable checkpoint; independent processes; compare only after both join. Doubled-resolution stage starts only after baseline PASS. Accept only after original provider/halving/energy/field/matrix gates.",
+ "stopping":"native288 cap,162years,one common backoff per macro unchanged; no speculative later macro; preserve failed concurrent branch outputs",
+ "historical_runtime_source_and_numerical_inputs_unchanged":true
+}
