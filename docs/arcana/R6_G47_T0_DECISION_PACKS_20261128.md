@@ -65,3 +65,5 @@ Proposta concreta, non scelta fisica. Le alternative e i costi sono nei tre pacc
 | T0-10 / P3 | Masked/event-aware native-state manifest and region/epoch/process query proposal | support/clock/events, hashes, engine ABI, bytes, uncertainty, convergence, anchor IDs | UNKNOWN never filled; D12 source masks preserved; immutable parent/anchor consistency; missing resolution returned explicitly; storage benchmark before long run |
 
 P1 sceglie la famiglia interna; P2 ne dipende e rimane termochimicamente accoppiato; P3 può progredire come contratto, mentre i trasferimenti fisici restano non qualificati. Nessuna decisione viene risolta da una tolleranza numerica più permissiva.
+
+Consultazione delle fonti: metadati/abstract primari e pagine degli autori, con alcuni endpoint full-text limitati e catalogo EarthScope interattivo. Non sono stati importati profili numerici, database EOS o calibrazioni reologiche profonde; prima di un inizializzatore occorrono versioni, dati, licenze e domini di validità esatti. I riferimenti sostengono le alternative, non una qualifica numerica già eseguita.

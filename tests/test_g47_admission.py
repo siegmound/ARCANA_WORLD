@@ -9,7 +9,9 @@ import g15r_adapter as adapter
 import t0_packs
 
 @pytest.fixture
-def seed():
+def seed(tmp_path,monkeypatch):
+ (tmp_path/'controlled.bcs').write_bytes(b'preserved bounded regional boundary fixture\n')
+ monkeypatch.setattr(adapter.c10,'OUT',tmp_path)
  return {'seed_elapsed_years':0,'seed_kind':'UNEVOLVED_GEOMETRY_THERMAL_CORRECTED_MECHANICS','metric':'FB2_slopey_divided_by_sinA','predictor_in_accepted_ledger':False,'mask_sha256':program.sha(adapter.c10.OUT/'controlled.bcs'),'complete_fields':adapter.CON['checkpoint_fields'],'clock_years':0,'expected_clock_years':0}
 
 def test_initial_seed_and_existing_proposal_have_distinct_authorities(seed):
