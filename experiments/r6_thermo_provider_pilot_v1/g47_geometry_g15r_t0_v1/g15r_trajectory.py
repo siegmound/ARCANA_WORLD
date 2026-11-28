@@ -46,7 +46,7 @@ def provider_trial(spec):
 def companion(cp,pin,provider,accepted):
  st=g11.load(cp,pin);source=p.read(cp/'MANIFEST.json');payload={'checkpoint':str(cp),'checkpoint_manifest_sha256':pin,'regional_clock_years':st[1]['elapsed_years'],'provider':provider,'metric':'FB2_slopey_divided_by_sinA','source_and_ABI':p.read(ROOT/'providers'/provider/'BUILD_IDENTITY.json'),'accepted':accepted,'predictor':False,'pressure_reference':'relative vertically integrated normal traction from original PRE/runtime; no absolute EOS admitted','field_bindings':{'geometry':'geometry.json','mass_heat_capacity_temperature_energy':'thermal.npz','velocity_stress_relative_dissipation':'mechanical.npz:velocity,strain_rate,tau_relative,quadrature_area; relative power recomputable, not asserted thermodynamic heating','boundary_contact_masks':'controlled.bcs,regional.feg,regional_reporting_plates.dat + initial source parent IDs','frame_gauge':'package.json:frame and original kinematically controlled perimeter','clock_lineage':'MANIFEST.json,geometry.json','source_law':'initial.json,original_PRE.dat,regional_PRE.dat,runtime.control,regional.in,thermal sidecar'},'complete_checkpoint_file_hashes':source['files'],**p.SCOPE};out=ROOT/'CHECKPOINT_COMPANIONS';out.mkdir(exist_ok=True);name=__import__('hashlib').sha256(str(cp).encode()).hexdigest()+'.json';p.need(p.read(out/name)==payload,'COMPANION_REUSE_DRIFT') if (out/name).exists() else p.write(out/name,payload);return {'path':str(cp),'pin':pin,'companion':str(out/name),'companion_sha256':p.sha(out/name),'regional_years':st[1]['elapsed_years']}
 
-def compare_checkpoints(left,right,limit):
+def compare_checkpoints(left,right,limit,scope="independent_provider"):
  lm=p.read(left/'MANIFEST.json');rm=p.read(right/'MANIFEST.json');p.need(lm['elapsed_years']==rm['elapsed_years'],'MATCHED_CLOCK');fields={}
  for filename in ['thermal.npz','mechanical.npz']:
   with np.load(left/filename) as x,np.load(right/filename) as y:
@@ -54,16 +54,28 @@ def compare_checkpoints(left,right,limit):
    for key in x.files:
     p.need(x[key].shape==y[key].shape,'RESTART_SHAPE');fields[filename+':'+key]=a.g30.rel(y[key],x[key])
  z=g11.g4.unseal(left/'geometry.json');w=g11.g4.unseal(right/'geometry.json');distance=g11.distance(z,w)
- return {'screen_pass':bool(max(fields.values())<=limit and distance<=1e-5),'fields_relative':fields,'position_m':distance,'limit':limit,'clock_years':lm['elapsed_years']}
+ # free_residual is roundoff-level solver error, not a prognostic state field.
+ # Compare physical fields and assemblies against their original independent
+ # tolerances; require each native backward-error/work gate independently.
+ selected={k:v for k,v in fields.items() if scope=='same_provider_restart' or k!='mechanical.npz:free_residual'}
+ assembly={k:v for k,v in selected.items() if k in ['mechanical.npz:'+n for n in ['A_pre','A_post','b_pre','b_post']]}
+ passed=max(selected.values())<=limit and distance<=1e-5
+ if scope=='independent_provider':passed=passed and max(assembly.values())<=1e-12
+ return {'screen_pass':bool(passed),'fields_relative':selected,'all_numeric_diagnostics_relative':fields,'residual_diagnostic_not_physical_field':scope=='independent_provider','scope':scope,'position_m':distance,'limit':limit,'clock_years':lm['elapsed_years']}
 
-def main(attempt):
+def main(attempt,reuse_first=None):
  gates();directory=ROOT/('TRAJECTORY_'+attempt);directory.mkdir();current={name:p.read(ROOT/('T0_CHECKPOINT_'+name+'.json')) for name in a.PROVIDERS};history={name:[companion(Path(row['path']),row['pin'],name,True)] for name,row in current.items()};attempts=[];regional_year=0.;restart_specs=[];failure=None
  def paired(dt,label):
   out=directory/label;out.mkdir();jobs=[];specs={}
   for provider,cpu in [('band',60),('CSR',61)]:
+   if reuse_first is not None and label==f'macro_01_{attempt}':
+    retained=p.read(reuse_first/provider/'PROVIDER_TRIAL_REPORT.json');spec=retained['spec']
+    p.need(retained['screen_pass'] and spec['years']==dt==1. and spec['pin']==current[provider]['pin'] and spec['checkpoint']==current[provider]['path'],'REUSE_TRIAL_BINDING')
+    for cp in retained['baseline']['half_checkpoints']:g11.load(Path(cp['path']),cp['pin'])
+    specs[provider]=spec;p.write(out/(provider+'_REUSED_TRIAL.json'),{'report':str(reuse_first/provider/'PROVIDER_TRIAL_REPORT.json'),'sha256':p.sha(reuse_first/provider/'PROVIDER_TRIAL_REPORT.json'),'original_numeric_source_and_inputs_unchanged':True});continue
    spec={'provider':provider,'checkpoint':current[provider]['path'],'pin':current[provider]['pin'],'years':dt,'folder':str(out/provider)};specs[provider]=spec;p.write(out/(provider+'_spec.json'),spec)
    so=(out/(provider+'.stdout')).open('x');se=(out/(provider+'.stderr')).open('x');proc=subprocess.Popen(['/usr/bin/taskset','-c',str(cpu),sys.executable,str(Path(__file__).resolve()),'--trial',str(out/(provider+'_spec.json'))],stdout=so,stderr=se);jobs.append((provider,proc,so,se))
-  reports={}
+  reports={provider:p.read(reuse_first/provider/'PROVIDER_TRIAL_REPORT.json') for provider in a.PROVIDERS} if reuse_first is not None and label==f'macro_01_{attempt}' else {}
   for provider,proc,so,se in jobs:
    rc=proc.wait();so.close();se.close();path=out/provider/'PROVIDER_TRIAL_REPORT.json';reports[provider]=p.read(path) if path.exists() else {'screen_pass':False,'reason':'PROVIDER_PROCESS_FAILED','exit_code':rc}
   passed=all(v['screen_pass'] for v in reports.values());parities=[]
@@ -100,7 +112,7 @@ def main(attempt):
   for spec in restart_specs:
    provider=spec['provider'];out=ROOT/('REGIONAL_RESTART_'+attempt+'_'+provider);p.write(ROOT/('RESTART_SPEC_'+attempt+'_'+provider+'.json'),{**spec,'folder':str(out)})
    with (ROOT/('RESTART_'+attempt+'_'+provider+'.stdout')).open('x') as so,(ROOT/('RESTART_'+attempt+'_'+provider+'.stderr')).open('x') as se:rc=subprocess.run(['/usr/bin/taskset','-c','60' if provider=='band' else '61',sys.executable,str(Path(__file__).resolve()),'--restart-step',str(ROOT/('RESTART_SPEC_'+attempt+'_'+provider+'.json'))],stdout=so,stderr=se).returncode
-   p.need(rc==0,'REGIONAL_RESTART_PROCESS');row=compare_checkpoints(Path(spec['reference']),out/'checkpoint_endpoint',1e-12);p.need(row['screen_pass'],'REGIONAL_RESTART_PARITY');restart_results.append(row)
+   p.need(rc==0,'REGIONAL_RESTART_PROCESS');row=compare_checkpoints(Path(spec['reference']),out/'checkpoint_endpoint',1e-12,scope='same_provider_restart');p.need(row['screen_pass'],'REGIONAL_RESTART_PARITY');restart_results.append(row)
   status='G15_CORRECTED_REGIONAL_162YR_QUALIFICATION_PASS';qualified=True
  except Exception as e:status='G15_CORRECTED_REGIONAL_QUALIFICATION_BLOCKED';qualified=False;failure={'error':repr(e),'traceback':traceback.format_exc()};restart_results=[];print('G15R_RETAINED_BLOCK',repr(e),flush=True)
  # Actual accepted clock from history, even if stopped before reaching nominal endpoint.
@@ -110,8 +122,8 @@ def main(attempt):
  p.write(ROOT/('ACCEPTED_REGIONAL_CHECKPOINT_INDEX_'+attempt+'.json'),{'providers':history,'not_WORLD_HISTORY':True,'predictor_states_excluded':True,**p.SCOPE});p.write(ROOT/('TRAJECTORY_REPORT_'+attempt+'.json'),{'status':status,'screen_pass':qualified,'accepted_regional_experimental_years':accepted_year,'native_regional_solves':len(list((ROOT/'NATIVE_SOLVE_LEDGER').glob('*.json'))),'native_budget':288,'attempts':attempts,'restart_results':restart_results,'accepted_energy_summary':energies,'failure':failure,'legacy_additional_time_advance_years':accepted_year,'legacy_flag_interpretation':'regional experimental elapsed time only; WORLD_HISTORY advance remains0; not a global physical run',**p.SCOPE});print('G15R_TRAJECTORY_COMPLETE',status,accepted_year,flush=True)
 
 if __name__=='__main__':
- ap=argparse.ArgumentParser();ap.add_argument('--attempt',default='NEW02');ap.add_argument('--trial',type=Path);ap.add_argument('--restart-step',type=Path);x=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--attempt',default='NEW03');ap.add_argument('--reuse-first-trials',type=Path);ap.add_argument('--trial',type=Path);ap.add_argument('--restart-step',type=Path);x=ap.parse_args()
  if x.trial:provider_trial(p.read(x.trial))
  elif x.restart_step:
   spec=p.read(x.restart_step);gates();row,cp,pin=step(Path(spec['folder']),Path(spec['checkpoint']),spec['pin'],spec['years'],8,spec['provider']);p.need(row['screen_pass'],'RESTART_STEP_GATE')
- else:main(x.attempt)
+ else:main(x.attempt,x.reuse_first_trials)

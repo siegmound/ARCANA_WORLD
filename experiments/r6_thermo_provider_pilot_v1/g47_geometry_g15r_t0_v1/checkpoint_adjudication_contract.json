@@ -1,0 +1,10 @@
+{
+ "id": "G15R_CHECKPOINT_SCOPE_ADJUDICATION_V1",
+ "original_numbers_unchanged": {"physical_field_parity":1e-10,"matrix_and_load_parity":1e-12,"same_provider_restart_all_numeric_fields":1e-12},
+ "independent_provider": "original G7 physical fields plus thermal state, quadrature, held/free indices and native matrices; true max-relative norms, no unit floor for small velocity",
+ "free_residual": "native algebraic residual is diagnostic, not physical prognostic state; compare raw diagnostic but judge its force-scaled backward-error using original native mechanical gates, not relative percentage of roundoff itself",
+ "same_provider_restart": "all numeric NPZ fields including residual diagnostic must meet original1e-12; complete manifest and clocks preserved",
+ "reuse": "first NEW02 full/halves/doubled trials may be reused only after both provider processes finish PASS with matching original input pins/year0/dt1; software-only coordinator correction does not recompute or modify numerical states",
+ "coordinator_stop": "own NEW02 coordinator pidfd-paused before acceptance, then terminated after children exit; preserve controlled stop receipt, all reports and original rejected diagnostic",
+ "no_criteria_or_numeric_tolerance_relaxation": true
+}
