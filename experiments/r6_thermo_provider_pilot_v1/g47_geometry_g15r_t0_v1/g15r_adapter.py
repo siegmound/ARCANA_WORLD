@@ -1,5 +1,5 @@
 """Corrected regional adapter: fresh native solve for each geometry/thermal state."""
-import argparse,copy,json,os,shutil,subprocess,sys,traceback
+import argparse,copy,json,os,shutil,subprocess,sys,traceback,fcntl
 from pathlib import Path
 import numpy as np
 sys.path.insert(0,str(Path(__file__).parents[1]));import arcana_g47_program as p
@@ -60,7 +60,13 @@ def init_providers():
  p.write(ROOT/'C10_ADDITIONAL_PARENT_VERIFIED.json',{'path':str(c10.OUT),'manifest_sha256':a.PIN,'full_member_hashes_verified':True,'members':len(m['files'])})
 
 def reserve_solve(work,provider):
- ledger=ROOT/'NATIVE_SOLVE_LEDGER';ledger.mkdir(exist_ok=True);n=len(list(ledger.glob('*.json')))+1;p.need(n<=288,'NATIVE_SOLVE_BUDGET');p.write(ledger/f'{n:04d}.json',{'native_regional_solve':n,'provider':provider,'work':str(work),'global_solve':False});return n
+ ledger=ROOT/'NATIVE_SOLVE_LEDGER';ledger.mkdir(exist_ok=True)
+ with (ROOT/'NATIVE_SOLVE_BUDGET.lock').open('a') as lock:
+  fcntl.flock(lock,fcntl.LOCK_EX);n=len(list(ledger.glob('*.json')))+1;p.need(n<=288,'NATIVE_SOLVE_BUDGET');p.write(ledger/f'{n:04d}.json',{'native_regional_solve':n,'provider':provider,'work':str(work),'global_solve':False})
+ return n
+
+def enforce_parity(row):
+ p.need(all(max(x['A'],x['b'])<=1e-12 for x in row['assembly']) and max(row['fields'].values())<=1e-10,'CSR_BAND_MISMATCH');return True
 
 def mechanics(folder,deck,provider,package=None):
  p.check('B');folder.mkdir();work=folder/'native';work.mkdir();ref=folder/'reference';ref.mkdir();viewdir=folder/g7.C10_NAME;viewdir.mkdir()

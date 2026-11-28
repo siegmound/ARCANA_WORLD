@@ -1,0 +1,29 @@
+{
+  "admission": "no null field, one physical owner per term/interval/support; coverage overlap and duplicate transfer IDs rejected; equal-and-opposite interface work, quantities dimensioned and reference-bound",
+  "canonical_authorized": false,
+  "implementation": "validate_transfer checks structural admission; real geometry/coverage/energy coupling tests remain unqualified",
+  "partitions": [
+    "resolved_mantle",
+    "unresolved_OneBar",
+    "interface_exchange"
+  ],
+  "required_fields": [
+    "transfer_id",
+    "source_engine",
+    "receiver_engine",
+    "region",
+    "epoch_interval",
+    "support",
+    "frame",
+    "pressure_reference",
+    "law_authority",
+    "partition",
+    "work_W",
+    "energy_J",
+    "mass_kg",
+    "parent_hash",
+    "coverage_hash",
+    "canonical_authorized"
+  ],
+  "schema": "ARCANA_INTERFACE_TRANSFER_PROPOSAL_V1"
+}

@@ -1,0 +1,32 @@
+{
+  "domains": [
+    "geology/resources marine-aquatic",
+    "Deep separate authority",
+    "climate/water/erosion/soils/biomes",
+    "flora/fauna",
+    "populations/settlements/civilizations"
+  ],
+  "native_restart": "native state where available, not VTU substitute; retained exact state immutable",
+  "required_lineage": [
+    "parent_checkpoint_sha256",
+    "engine_abi",
+    "field_clock",
+    "serialized_clock",
+    "source_law_pins",
+    "region_support",
+    "epoch_interval",
+    "events",
+    "uncertainty",
+    "convergence",
+    "anchors",
+    "canonical_status"
+  ],
+  "schema": "ARCANA_HISTORY_QUERY_REFINEMENT_PROPOSAL_V1",
+  "storage_bytes": 500000000000,
+  "views": [
+    "stored_exact",
+    "derived_refinement",
+    "missing_resolution"
+  ],
+  "zoom_rule": "new derived branch, parent/anchor consistency and budget checked; absence returned explicitly rather than generated as stored fact"
+}
