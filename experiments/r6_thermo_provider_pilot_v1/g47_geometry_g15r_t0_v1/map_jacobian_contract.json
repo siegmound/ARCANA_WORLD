@@ -1,0 +1,10 @@
+{
+  "id": "G47_RETAINED_NATIVE_Q4_MAP_JACOBIAN_V1",
+  "input": "G47_MAP_CONTROLS.dat from the already executed native L1+AMR1 case",
+  "method": "exact tensor Q4 interpolant of actual native mapping samples at FE_Q4 support nodes, using independent Lagrange derivatives",
+  "orders": [3, 5, 7],
+  "acceptance": "finite strictly positive determinant at every declared volume quadrature point; no assertion of a continuum interval certificate",
+  "negative": "actual artifact copy reflected in one physical coordinate must be rejected for negative determinant",
+  "no_new_native_solve": true,
+  "no_map_or_state_correction": true
+}
