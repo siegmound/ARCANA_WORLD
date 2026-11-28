@@ -48,7 +48,16 @@ def main(attempt='NEW02'):
   else:
    right=file.parent
    # Locate the deck bound by the actual supervised native work's original controls.
-   base=Path(old['band_source_work'])
+   if old.get('band_source_work'):base=Path(old['band_source_work'])
+   else:
+    # Earlier loaded coordinator did not record the direct source pointer.
+    # Bind solely by all exact native input hashes, never by response values.
+    candidates=[]
+    for attempt_dir in [ROOT/'TRAJECTORY_NEW02',ROOT/('TRAJECTORY_'+attempt)]:
+     for deck in attempt_dir.glob('**/band/baseline/half_*/corrector_deck'):
+      if all(p.sha(deck/n)==pins['band'] for n,pins in old['all_native_input_hashes'].items()):candidates.append(deck.parent/'corrector_mechanics')
+    p.need(bool(candidates),'NO_EXACT_INPUT_SOURCE_FOR_RETAINED_PARITY');base=sorted(candidates)[0]
+    for candidate in candidates:a.enforce_parity(a.parity(candidate,right))
   pair=a.parity(base,right);a.enforce_parity(pair);full_matrix_parity.append({'pair':str(file.relative_to(ROOT)),'result':pair})
  report={'screen_pass':True,'scope':'input/lineage/conservation diagnostic audit, NOT override of trajectory qualification','trajectory_verdict':trajectory['status'],'accepted_regional_years':trajectory['accepted_regional_experimental_years'],'native_regional_solves_reserved':len(native),'complete_generated_checkpoints_verified':checkpoint_count,'fresh_T0_array_identity_verified':True,'D12_boundary_mask_runtime_and_reporting_identity_verified':True,'event_horizons_preserved_in_accepted_states':True,'all_pre_and_post_iteration_matrix_parity':full_matrix_parity,'independent_provider_true_relative_parity':parity,'mechanical_audits':mechanics,'thermal_geometry_step_gates':step_gates,'feedback_diagnostics':feedback,'relative_stress_power_is_not_thermodynamic_heat':True,'failed_trials_not_accepted':True,**p.SCOPE}
  p.write(ROOT/('REGIONAL_AUDIT_'+attempt+'.json'),report);print('G15R_INPUT_LINEAGE_AUDIT_PASS',len(mechanics),checkpoint_count,flush=True)
