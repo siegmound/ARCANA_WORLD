@@ -46,7 +46,7 @@ def guards():
 def prepare(attempt):
  for lane in p.ROOTS:p.check(lane)
  a=p.read(p.ROOTS['A']/'GEOMETRY_REPORT.json');b=p.read(p.ROOTS['B']/('TRAJECTORY_REPORT_'+attempt+'.json'));c=p.read(p.ROOTS['C']/'REPORT.json')
- p.need(p.read(p.ROOTS['A']/'GEOMETRY_NEGATIVES_NEW01/REPORT.json')['screen_pass'],'GEOMETRY_NEGATIVES');p.need(p.read(p.ROOTS['B']/('REGIONAL_AUDIT_'+attempt+'.json'))['screen_pass'],'REGIONAL_AUDIT');p.need(p.read(p.ROOTS['A']/'MAP_JACOBIAN_NEW01/REPORT.json')['screen_pass'],'MAP_JACOBIANS');p.need(p.read(p.ROOTS['C']/'PORTABLE_ARCHIVE_FIXTURE_NEW01/REPORT.json')['screen_pass'],'PORTABLE_ARCHIVE_FIXTURE')
+ p.need(p.read(p.ROOTS['A']/'GEOMETRY_NEGATIVES_NEW01/REPORT.json')['screen_pass'],'GEOMETRY_NEGATIVES');p.need(p.read(p.ROOTS['B']/('REGIONAL_AUDIT_'+attempt+'.json'))['screen_pass'],'REGIONAL_AUDIT');p.need(p.read(p.ROOTS['B']/'ADAPTER_CONTENT_NEGATIVE_NEW01/REPORT.json')['screen_pass'],'ACTUAL_CHECKPOINT_CONTENT_NEGATIVE');p.need(p.read(p.ROOTS['A']/'MAP_JACOBIAN_NEW01/REPORT.json')['screen_pass'],'MAP_JACOBIANS');p.need(p.read(p.ROOTS['C']/'PORTABLE_ARCHIVE_FIXTURE_NEW01/REPORT.json')['screen_pass'],'PORTABLE_ARCHIVE_FIXTURE')
  tests=(p.ROOTS['C']/'FOCUSED_TESTS_NEW03.stdout').read_text();p.need('26 passed' in tests and 'failed' not in tests.lower(),'FOCUSED_TESTS')
  guard=guards()
  for lane,root in p.ROOTS.items():
