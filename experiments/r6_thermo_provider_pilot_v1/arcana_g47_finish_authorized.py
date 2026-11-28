@@ -3,13 +3,14 @@ import json,os,subprocess,sys,time
 from pathlib import Path
 import arcana_g47_program as p
 import arcana_g47_archive as archive
-OUT=p.BASE/'ARCANA_G47_DELIVERY_NEW01';VALID=p.EV/'R6_G47_THREE_TRACK_DELIVERY_VALIDATION_NEW01'
+OUT=p.BASE/'ARCANA_G47_DELIVERY_NEW02';VALID=p.EV/'R6_G47_THREE_TRACK_DELIVERY_VALIDATION_NEW01'
 
 def run(script,*args):
- command=['/usr/bin/taskset','-c','62',sys.executable,str(Path(__file__).with_name(script)),*args]
+ command=['/usr/bin/taskset','-c','62',sys.executable,str(Path(__file__).parent/script),*args]
  result=subprocess.run(command);p.need(result.returncode==0,'FINAL_STAGE_FAILED:'+script)
 
 def main():
+ for script in ['g47_geometry_g15r_t0_v1/regional_audit.py','arcana_g47_finalize.py','arcana_g47_delivery.py']:p.need((Path(__file__).parent/script).is_file(),'FINAL_RUNNER_PATH')
  OUT.mkdir(exist_ok=False)
  endpoint=p.ROOTS['B']/'TRAJECTORY_REPORT_NEW03.json'
  while True:
