@@ -1592,3 +1592,8 @@ Full handoff read. Program2cafffa6, geometry8a97043d, G15-Rb892962c, decision-pa
 
 
 2026-11-28 — G15-R NEW03 accepts2regional experimental years after matched halving/doubled-resolution, physical parity and native assembly checks.50native completed at gate, next10yr interval running. Corrected T0 all532pre/post/final A,b equal; earlier overly broad file glob parser failure preserved/corrected.26tests PASS. Portable archive fixture retains directory aliases without inventoring duplicate files. Final pipeline waits; no global/canonical advancement.
+
+
+## 2026-11-29 — Three-track scientific closure and complete local archive
+
+G47 geometry/nested-Q1 prerequisite BLOCKED, no rank expansion. G15-R162yr/198native PASS without backoff; both fresh-process restarts exact across all numeric fields. T0 three packs/ten unselected decisions ready.26tests,6geometry negatives,7initial adapter negatives plus1content negative.14parents+C10, frozen source/runtime and808PID identities guarded. Scientific roots sealed A5292d2ee/B826e6874/C57d52d37, independentvalidationcef59049; full archive d91c40a3e982dd643a1dbd14a5d05bdb8ce75f60885db04a26848595e62c3bdb,1483728629bytes, complete original/extracted inventories PASS. Supplemental content audit98endpoints+2T0. Previous automatic usage-review interruption affected a log read, not running science. GitHub full payload/fresh download pending final delivery. No world/physical/global/material/M01/canonical authority.
