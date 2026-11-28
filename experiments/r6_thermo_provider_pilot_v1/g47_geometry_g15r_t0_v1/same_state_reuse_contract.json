@@ -1,0 +1,10 @@
+{
+ "id":"G15R_EXACT_NATIVE_INPUT_REUSE_V1",
+ "amends_only_cost":"original details proposed an extra CSR solve per accepted band half-state; reuse the independently completed CSR solve only when ALL native input files are byte-identical, binaries/source/worker unchanged and native gates pass",
+ "native_inputs":["regional.feg","regional_PRE.dat","controlled.bcs","runtime.control","regional_reporting_plates.dat","regional.in","regional_thermal_correction.dat"],
+ "check":"SHA256 for every input plus exact bytes equality; full original all-iteration/final A,b parity1e-12 and physical fields1e-10 evaluated, not replaced with input equality",
+ "fallback":"if any input differs, run a fresh cold-start CSR solve on the exact band deck as originally planned; never accept a mismatched state or stale forcing",
+ "failure":"if identical-input numerical parity fails, reject; do not solve again to select a favorable run",
+ "retain":"input hashes, existing solve paths/IDs, parity metrics and observed actual native count; no invented native invocation",
+ "original_numerics_tolerances_budget_and_physical_scope_unchanged":true
+}

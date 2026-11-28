@@ -6,7 +6,7 @@ sys.path.insert(0,str(Path(__file__).parents[1]));import arcana_g47_program as p
 sys.path.insert(0,str(p.CODE));import g15r_adapter as a
 from g15r_adapter import g15,g11,g14,g8,g7
 ROOT=p.ROOTS['B'];DETAIL_PIN='c17306a2050fdf004ef6eb92db7f88d2208244f917d2e28b96f05bfd3e72cf8c'
-SUPPLEMENT_PINS={'checkpoint_adjudication_contract.json': '8c4b4d42fef92a6f0eb32b5171c46a11d54c0d28cc153593ed9f5a205cdb6c8c', 'parallel_branches_contract.json': '0656daa820d35ff9b50aa94f352a909789533bda552c1744e86444727f7812ad'}
+SUPPLEMENT_PINS={'same_state_reuse_contract.json': '5d5cbb4e6df21b050ab2a4f3499817edf80df9200639c7ebd7a9564b5ed88081', 'checkpoint_adjudication_contract.json': '8c4b4d42fef92a6f0eb32b5171c46a11d54c0d28cc153593ed9f5a205cdb6c8c', 'parallel_branches_contract.json': '0656daa820d35ff9b50aa94f352a909789533bda552c1744e86444727f7812ad'}
 
 def gates():
  for name,pin in SUPPLEMENT_PINS.items():p.need(p.sha(p.CODE/name)==pin and p.sha(ROOT/name)==pin,'FROZEN_SUPPLEMENT_DRIFT:'+name)
@@ -128,7 +128,12 @@ def main(attempt,reuse_first=None):
     # Same-state assembly comparison on each accepted band half endpoint.
     for i in [1,2]:
      base=Path(results['band']['spec']['folder'])/'baseline'/('half_'+str(i));target=ROOT/('SAME_STATE_PARITY_'+attempt)/('macro'+str(macro)+'_'+str(len(history['band']))+'_'+str(i));target.parent.mkdir(exist_ok=True)
-     a.mechanics(target,base/'corrector_deck','CSR');cmp=a.parity(base/'corrector_mechanics',target);a.enforce_parity(cmp);p.write(target/'SAME_STATE_PARITY.json',cmp)
+     right=Path(results['CSR']['spec']['folder'])/'baseline'/('half_'+str(i));names=p.read(p.CODE/'same_state_reuse_contract.json')['native_inputs'];hashes={n:{'band':p.sha(base/'corrector_deck'/n),'CSR':p.sha(right/'corrector_deck'/n)} for n in names};identical=all(v['band']==v['CSR'] for v in hashes.values())
+     if identical:
+      p.need(all((base/'corrector_deck'/n).read_bytes()==(right/'corrector_deck'/n).read_bytes() for n in names),'HASH_BYTE_IDENTITY');target.mkdir();cmp=a.parity(base/'corrector_mechanics',right/'corrector_mechanics');cmp.update(exact_native_input_reused=True,existing_CSR_work=str(right/'corrector_mechanics'),all_native_input_hashes=hashes)
+     else:
+      a.mechanics(target,base/'corrector_deck','CSR');cmp=a.parity(base/'corrector_mechanics',target);cmp.update(exact_native_input_reused=False,all_native_input_hashes=hashes)
+     a.enforce_parity(cmp);p.write(target/'SAME_STATE_PARITY.json',cmp)
     for name in current:
      for row in results[name]['baseline']['half_checkpoints']:history[name].append(companion(Path(row['path']),row['pin'],name,True))
      current[name]={'path':results[name]['accepted_checkpoint'],'pin':results[name]['accepted_pin']}
