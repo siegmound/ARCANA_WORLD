@@ -41,6 +41,15 @@ def source_and_seed_gate(meta):
  p.need(meta['clock_years']==meta['expected_clock_years'],'RESTART_CLOCK_MISMATCH')
  return True
 
+def admit_checkpoint(cp,pin,provider):
+ """Bind actual checkpoint contents to fresh corrected T0, not metadata labels."""
+ p.need(provider in PROVIDERS,'UNKNOWN_REGIONAL_PROVIDER');state=g11.load(cp,pin);seed=ROOT/('checkpoint_t0_'+provider)
+ p.need(p.sha(cp/'initial.json')==p.sha(seed/'initial.json'),'CONTAMINATED_OR_WRONG_METRIC_INITIAL_CONTENT')
+ for name in ['package.json','controlled.bcs','runtime.control','regional_reporting_plates.dat','original.feg','original_PRE.dat','regional.in']:
+  p.need(p.sha(cp/name)==p.sha(seed/name),'CHECKPOINT_SOURCE_MASK_OR_CONTROL_DRIFT:'+name)
+ p.need(0<=state[1]['elapsed_years']<=162 and state[1]['elapsed_years']<state[1]['event_horizon_year'],'REGIONAL_CHECKPOINT_CLOCK_OR_EVENT')
+ return state
+
 def init_providers():
  out=ROOT/'providers';out.mkdir(exist_ok=True)
  for name,parentname in PROVIDERS.items():

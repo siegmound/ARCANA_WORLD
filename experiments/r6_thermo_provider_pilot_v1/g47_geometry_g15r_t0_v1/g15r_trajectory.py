@@ -18,7 +18,7 @@ def configure(provider):
  g11.mechanical=correct
 
 def step(folder,cp,pin,years,steps,provider):
- configure(provider);return g15.step(folder,cp,pin,years,steps,None,None,None,None,None,None,{'native_solves_attempted':0})
+ a.admit_checkpoint(cp,pin,provider);configure(provider);return g15.step(folder,cp,pin,years,steps,None,None,None,None,None,None,{'native_solves_attempted':0})
 
 def trial(folder,cp,pin,years,factor,provider):
  folder.mkdir();start=g11.load(cp,pin);current=cp;curpin=pin;rows=[];result={'screen_pass':False,'provider':provider,'years':years,'factor':factor,'start_year':start[1]['elapsed_years']}
