@@ -1,0 +1,78 @@
+{
+  "baseline": "63b9f0c90fdbf1b6509874920bbb1213f2300ebd",
+  "parents": {
+    "R6_P1R2_COMPLETE_PROVIDERS_20261129_NEW01": "91ea1c13f1d074debd55ad89a719fb61e518299989ae743426aa034435845a37",
+    "R6_G48_S0_S1_SMALL_OPERATORS_20261129_NEW01": "f42f8be39996c68be3d341ef282bf13f60a8d7b857e820d8903309bc715eb47a",
+    "R6_G46_CONSTRAINED_GAUGE_DATUM_NEW01": "0beac13818951c0d28c366d8bed6741b506e8e4d69190d2c9699e5d4135fa96f",
+    "R6_G15R_CORRECTED_REGIONAL_20261128_NEW01": "826e6874f444c2b21c6633ea3a816acc1f20dec412e629ce7b5232a919b4add4",
+    "R6_HISTORYSTORE_PROTOTYPE_20261129_NEW01": "c0a3e930845d244001481b9f8428ec5affd61a452d03746d194ce1c6bd3135bd"
+  },
+  "root": "/home/jlpfritas/HPC-POMDP/Arcana/ARCANA_WORLD_EVIDENCE/R6/R6_P1R3_G48S2_HISTORYR2_20261129_NEW01",
+  "cpus": [
+    56,
+    57,
+    58
+  ],
+  "threads": 1,
+  "A": {
+    "PT": [
+      [
+        25000000000.0,
+        2000
+      ],
+      [
+        125000000000.0,
+        2000
+      ]
+    ],
+    "seeds": [
+      11,
+      47
+    ],
+    "max_rounds": 20,
+    "max_columns": 6000,
+    "max_local_iterations": 100,
+    "balance": 1e-10,
+    "tangent_RT": 1e-06,
+    "stationarity_RT": 1e-06,
+    "multistart_G": 1e-08,
+    "composition_L1": 0.0001,
+    "core_sources": [
+      "10.1126/sciadv.adu1998",
+      "10.1029/2024JB030419",
+      "10.1029/2024JB029436"
+    ],
+    "max_source_requests": 24,
+    "max_radial": 0
+  },
+  "B": {
+    "reused": 6,
+    "new_operators": 2,
+    "uniform_cells": 48,
+    "new_gauss": 16,
+    "retain_L2": true,
+    "natural": "broken DG Q1 symmetric interior penalty surface Helmholtz; fractional generalized eigenspectrum with shift 1",
+    "rank_tol": 1e-10,
+    "beta_screen": 1e-08,
+    "original_gate": 1e-10
+  },
+  "C": {
+    "native_calls": 1,
+    "rank": 1,
+    "checkpoint_time_s": 0.001,
+    "stop_s": 0.002,
+    "steps_total": 2,
+    "fields_tol": 1e-08,
+    "integrals_tol": 1e-08,
+    "codecs": [
+      "zlib6",
+      "lzma3"
+    ],
+    "chunk_bytes": 262144,
+    "consecutive_G15": 3,
+    "storage_limit_bytes": 4000000000
+  },
+  "seconds_each": 600,
+  "memory_GiB_each": 2,
+  "canonical_advance": 0
+}

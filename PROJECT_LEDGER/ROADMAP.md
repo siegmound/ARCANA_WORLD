@@ -65,3 +65,5 @@ A_FULL_MANTLE_ADAPTIVE; D024/D025ACTIVE; physical_T1=null; all physical/canonica
 2026-11-29 — Native solution grids evaluated separately. Strict chemicalequilibrium/tangent gates fail, some SLB2024endmembers unavailable at125GPa; all outcomes retained. Before only two referencepoint retries, freeze conservedcomponent energy conditioning and activeKKT polishing with identical G/physics/tolerances, within512nonlinears. Alloy volumetricdata do not cover benchmarkNi5%,fullhotcore orcaloric/solid-liquidGibbs; no radialauthorized gate met.
 
 2026-11-29 — P1-R2/G48-S0S1/HistoryStore scientific tests concluded. P1-R2 gates block radial closure: 270/282 finite tables and 29 local derivative checks, equilibrium and full core calibration still open. G48 six finite operators pass, no native or uniform AMR qualification. HistoryStore six layouts verified, 27 tests pass. G15-R and direct P1-B parents reverified. See the [three-lane handoff](../docs/arcana/R6_P1R2_G48_S0S1_HISTORYSTORE_CLOSURE_20261129.md).
+
+2026-11-29 — Frozen P1-R3, G48-S2 and HistoryStore-R2 isolated qualification contract. P1-B, G15-R, canon and physical scope preserved.

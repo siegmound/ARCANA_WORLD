@@ -1631,3 +1631,5 @@ Evidence commitd87e06f041e47441779678bf668c9a87f82a01cd published with full1,483
 2026-11-29 — P1-R2/G48-S0S1/HistoryStore scientific tests concluded. P1-R2 gates block radial closure: 270/282 finite tables and 29 local derivative checks, equilibrium and full core calibration still open. G48 six finite operators pass, no native or uniform AMR qualification. HistoryStore six layouts verified, 27 tests pass. G15-R and direct P1-B parents reverified. See the [three-lane handoff](../docs/arcana/R6_P1R2_G48_S0S1_HISTORYSTORE_CLOSURE_20261129.md).
 
 2026-11-29 — Tre bundle pubblicati su Git LFS, nuovo download e tutti i manifest verificati. 27 test ripetuti sulla copia estratta. Gate P1-R2 radiale chiuso, G48 finito e HistoryStore sperimentale qualificati nei rispettivi ambiti. [Handoff](../docs/arcana/R6_P1R2_G48_S0S1_HISTORYSTORE_CLOSURE_20261129.md) · [Receipt e manifest](../experiments/p1r2_g48_history_v1/fair_delivery_receipt.json)
+
+2026-11-29 — Frozen P1-R3, G48-S2 and HistoryStore-R2 isolated qualification contract. P1-B, G15-R, canon and physical scope preserved.
