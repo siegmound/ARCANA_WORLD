@@ -1,0 +1,14 @@
+{
+ "schema":"P1B_REDUCED_FE_MANTLE_VARIANT_V1",
+ "freeze_before_new_provider_or_planet_evaluation":true,
+ "reason":"Mg-Si-O/pureFe cold branches failed R/g closure within original365GPa core and150GPa mantle domains; retain all9failures; do not extend those limits or rescale density",
+ "source":"same pinned SLB_2011 source, no new unverified alloy EOS",
+ "new_endmembers":["fayalite","fe_wadsleyite","fe_ringwoodite","ferrosilite","hp_clinoferrosilite","fe_akimotoite","fe_perovskite","fe_post_perovskite","wuestite"],
+ "chemistry":"three-component MgO-FeO-SiO2 pure-endmember Gibbs vertices, Mg/Si1.2; bulk Fe/(Mg+Fe)0.1/0.2/0.3; all mantle Fe2+ as declared diagnostic hypothesis; pureFe core. Exact Mg,Fe,Si,O mass closure. No fabricated solid-solution entropy or density correction",
+ "temperature_K":1000,
+ "scope":"reduced chemical separation diagnostic; no full phase or solid solution coverage; no canonical redox/composition/temperature selection; all full T0 gates false",
+ "qualification":"same1e-6 interpolation and1e-4 thermodynamic derivative tests on new phases before any new radial evaluation; abort on failure",
+ "budgets":"main total unchanged; carry ALL previous case/integration/RHS counters into new journal; reserve conservative1900 prior EOS qualification points including failed attempts, at most2196 remaining; extra comparisons only after closure passes",
+ "case_plan":["Fe0.1","Fe0.2","Fe0.3","if one closes, original rtol1e-7/1e-8/1e-9 and center50m, surface1bar; use solved parameters for sensitivity reruns"],
+ "native_ASPECT_calls":0,"M01_calls":0,"time_advance_years":0
+}

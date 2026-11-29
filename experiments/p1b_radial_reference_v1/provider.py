@@ -67,3 +67,13 @@ class Provider:
   for group,rows in self.groups.items():
    for row in rows:np.savez_compressed(folder/(row['name']+'.npz'),P=row['grid'],properties=row['values'])
   (folder/'AUDIT.json').write_text(json.dumps({'T_K':self.T,'Mg_Si':self.mgsi,'holdouts':self.holdouts,'rejected_constructions':self.rejections,'constructed_states':self.constructed_states,'full_T0_provider_qualified':False},indent=2))
+ def load(T,mgsi=1.2):
+  """Load only a passed independent qualification's tables; no reconstruction."""
+  source=ROOT/'qualification_attempt03';report=json.loads((source/'RESULT.json').read_text());assert report['status']=='PASS'
+  obj=Provider.__new__(Provider);obj.T=T;obj.mgsi=mgsi;obj.groups={};obj.rejections=[];obj.holdouts=[];obj.constructed_states=0
+  for group,names,module in [('mantle',ADD['mantle']['endmembers'],SLB_2011),('core',['bcc_iron','fcc_iron','hcp_iron','liquid_iron'],SE_2015)]:
+   rows=[]
+   for name in names:
+    d=np.load(source/('tables_T'+str(T))/(name+'.npz'));m=getattr(module,name)();rows.append({'name':name,'mineral':m,'spline':CubicSpline(d['P'],d['properties'],axis=0,extrapolate=False),'grid':d['P'],'values':d['properties'],'mass':m.params['molar_mass'],'formula':m.params['formula']})
+   obj.groups[group]=rows
+  obj.vertices=obj._vertices();return obj
