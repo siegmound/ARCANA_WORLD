@@ -4,6 +4,7 @@ from setup import Path, CONTRACT, metrics, save
 from base import ROOT
 from history_r2 import Archive, digest, sha
 import cProfile
+import hashlib
 import itertools
 import json
 import os
@@ -49,6 +50,21 @@ class Coordinator(Archive):
             finally:
                 pending.unlink(missing_ok=True)
 
+    def publish_many(self, manifests):
+        self.db.execute("BEGIN IMMEDIATE")
+        try:
+            old={key:json.loads(text) for key,text in self.db.execute("SELECT * FROM states")}
+            for key,value in manifests.items():
+                if key in old and old[key]!=value:
+                    raise ValueError("CHECKPOINT_CONFLICT")
+            self.validate_graph({key:value["parents"] for key,value in (old|manifests).items()})
+            self.db.executemany("INSERT INTO states VALUES (?,?)",
+                                ((key,json.dumps(value)) for key,value in manifests.items() if key not in old))
+            self.db.commit()
+        except BaseException:
+            self.db.rollback()
+            raise
+
     def ingest(self, executor, sources, codec):
         if codec not in CONTRACT["history"]["codecs"]:
             raise ValueError("CODEC")
@@ -78,8 +94,14 @@ class Coordinator(Archive):
                 raise ValueError("CHUNK_ORDER")
             self.install(ref,packed)
             manifests[key[0]]["files"][key[1]]["chunks"].append(ref)
-        for name,_,_ in sources:
-            self.publish(name,manifests[name])
+        for record in manifests.values():
+            for file in record["files"].values():
+                checksum=hashlib.sha256()
+                for ref in file["chunks"]:
+                    checksum.update(self.read(ref))
+                if checksum.hexdigest()!=file["sha"]:
+                    raise ValueError("PREPUBLICATION_HASH")
+        self.publish_many(manifests)
         return len(tasks)
 
 
@@ -108,7 +130,7 @@ os._exit(33)
         return result.returncode==33 and db.execute("SELECT count(*) FROM states WHERE id='aborted'").fetchone()[0]==0
 
 
-def run(dest):
+def run(dest,counts=None):
     sources=list(sealed_sources())
     baselines={}
     logical=sum((root/rel).stat().st_size for _,root,rec in sources for rel in rec["files"])
@@ -119,7 +141,7 @@ def run(dest):
             profile.runcall(store.ingest,executor,sources,codec)
             profile.dump_stats(str(dest/(codec+".prof")))
             store.db.close()
-        for n in CONTRACT["rank_counts"]:
+        for n in counts or CONTRACT["rank_counts"]:
             started=time.perf_counter()
             root=dest/f"{codec}_{n}_db"
             store=Coordinator(root)
@@ -152,4 +174,4 @@ def run(dest):
 
 
 if __name__=="__main__":
-    run(Path(sys.argv[1]))
+    run(Path(sys.argv[1]), [int(x) for x in sys.argv[2].split(",")] if len(sys.argv)>2 else None)

@@ -9,7 +9,6 @@ import signal
 import subprocess
 import time
 from collections import defaultdict, deque
-from contextlib import contextmanager
 from dataclasses import dataclass
 
 THREAD_VARS = ("OPENBLAS_NUM_THREADS", "OMP_NUM_THREADS", "MKL_NUM_THREADS",

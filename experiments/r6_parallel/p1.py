@@ -69,13 +69,18 @@ def diagnose():
     return bad
 
 
-def run(dest):
+def oracle_states():
     oracle = []
     for version in CONTRACT["P1"]["provider_versions"]:
         rows=json.loads((ROOT/(version+".json")).read_text())
         for row in rows:
             for seed, ref in zip((11,47),row["states"],strict=True):
                 oracle.append(((version,row["P"],row["T"],seed),ref))
+    return oracle
+
+
+def run(dest):
+    oracle=oracle_states()
     representative=[]
     for idx in range(64):
         version,p,t,seed = oracle[idx%len(oracle)][0]
@@ -113,6 +118,12 @@ def run(dest):
     for task in representative[:3]+ptx[:4]:
         profile.runcall(item,task.payload)
     profile.dump_stats(str(dest/"kernels.prof"))
+    qualify_fine(dest)
+
+
+def qualify_fine(dest):
+    oracle=oracle_states()
+    started=time.perf_counter()
     with Executor(item,8,100000) as executor:
         batch=0
         def evaluate(kind,payloads):
@@ -128,6 +139,7 @@ def run(dest):
                 state={"error":repr(exc),"pass_local":False}
             rows.append({"input":[version,p,t,seed],"parity":parity(ref,state),"state":state})
     save(dest/"fine.json",rows)
+    save(dest/"fine_metrics.json",metrics(executor,started,sum(x[0] for x in executor.stats.values())))
     save(dest/"root_diagnostic.json",diagnose())
     path=[("SLB_2011",p*1e9,t,seed) for p,t in [(40,2000),(60,2050),(90,2100),(110,2150)]
           for seed in [11,47]]
@@ -137,4 +149,4 @@ def run(dest):
 
 
 if __name__=="__main__":
-    run(Path(sys.argv[1]))
+    (qualify_fine if len(sys.argv)>2 and sys.argv[2]=="fine" else run)(Path(sys.argv[1]))

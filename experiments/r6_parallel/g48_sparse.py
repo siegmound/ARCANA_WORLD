@@ -10,7 +10,6 @@ import sys
 import time
 import numpy as np
 from scipy import sparse as sp
-from scipy.linalg import block_diag
 from scipy.sparse.linalg import LinearOperator, eigsh, splu, spsolve
 
 
@@ -150,6 +149,7 @@ def reduced(cells,q,executor):
     pint=np.zeros(npres)
     min_det=np.inf
     face_data=[]
+    cell_data=[]
     tasks=[Task(("volume",i),(cell,q,None)) for i,cell in enumerate(cells)]
     tasks.extend(Task(("face",i,side),(cells[i],q,side)) for i,side in faces)
     rows=executor.map(tasks)
@@ -164,6 +164,7 @@ def reduced(cells,q,executor):
         F+=E.T@f
         pint+=Ep.T@p
         min_det=min(min_det,j)
+        cell_data.append((E,Ep,a,b))
     ds=[]
     masses=[]
     for (i,side),(_,out) in zip(faces,rows,strict=True):
@@ -171,12 +172,30 @@ def reduced(cells,q,executor):
         E=local_lift(C[maps[i]])
         ds.append(sp.csr_matrix(d)@E)
         masses.append(ml)
-        face_data.append((E,H,mu,w,normal,X))
+        face_data.append((E,d,H,mu,w,normal,X))
     D=sp.vstack(ds,format="csr")
-    Ml0=sp.block_diag(masses,format="csr")
+    Ml0=sp.block_diag([sp.csr_matrix(m) for m in masses],format="csr")
     Dc=Lift.T@D
     Ml=Lift.T@Ml0@Lift
     return locals()
+
+
+def action(d,state):
+    nv,npres=d["nv"],d["npres"]
+    u,p,lam=state[:nv],state[nv:nv+npres],state[nv+npres:]
+    node=np.zeros(nv)
+    pressure=np.zeros(npres)
+    normal=np.zeros(d["D"].shape[0])
+    discontinuous=d["Lift"]@lam
+    for E,Ep,A,B in d["cell_data"]:
+        local_u=E@u
+        node+=E.T@(A@local_u+B.T@(Ep@p))
+        pressure+=Ep.T@(B@local_u)
+    for i,(E,D,*_) in enumerate(d["face_data"]):
+        face=slice(4*i,4*i+4)
+        node+=E.T@(D.T@discontinuous[face])
+        normal[face]=D@E@u
+    return np.r_[node,pressure,d["Lift"].T@normal]
 
 
 def diagnostic(d,cells,spectrum=True):
@@ -198,9 +217,15 @@ def diagnostic(d,cells,spectrum=True):
         return {**out,"residuals":residual,"pass":False}
     if spectrum:
         if len(cells)<=48:
-            from stability import metric
+            from stability import fraction,metric
             row=metric(A.toarray(),M.toarray(),B.toarray(),Dc.toarray(),Mp.toarray(),Ml.toarray())
             out.update(beta_L2=row["beta"],nullity=row["nullity"])
+            weights=np.concatenate([v[4] for v in d["face_data"]])
+            points=np.concatenate([v[6] for v in d["face_data"]])
+            trace=sp.block_diag([sp.csr_matrix(v[3]) for v in d["face_data"]],format="csr")@d["Lift"]
+            natural,_=fraction(points,weights,trace.toarray(),Ml.toarray(),16)
+            norm_row=metric(A.toarray(),M.toarray(),B.toarray(),Dc.toarray(),Mp.toarray(),natural)
+            out.update(beta_Hminus16=norm_row["beta"],nullity_Hminus16=norm_row["nullity"])
         else:
             W=splu((A+M).tocsc())
             schur=LinearOperator((J.shape[0],)*2,matvec=lambda x:J@W.solve(J.T@x),dtype=float)
@@ -219,12 +244,14 @@ def diagnostic(d,cells,spectrum=True):
     lam=state[nv+npres:]
     traction_dg=d["Lift"]@lam
     reaction=-Dc.T@lam
+    trial=np.sin(np.arange(K.shape[1])+.73)
+    residual["local_action"]=np.linalg.norm(action(d,trial)-K@trial)/max(np.linalg.norm(K@trial),1)
     residual["original"]=np.linalg.norm(K@state-rhs)/max(np.linalg.norm(rhs),1)
     residual["old_DG"]=np.linalg.norm(d["D"]@u)/max(np.linalg.norm(u),1)
     residual["gauge"]=np.linalg.norm(G.T@x[-4:])/max(np.linalg.norm(rhs),1)
     test=np.sin(np.arange(nv)+.234)
     force,moment,work=np.zeros(3),np.zeros(3),0.
-    for i,(E,H,mu,w,normal,X) in enumerate(d["face_data"]):
+    for i,(E,_,H,mu,w,normal,X) in enumerate(d["face_data"]):
         tq=-(mu@traction_dg[4*i:4*i+4])
         tr=tq[:,None]*normal
         force+=w@tr
@@ -274,12 +301,12 @@ def compare(a,b):
     return errors
 
 
-def run(dest):
+def run(dest, meshes=None, counts=None):
     from base import ROOT, parent
     import json
-    for n in CONTRACT["G48"]["mesh_cells"]:
+    for n in meshes or CONTRACT["G48"]["mesh_cells"]:
         cells=make_mesh(n)
-        options=[1,2,4,8,16,32,64] if n==48 else [1,8]
+        options=counts or ([1,2,4,8,16,32,64] if n==48 else [1,8])
         for workers in options:
             started=time.perf_counter()
             try:
@@ -300,7 +327,7 @@ def run(dest):
                                 x=data[name].toarray() if sp.issparse(data[name]) else data[name]
                                 errors[name]=np.linalg.norm(x-source[name])/max(np.linalg.norm(source[name]),1)
                             result["dense_oracle"]=errors
-                            result["dense_parity"]=max(errors.values())<=1e-10
+                            result["dense_parity"]=bool(max(errors.values())<=1e-10)
                 result["parallel_parity"]=compare(data,ref)
                 result["speedup"]=baseline/result["seconds"]
                 result["efficiency"]=result["speedup"]/workers
@@ -316,4 +343,4 @@ def run(dest):
 
 
 if __name__=="__main__":
-    run(Path(sys.argv[1]))
+    run(Path(sys.argv[1]), [int(x) for x in sys.argv[2].split(",")] if len(sys.argv)>2 else None)

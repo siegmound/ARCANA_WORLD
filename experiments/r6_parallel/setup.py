@@ -18,7 +18,13 @@ def metrics(executor, started, count):
             "affinity": executor.cores}
 
 
+def scalar(value):
+    if hasattr(value,"item"):
+        return value.item()
+    raise TypeError(type(value).__name__)
+
+
 def save(path, result):
     with path.open("x") as handle:
-        json.dump(result, handle, indent=2, allow_nan=False)
+        json.dump(result, handle, indent=2, allow_nan=False, default=scalar)
         handle.write("\n")
