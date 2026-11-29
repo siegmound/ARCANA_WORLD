@@ -1,3 +1,11 @@
+# Stato corrente — P1-R11, T0-R-D e G49-R4 — 2026-11-29
+
+Bundle Git LFS di 445 file verificato da clone fresco, manifest SHA256 `58b3ad08d1e741b84fbfedd6943f4849862cc8d2d9fec064baf7509e784dcd82`. Comprende geografia e LP, esiti negativi, operatori e mappe MPI, audit della base, controllo SPD e dati ATI derivati. 56 test ripetuti sullo snapshot.
+
+[Handoff](../docs/arcana/R6_T0_P1R11_G49R4_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r11/receipt.json) · [Ripristino](../experiments/r6_t0_r11/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/d20640039ef0389467538d608f05f27de254d571/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R10, T0-R-D e G49-R3 — 2026-11-29
 
 Bundle Git LFS di 376 file verificato da clone fresco, manifest SHA256 `7d033ba70fdf039f4f351ca0e848390e52b03058456ca99999f7629406495d87`. Comprende matrici, RHS, dati di digitizzazione derivati, tentativi MPI e MINRES negativi, dossier e istruzioni di ripristino. 53 test ripetuti sullo snapshot.

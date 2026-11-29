@@ -1,3 +1,17 @@
+# Stato corrente — P1-R11, T0-R-D e G49-R4 — 2026-11-29
+
+R11 trova 96/96 witness LP con precoce vincolo geografico, riserve positive e masse crostali oceaniche e continentali separate. A quota zero resta incompatibile il prior idrico R8. Gli otto prerequisiti restano registrati individualmente. La convenzione gravitazionale attende la sola ratifica specifica. Fasi e Gibbs comuni, condizioni planetarie e riserva materiale restano aperti.
+
+G49 riproduce direttamente matrici, RHS e vincoli S5 entro gli scarti di precisione riportati. A 8 rank l'assembly associato dal carrier distribuito coincide bit per bit col riferimento R10 senza bootstrap. Sul sistema grande la soluzione trasformata resta fuori soglia S5. Sul sistema piccolo passano i controlli SPD/MINRES. Nessun restart o solve ASPECT.
+
+ATI fornisce un nuovo dato sorgente liquido Fe–Ni, senza gli endpoint solidi comuni. Il dossier e le maschere PRE/D12 sono ripristinati da HistoryStore. Zero integrazioni planetarie o avanzamenti WORLD_HISTORY.
+
+Bundle Git LFS di 445 file verificato da clone fresco, manifest SHA256 `58b3ad08d1e741b84fbfedd6943f4849862cc8d2d9fec064baf7509e784dcd82`. Comprende geografia e LP, esiti negativi, operatori e mappe MPI, audit della base, controllo SPD e dati ATI derivati. 56 test ripetuti sullo snapshot.
+
+[Handoff](../docs/arcana/R6_T0_P1R11_G49R4_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r11/receipt.json) · [Ripristino](../experiments/r6_t0_r11/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/d20640039ef0389467538d608f05f27de254d571/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R10, T0-R-D e G49-R3 — 2026-11-29
 
 Wei figura 1A misura una differenza fra metodi, S1 contiene un controllo distinto e S2 bcc fallisce il confronto coi marker della figura 2A. Restano aperti Gibbs comune e copertura di nucleo e mantello.

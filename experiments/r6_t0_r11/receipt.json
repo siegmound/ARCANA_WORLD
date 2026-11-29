@@ -1,0 +1,713 @@
+{
+  "baseline": "d042fead5dd1f694d5b1746bc6b3d368106aea55",
+  "date_Europe_Rome": "2026-11-29",
+  "code_snapshot": "85dc63368d3a684ad00486662755f03d278801b5",
+  "contract_sha256": {
+    "experiments/r6_t0_r11/atlas_pin.json": "c6747c89ed39091ddad86338dcb0721abe7f0131e8bb3289e27667b9c6ff578c",
+    "experiments/r6_t0_r11/contract.json": "343d618924058ca10052ffa043898f1142a35afe355c8bfe6b1bd22fadbc77b9",
+    "experiments/r6_t0_r11/marginals_pin.json": "8618a53c9c6a832365a71218f477663d2c49fcafaf96ae13802cc855ba1fe4b5",
+    "experiments/r6_t0_r11/native_owner_pin.json": "41eda71199b2b2821a3579fff0ffd64daaf3507c7beb8c4df98e9e302f5f953c",
+    "experiments/r6_t0_r11/seawater.json": "3db456219b9f5282a999d32242dec549b9b1be6a05337ff858662a90ad766583",
+    "experiments/r6_t0_r11/thermo_pin.json": "4488a852e63e5fbbdcbd56acbe29aa6001d584c6b75204bd359e5fff6103abda"
+  },
+  "evidence": {
+    "root": "R6_T0_P1R11_G49R4_20261129_NEW01",
+    "manifest_sha256": "58b3ad08d1e741b84fbfedd6943f4849862cc8d2d9fec064baf7509e784dcd82",
+    "files": 445,
+    "bytes": 106519881,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r11-g49r4-20261129-new01",
+    "commit": "d20640039ef0389467538d608f05f27de254d571",
+    "archive_sha256": "5bc24a8e6ef8b3c9c8aaf9115be3b3adadf08ca4d38cf231d866c74fb60d3952",
+    "archive_bytes": 43946360,
+    "archive": "r11.tar.zst",
+    "restored_from_fresh_github_LFS": true,
+    "restore_tests": 56,
+    "historical_warnings": 1
+  },
+  "original_inputs": [
+    {
+      "root": "R6_T0_P1R10_G49R3_20261129_NEW01",
+      "manifest_sha256": "7d033ba70fdf039f4f351ca0e848390e52b03058456ca99999f7629406495d87",
+      "files": 376,
+      "bytes": 212773937,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R9_G49R2_20261129_NEW01",
+      "manifest_sha256": "3d376ff53549202be485935f23f269703f42e9464c29002228dc04b767e63512",
+      "files": 387,
+      "bytes": 211334893,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R8_RADIAL_G49_20261129_NEW01",
+      "manifest_sha256": "64bffa0b9e071258834c72687be24e14e536b12ee9998bc87afc75bbeba54b55",
+      "files": 524,
+      "bytes": 90800202,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R6_P2R1_G48S5_P3R1_20261129_NEW01",
+      "manifest_sha256": "3875a7ed6d69e8af3df8f58263ced432faad703c7c81eea74031aa5c54f5aea3",
+      "files": 247,
+      "bytes": 7610690,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_G43_T0_MANTLE_HANDOFF_NEW01",
+      "manifest_sha256": "44bac8b010a6fbdcf31ba1bcb1ab4dd7cada7148d0f7960b4a8135a561d43a62",
+      "files": 6,
+      "bytes": 9703467,
+      "exact_inventory_and_every_sha256": true
+    }
+  ],
+  "canon_sha256": "58ce3ccdef7a1e395877446948b5e4a06c1316bc1b5a79e9af679b66448778fd",
+  "source_head": "901cbb4a38916190df6a881bb561b6558dd997dd",
+  "source_worktree_clean": true,
+  "historical_ASPECT_sha256": "4068070e47ac1a10b17ebd476d5286d7f22bdf1060f12d8c388b99cf69b263cb",
+  "G49": {
+    "frozen_velocity_gate": 1e-10,
+    "assembly_native_associated_same_R10": true,
+    "assembly_native_sha256": "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7",
+    "distributed_atlas": [
+      {
+        "ranks": 1,
+        "max_cells_per_rank": 496,
+        "carrier_matrix_row_max_abs_delta": 0.0,
+        "ghost_values_verified": 0,
+        "offrank_serialized_bytes": 0,
+        "constraint_rounds": [
+          1,
+          1
+        ],
+        "no_root_topology_bootstrap": true,
+        "full_CXX_solve": false
+      },
+      {
+        "ranks": 2,
+        "max_cells_per_rank": 248,
+        "carrier_matrix_row_max_abs_delta": 0.0,
+        "ghost_values_verified": 900,
+        "offrank_serialized_bytes": 507276,
+        "constraint_rounds": [
+          1,
+          1
+        ],
+        "no_root_topology_bootstrap": true,
+        "full_CXX_solve": false
+      },
+      {
+        "ranks": 4,
+        "max_cells_per_rank": 124,
+        "carrier_matrix_row_max_abs_delta": 0.0,
+        "ghost_values_verified": 1551,
+        "offrank_serialized_bytes": 813668,
+        "constraint_rounds": [
+          1,
+          1
+        ],
+        "no_root_topology_bootstrap": true,
+        "full_CXX_solve": false
+      },
+      {
+        "ranks": 8,
+        "max_cells_per_rank": 62,
+        "carrier_matrix_row_max_abs_delta": 0.0,
+        "ghost_values_verified": 2009,
+        "offrank_serialized_bytes": 1035571,
+        "constraint_rounds": [
+          1,
+          1
+        ],
+        "no_root_topology_bootstrap": true,
+        "full_CXX_solve": false
+      }
+    ],
+    "direct_constraints": {
+      "groups": [
+        "Q2_restriction",
+        "Q1_restriction",
+        "trace_lift_including_empty_faces"
+      ],
+      "rows": [
+        13392,
+        3968,
+        3968
+      ],
+      "max_abs_delta": [
+        1.9984014443252818e-15,
+        8.881784197001252e-16,
+        2.220446049250313e-16
+      ],
+      "nontrivial_support_differences": [
+        0,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    "operator_delta": 3.189724143157392e-15,
+    "rhs_delta": 1.610607228200358e-14,
+    "solver": {
+      "S5_frozen": {
+        "on_G49": {
+          "residual_relative_2": 1.292873287788068e-13,
+          "backward_relative_inf": 6.339534234857322e-16,
+          "backward_componentwise": 1.0
+        },
+        "on_S5": {
+          "residual_relative_2": 1.1759913874269378e-13,
+          "backward_relative_inf": 6.338554495195292e-16,
+          "backward_componentwise": 1.6180704146290127e-12
+        },
+        "relative_to_S5_coefficients": {
+          "original_velocity": 0.0,
+          "Q2": 0.0,
+          "rotation": 0.0,
+          "absolute_rotation": 0.0,
+          "pressure_reaction_gauge": 0.0
+        }
+      },
+      "G49_R10_MUMPS": {
+        "on_G49": {
+          "residual_relative_2": 1.2458252429424818e-14,
+          "backward_relative_inf": 2.0543667513078288e-16,
+          "backward_componentwise": 0.0013077408403965153
+        },
+        "on_S5": {
+          "residual_relative_2": 5.507626693839582e-14,
+          "backward_relative_inf": 4.394673639905993e-16,
+          "backward_componentwise": 0.9477978702154
+        },
+        "relative_to_S5_coefficients": {
+          "original_velocity": 1.2315131287081756e-10,
+          "Q2": 1.2314326261762765e-10,
+          "rotation": 8.48486781431362e-11,
+          "absolute_rotation": 8.48486781431362e-11,
+          "pressure_reaction_gauge": 5.338733580273836e-12
+        }
+      },
+      "G49_R11_plain_SuperLU": {
+        "on_G49": {
+          "residual_relative_2": 7.141145857398211e-14,
+          "backward_relative_inf": 3.5626150842695827e-16,
+          "backward_componentwise": 9.210631559821321e-13
+        },
+        "on_S5": {
+          "residual_relative_2": 8.954617781383812e-14,
+          "backward_relative_inf": 4.394376882496736e-16,
+          "backward_componentwise": 0.9478003066113995
+        },
+        "relative_to_S5_coefficients": {
+          "original_velocity": 1.1858142030310662e-10,
+          "Q2": 1.1857363977978877e-10,
+          "rotation": 8.183819147005039e-11,
+          "absolute_rotation": 8.183819147005039e-11,
+          "pressure_reaction_gauge": 7.793920812867755e-12
+        }
+      },
+      "G49_R11_congruent_SuperLU": {
+        "on_G49": {
+          "residual_relative_2": 5.790745436174693e-14,
+          "backward_relative_inf": 3.6938179955516377e-16,
+          "backward_componentwise": 1.0
+        },
+        "on_S5": {
+          "residual_relative_2": 8.010759648986937e-14,
+          "backward_relative_inf": 4.955909137114311e-16,
+          "backward_componentwise": 0.9942947671352738
+        },
+        "relative_to_S5_coefficients": {
+          "original_velocity": 1.2101478817731038e-10,
+          "Q2": 1.2100688324629098e-10,
+          "rotation": 8.334968004500529e-11,
+          "absolute_rotation": 8.334968004500529e-11,
+          "pressure_reaction_gauge": 7.120005814774103e-12
+        }
+      }
+    },
+    "small_blocks": {
+      "dimension": 1842,
+      "gauge_count": 4,
+      "pressure_null_completion": true,
+      "pressure_trace_joint_null_residual": 1.0373473910645888e-15,
+      "trace_metric": "L2 mass control; no full-domain natural norm qualification",
+      "variants": {
+        "exact_augmented_strain_and_schur": {
+          "SPD": true,
+          "absolute_spectrum_minmax": [
+            0.040057226283260486,
+            3.383008122363156
+          ],
+          "iterations": 46,
+          "info": 0,
+          "true_relative_residual": 3.371723109995407e-13,
+          "solved_to_frozen_tolerance": true
+        },
+        "pressure_and_trace_mass": {
+          "SPD": true,
+          "absolute_spectrum_minmax": [
+            0.05283134744416996,
+            2.103122008436869
+          ],
+          "iterations": 145,
+          "info": 0,
+          "true_relative_residual": 1.93012557835554e-13,
+          "solved_to_frozen_tolerance": true
+        },
+        "diagonal_primal_pressure_and_trace_mass": {
+          "SPD": true,
+          "absolute_spectrum_minmax": [
+            7.443509914515506e-05,
+            3.7761590761408166
+          ],
+          "iterations": 1004,
+          "info": 0,
+          "true_relative_residual": 2.2449311677056234e-12,
+          "solved_to_frozen_tolerance": true
+        }
+      }
+    },
+    "S5_threshold_closed": false,
+    "physical_ASPECT_executions": 0
+  },
+  "T0_R_D": {
+    "original_author_ratification_preserved": true,
+    "original_gate_sha256": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+    "physically_admitted": false,
+    "prerequisites": {
+      "CANON_R_G_SCOPE": {
+        "status": "PENDING_SPECIFIC_AUTHOR_RATIFICATION",
+        "evidence": "Conditional Newtonian sphere retained at 6371 km and 9.82 m/s², approximately 5.972e24 kg."
+      },
+      "CONSERVATIVE_COMPLETE_ELEMENT_ISOTOPE_VOLATILE_STOCK": {
+        "status": "PARTIAL_CONDITIONAL_FEASIBILITY",
+        "evidence": "96 geography-first stock witnesses with elemental, water, salt and Ar closure. Local isotope, redox and phase assignment and reserve chemistry remain unbound."
+      },
+      "ALL_PATH_MANTLE_LOCAL_PHASE_AND_MELT": {
+        "status": "BLOCKED_SCIENCE",
+        "evidence": "Conditional dry screen gives below-solidus regions; absent spatial water activity and multi-oxide liquid/solid Gibbs join."
+      },
+      "ALL_PATH_HOT_CORE_COMPOSITION_EOS": {
+        "status": "BLOCKED_SCIENCE",
+        "evidence": "ATI original liquid comparator acquired. Same-reference pure solid/liquid endpoints and light-element mixing still unavailable."
+      },
+      "ABSOLUTE_PRESSURE_AND_CMB_GEOMETRY_AUTHORITY": {
+        "status": "PARTIAL",
+        "evidence": "Fixed shoreline geometry brackets candidate masses and pressure. Dated sea level, stratified atmosphere and physical CMB remain unbound."
+      },
+      "THERMAL_PROFILE_AND_BOUNDARY_SOURCE_AUTHORITY": {
+        "status": "PARTIAL",
+        "evidence": "Verified PRE conduction retained and conditional mantle domain screened. Missing global thermal source, profile, latent heat and flux."
+      },
+      "INTERFACE_LAWS_OR_JUSTIFIED_BOUNDED_CLOSURE": {
+        "status": "PARTIAL",
+        "evidence": "Conditional ocean loading and upper lithosphere context established. Physical heat/chemical exchange laws remain open."
+      },
+      "PRE_D12_NO_DOUBLE_COUNT": {
+        "status": "PARTIAL_CONDITIONAL_FEASIBILITY",
+        "evidence": "Unique disjoint geographic owners, signed masks and positive reserve. UNKNOWN/transitional thickness, density and chemistry remain physically unbound."
+      }
+    },
+    "radial_planetary_executions": 0
+  },
+  "geography_LP": {
+    "cases": 96,
+    "feasible": 96,
+    "shoreline_open_interval_m": [
+      -1400.0,
+      25.0
+    ],
+    "mass_boxes_kg": {
+      "core": [
+        2.0902056562785606e+24,
+        2.0902056562785611e+24
+      ],
+      "mantle": [
+        3.8566386465323445e+24,
+        3.8585282635403566e+24
+      ],
+      "oceanic_crust": [
+        6.385027773441075e+21,
+        6.564256623221883e+21
+      ],
+      "continental_crust": [
+        1.5359315717082243e+22,
+        1.64970428072365e+22
+      ],
+      "transitional_reserve": [
+        6.364940986454469e+18,
+        6.543605996600557e+18
+      ],
+      "unknown_reserve": [
+        2.1129563153830353e+20,
+        2.1722673698499268e+20
+      ],
+      "ocean": [
+        1.3150890359928377e+21,
+        1.881640333612759e+21
+      ],
+      "atmosphere": [
+        5.147877930606056e+18,
+        5.147877930606056e+18
+      ]
+    },
+    "R10_preserved": {
+      "sha256": "5960126da4ee4a0cbd85b522889b092c656827d3219bfde47549926d5e59dc11",
+      "count": 4
+    },
+    "water_prior_negative": [
+      {
+        "id": [
+          "nominal",
+          "negative_R8_water_prior"
+        ],
+        "stock_gap_kg_kg": 5.157702018506672e-05
+      },
+      {
+        "id": [
+          "refractory_shared_high",
+          "negative_R8_water_prior"
+        ],
+        "stock_gap_kg_kg": 5.157702018506672e-05
+      }
+    ],
+    "history": {
+      "state_id": "bc9b4a46067ef1fe77a9f45db59dead59f086b61bff86832f40ce4df1ce5e7f1",
+      "restore_exact": true,
+      "sha256": "34ffcdb4f6f9a2dd8da3db6b83381166cff30c2efaec7b2a0f8b82407b4946ec",
+      "files": {
+        "dossier.json": {
+          "sha": "34ffcdb4f6f9a2dd8da3db6b83381166cff30c2efaec7b2a0f8b82407b4946ec"
+        },
+        "triangle_ledger.npz": {
+          "sha": "087ac93475900cd6656f94c7ea784f4d6e47b945f0b28da59be684542e707c22"
+        }
+      },
+      "chunks": 16
+    },
+    "physical_admitted": false
+  },
+  "thermodynamics": {
+    "Wei_R10_unchanged_sha256": "468cf8c936871dfd3773a1c595b5bce2633bf4980165025e1c43deba9e587dd4",
+    "published_liquid_ATI": {
+      "values": [
+        {
+          "x_Ni": 0.0,
+          "G_liquid_minus_pure_Fe_liquid_eV_atom": 0.0,
+          "contributions_eV_atom": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "absolute_closure_error": 0.0
+        },
+        {
+          "x_Ni": 0.1,
+          "G_liquid_minus_pure_Fe_liquid_eV_atom": 0.14303689073496484,
+          "contributions_eV_atom": [
+            0.3149678229697123,
+            -0.17193460699298727,
+            3.674758239774553e-06
+          ],
+          "absolute_closure_error": 0.0
+        },
+        {
+          "x_Ni": 0.2,
+          "G_liquid_minus_pure_Fe_liquid_eV_atom": 0.35910069550755097,
+          "contributions_eV_atom": [
+            0.6255308017001681,
+            -0.2664354825864899,
+            5.376393872804154e-06
+          ],
+          "absolute_closure_error": 0.0
+        },
+        {
+          "x_Ni": 0.3,
+          "G_liquid_minus_pure_Fe_liquid_eV_atom": 0.6023666636044959,
+          "contributions_eV_atom": [
+            0.9297640154678127,
+            -0.3274023996297731,
+            5.04776645622373e-06
+          ],
+          "absolute_closure_error": 0.0
+        }
+      ],
+      "figure": "3D, source CSV rather than digitization",
+      "archive_sha256": "b6250cc92642b888d3225f6c5e4509fd060d907f6d3599684fc8629abbb9353c",
+      "code_sha256": "25e99112b5bcce889d0c5d08eedb569a362be8492f4d54b4eb0ca7b94e6bbf38",
+      "scope": "article text benchmark at 6000 K/323 GPa for x=0.1; Fig 3 A-C explicitly captioned at 6400 K; do not combine data across panels",
+      "pure_Ni_endpoint_available": false,
+      "pure_Fe_liquid_reference_only": true,
+      "solid_Gibbs_available": false,
+      "original_data_verified": true,
+      "atomistic_executed": 0,
+      "doi": "10.5281/zenodo.21767490"
+    },
+    "separate_providers": [
+      "K14",
+      "Wei 2025",
+      "Zhai 2026",
+      "Dorogokupets",
+      "Wei ATI 2026"
+    ],
+    "core_all_path": false,
+    "mantle_shallow": {
+      "G43_sha256": "b35cc00a9160ed2ef34e38322afb495afd484d6140d07a6a76b32ea1415ea891",
+      "scenarios": 96,
+      "mantle_candidate_points": 587418,
+      "below_dry_analogue_with_margin": 511541,
+      "requiring_melt_or_composition_discrimination": 75877,
+      "excluded_mantle_points": 1295732,
+      "blank_pressure_beyond_GPa": 3.5,
+      "strata": [
+        {
+          "depth_m": 0.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 10000.0,
+          "candidate_points": 48074,
+          "below_dry_analogue_with_margin": 48062
+        },
+        {
+          "depth_m": 20000.0,
+          "candidate_points": 48074,
+          "below_dry_analogue_with_margin": 47828
+        },
+        {
+          "depth_m": 30000.0,
+          "candidate_points": 49372,
+          "below_dry_analogue_with_margin": 48682
+        },
+        {
+          "depth_m": 40000.0,
+          "candidate_points": 54095,
+          "below_dry_analogue_with_margin": 52798
+        },
+        {
+          "depth_m": 50000.0,
+          "candidate_points": 61929,
+          "below_dry_analogue_with_margin": 59946
+        },
+        {
+          "depth_m": 60000.0,
+          "candidate_points": 62330,
+          "below_dry_analogue_with_margin": 59638
+        },
+        {
+          "depth_m": 70000.0,
+          "candidate_points": 62330,
+          "below_dry_analogue_with_margin": 57347
+        },
+        {
+          "depth_m": 80000.0,
+          "candidate_points": 62330,
+          "below_dry_analogue_with_margin": 56068
+        },
+        {
+          "depth_m": 90000.0,
+          "candidate_points": 62330,
+          "below_dry_analogue_with_margin": 53972
+        },
+        {
+          "depth_m": 100000.0,
+          "candidate_points": 62330,
+          "below_dry_analogue_with_margin": 12976
+        },
+        {
+          "depth_m": 110000.0,
+          "candidate_points": 14224,
+          "below_dry_analogue_with_margin": 14224
+        },
+        {
+          "depth_m": 120000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 130000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 140000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 150000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 160000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 170000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 180000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 190000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 200000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 210000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 220000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 230000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 240000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 250000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 260000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 270000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 280000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 290000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        },
+        {
+          "depth_m": 300000.0,
+          "candidate_points": 0,
+          "below_dry_analogue_with_margin": 0
+        }
+      ],
+      "solid_admitted": false,
+      "application": "reservoir H has no depth partition or water activity; dry test does not certify actual local phase",
+      "no_pure_liquid_as_mixture": true
+    },
+    "mantle_deep": {
+      "rows": [
+        {
+          "T_K": 3200,
+          "P_Pa": 135000000000.0,
+          "RTpress_status": "OUTSIDE_GRID",
+          "comparison_only": {
+            "10.1126/science.1192448": "BELOW_ANALOGUE_SOLIDUS",
+            "10.1016/j.epsl.2011.02.006": "BELOW_ANALOGUE_SOLIDUS",
+            "10.1002/2013JB010616": "BELOW_ANALOGUE_SOLIDUS"
+          },
+          "granted_local_phase": null
+        },
+        {
+          "T_K": 3500,
+          "P_Pa": 135000000000.0,
+          "RTpress_status": "OUTSIDE_GRID",
+          "comparison_only": {
+            "10.1126/science.1192448": "BELOW_ANALOGUE_SOLIDUS",
+            "10.1016/j.epsl.2011.02.006": "BELOW_ANALOGUE_SOLIDUS",
+            "10.1002/2013JB010616": "OVERLAP"
+          },
+          "granted_local_phase": null
+        },
+        {
+          "T_K": 3800,
+          "P_Pa": 135000000000.0,
+          "RTpress_status": "OUTSIDE_GRID",
+          "comparison_only": {
+            "10.1126/science.1192448": "BELOW_ANALOGUE_SOLIDUS",
+            "10.1016/j.epsl.2011.02.006": "BELOW_ANALOGUE_SOLIDUS",
+            "10.1002/2013JB010616": "ABOVE_ANALOGUE_SOLIDUS"
+          },
+          "granted_local_phase": null
+        },
+        {
+          "T_K": 4200,
+          "P_Pa": 135000000000.0,
+          "RTpress_status": "INTERPOLABLE_PURE_LIQUID_ONLY",
+          "comparison_only": {
+            "10.1126/science.1192448": "OVERLAP",
+            "10.1016/j.epsl.2011.02.006": "OVERLAP",
+            "10.1002/2013JB010616": "ABOVE_ANALOGUE_SOLIDUS"
+          },
+          "granted_local_phase": null
+        },
+        {
+          "T_K": 4500,
+          "P_Pa": 135000000000.0,
+          "RTpress_status": "INTERPOLABLE_PURE_LIQUID_ONLY",
+          "comparison_only": {
+            "10.1126/science.1192448": "ABOVE_ANALOGUE_SOLIDUS",
+            "10.1016/j.epsl.2011.02.006": "ABOVE_ANALOGUE_SOLIDUS",
+            "10.1002/2013JB010616": "ABOVE_ANALOGUE_SOLIDUS"
+          },
+          "granted_local_phase": null
+        }
+      ],
+      "mask_sha256": "24678cad309937c8764cc2e8ff3f24f4924d78dd32d750426277a4d4f1c98443",
+      "scope": {
+        "anchor_pressure_GPa": 135,
+        "candidate_temperature_sensitivity_K": [
+          3200,
+          3500,
+          3800,
+          4200,
+          4500
+        ],
+        "scope": "reuse R8 independent solidus anchors; RTpress point support is pure MgSiO3 liquid and certifies neither saturation nor multi-oxide liquid",
+        "acceptance": "preserve every invalid mask cell; no provider joins or phase admissions on model analogues"
+      },
+      "transition_admitted": false
+    },
+    "blocker": "Require same-reference pure Fe/Ni hcp/bcc/fcc/liquid endpoints and phase-specific mixing free energies; ATI liquid point only",
+    "alternative": "First obtain numerical pure endpoints and common PAW corrections, then qualify binary solid/liquid chemical potentials on the shared P/T grid; use separate Fe–light-element datasets only with verified common reference"
+  },
+  "prohibited_or_gated_executions": {
+    "planetary_radial": 0,
+    "M01": 0,
+    "physical_spin_up": 0,
+    "canonical_assignment": 0,
+    "global_physical_solve": 0,
+    "new_regional_trajectory": 0,
+    "WORLD_HISTORY_advance": 0,
+    "native_ASPECT": 0,
+    "restart": 0,
+    "atomistic": 0
+  }
+}

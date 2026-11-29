@@ -1,3 +1,13 @@
+# Stato corrente — P1-R11, T0-R-D e G49-R4 — 2026-11-29
+
+Per T0-R-D, vincolare la convenzione gravitazionale e le autorità per livello marino, struttura atmosferica, composizione delle riserve e domini termici. Il prior idrico R8 resta un comparatore. Servono endpoint Fe/Ni e Gibbs solidi e liquidi confrontabili, oltre alla copertura multi-ossido del mantello.
+
+Per G49, isolare a precisione superiore l'origine del divario nei coefficienti contro S5, qualificare massa e traccia sui sistemi grandi e verificare il solve associato end-to-end con il carrier senza bootstrap. La soglia e i gate su ASPECT e restart sono invariati.
+
+[Handoff](../docs/arcana/R6_T0_P1R11_G49R4_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r11/receipt.json) · [Ripristino](../experiments/r6_t0_r11/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/d20640039ef0389467538d608f05f27de254d571/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R10, T0-R-D e G49-R3 — 2026-11-29
 
 G49 richiede di isolare la quota di differenza contro S5 ormai indipendente dall'assembly MPI, qualificare lo Schur con massa di pressione e norma della traccia e integrare master/ghost senza bootstrap rank 0.
