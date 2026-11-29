@@ -22,3 +22,5 @@ Consegna finale: evidence commit `d87e06f041e47441779678bf668c9a87f82a01cd`, arc
 
 
 2026-11-29 — P1-B author selection confirmed and explicit static-candidate authorization received. New execution contract frozen before acquisition/evaluation: isolated radial/EOS candidates only, max64candidate cases/1024ODE integrations/4096EOS qualification points,2jobs x2GiB on56/57, benchmarks58/design59; no M01, spin-up, trajectory, ASPECT native or canonical assignment. Exact dataset/domain addendum required before candidate evaluation. G48design-only; G15-R/G47 sealed outcomes unchanged.
+
+2026-11-29 — Exact P1-B provider/domain/case addendum frozen before EOS evaluation. BurnMan2.1 commit8175d647, SLB2011 reduced Mg-Si-O + SE2015 pureFe. Cold static diagnostic T300/1000/1500K,Mg/Si0.9/1.2/1.5; no full T0 admission and P2/P3 remain OPEN. Canonv0.3.73 archive newly located and under identity verification. Original provider preserved; private optional-JIT fallback only.

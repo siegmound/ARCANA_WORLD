@@ -1,0 +1,127 @@
+{
+  "admission": {
+    "canonical": false,
+    "full_T0": false,
+    "reason": "reduced chemistry, conditional cold P2 and unresolved observational/calibration uncertainties; whole-profile admission requires complete EOS phase/domain and author decisions"
+  },
+  "burnman_commit": "8175d647be944656039f00d89c779b66a7c847f3",
+  "cases": {
+    "G_SI": 6.6743e-11,
+    "Mg_Si_sensitivities": [
+      0.9,
+      1.2,
+      1.5
+    ],
+    "R_m": 6371000,
+    "density_rescaling": false,
+    "g_m_s2": 9.82,
+    "primary": "isothermal1000K,Mg/Si1.2; allP2 choices remain open",
+    "shooting_bounds": {
+      "central_pressure_Pa": [
+        200000000000.0,
+        365000000000.0
+      ],
+      "core_radius_m": [
+        2000000.0,
+        4800000.0
+      ]
+    },
+    "shooting_unknowns": [
+      "central_pressure",
+      "core_radius"
+    ],
+    "surface_pressure_Pa": [
+      0,
+      100000
+    ],
+    "temperature_sensitivities_K": [
+      300,
+      1000,
+      1500
+    ],
+    "thermal_interpretation": "static cold/reduced diagnostic family only, not a convecting mantle geotherm or admissible full T0; uniform T avoids artificial CMB thermal jump"
+  },
+  "contract_sha256": "918e28d02957431fbfbe6f0d3bbb1c70781cd7643cbb34267e15acd8d55802a2",
+  "core": {
+    "citation_mismatch": "BurnMan SE2015 bib points to separate Fe-S Calphad paper; library has pureFe only; no alloy EOS admitted",
+    "correct_reference": "Saxena & Eriksson 2015 JPCS84 70-74 DOI10.1016/j.jpcs.2015.03.006; model public abstract extends to365GPa6453K",
+    "pressure_Pa": [
+      0,
+      365000000000.0
+    ],
+    "provider": "BurnMan SE_2015 Brosh CALPHAD pure Fe; bcc,fcc,hcp,liquid Gibbs minimum",
+    "temperature_K": [
+      300,
+      1500
+    ]
+  },
+  "mantle": {
+    "composition_Mg_per_Si": [
+      0.9,
+      1.2,
+      1.5
+    ],
+    "domain_status": "project experimental evaluation envelope in source mantle regime, not blanket source validation; mechanical/thermodynamic and phase coverage gates required; incomplete source experimental uncertainty and melt basis prevent physical whole-profile admission",
+    "endmembers": [
+      "forsterite",
+      "mg_wadsleyite",
+      "mg_ringwoodite",
+      "enstatite",
+      "hp_clinoenstatite",
+      "mg_akimotoite",
+      "mg_majorite",
+      "mg_perovskite",
+      "mg_post_perovskite",
+      "periclase",
+      "quartz",
+      "coesite",
+      "stishovite",
+      "seifertite"
+    ],
+    "omissions": "Fe,Ca,Al,Na,Ni,H,C and melts absent from reduced model, not inferred absent from ARCANA; not a full T0 provider",
+    "pressure_Pa": [
+      0,
+      150000000000.0
+    ],
+    "provider": "BurnMan 2.1 SLB_2011, Gibbs minimum over pure endmember vertices in MgO-SiO2 system",
+    "temperature_K": [
+      300,
+      1500
+    ]
+  },
+  "native_G48_calls": 0,
+  "numerical": {
+    "EOS_qualification_points": "independent native holdout/derivative states only, max4096; construction grid states and candidate RHS separately counted",
+    "EOS_table": "per-endmember cubic interpolation on log1p(P/1GPa) grid;129nodes initially;257/513 only if holdout fails1e-6, retain failures; all formation energies and modifiers from native source",
+    "negative_runs": [
+      "bad_units",
+      "missing_source",
+      "EOS_domain",
+      "invalid_layer",
+      "negative_compressibility",
+      "element_imbalance",
+      "mass_corruption",
+      "interface_pressure_jump",
+      "budget_exhaustion"
+    ],
+    "phase_selection": "enumerate nonnegative two-component Gibbs vertices, enforce atom balance1e-10; no ideal mixing invented",
+    "positive_runs": "manufactured constant/two-layer; bounded planet sweep then nonlinear closure; independent quadrature;rtol1e-7/1e-8/1e-9",
+    "qualification": "fail closed for actual failed tolerance; keep diagnostic numbers distinctly; no tolerance change",
+    "rejected_metastable_endmember": "record native EOS failure/negativeK; such gaps prevent full equilibrium/provider admission, never call a partial basis complete"
+  },
+  "provider_preparation_sha256": "33d0d5e3b4f2797e389878a1e128e3299a531e9e4d03680eab988881efb625d7",
+  "schema": "P1B_PROVIDER_DOMAIN_ADDENDUM_V1",
+  "source_artifacts": {
+    "REM1D.cards": "0dcb4ce45877ad02e0b3c279e33e244952a979ee9a7cf87c650c21a45a500d4e",
+    "REM1D_evaluate_source.py": "eed3d6203093d15a75e1027bb74147f7272643bd7f67b1d550e7f95a54d882de",
+    "REM1D_layer_properties.txt": "f0068ac656273126cee190138776fb88ad2f5329ae3a7b535b6e957082865c78",
+    "REM1D_zenodo_metadata.json": "bce9557c3768cac2eeb35dd6862467539a8d55f946f3f098fc4901c8e5940226",
+    "burnman_release_metadata.json": "2c28962798c4f69a50d1f10650a63c625e4e048a4399e9d42031fe11e1eff005",
+    "burnman_tag_ref.json": "039ee881c5d8d3813f170985fdd5f67b1d908c5704558bc2ba927ba612ef6883",
+    "burnman_v2.1.tar.gz": "b6becd1486aaac921b21222c12dbd44967f06e2e13e9861dc032a0806ce2f0f8",
+    "mpmath-1.3.0-py3-none-any.whl": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+    "mpmath_1.3.0_metadata.json": "cc8d63714e311b9a2f9419d8dcb63d52190b5f69a63bc85e570987a434dc7a57",
+    "sympy-1.14.0-py3-none-any.whl": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+    "sympy_1.14.0_metadata.json": "be92fe0c65756a269abf1633405957d5339d2e7f1a397d6188354e363f65287d"
+  }
+}
