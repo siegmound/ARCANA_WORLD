@@ -17,7 +17,7 @@ for p in files:
  if p.suffix=='.npz':
   with np.load(p,allow_pickle=False) as data:
    for key in data.files:
-    a=np.ascontiguousarray(data[key]);assert not a.dtype.hasobject;arrays.append((p.name+'/'+key,a,m))
+    a=np.array(data[key],copy=True,order='C');assert not a.dtype.hasobject;arrays.append((p.name+'/'+key,a,m))
 rows=list(csv.DictReader(source.open()))
 for key in ['r_m','rho','P_Pa','g_m_s2','m_kg','h_J_kg']:
  a=np.array([float(r[key]) for r in rows],dtype='<f8');arrays.append(('radial/'+key,a,records[-1][2]))

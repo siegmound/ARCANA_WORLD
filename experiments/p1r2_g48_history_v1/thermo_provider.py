@@ -56,7 +56,7 @@ class Pool:
    G,mu=self.phase_values(g,n[g['slice']]);total+=G;grad[g['slice']]=mu
   return total/(Rgas*self.T),grad/(Rgas*self.T)
  def start(self,seed):
-  rng=np.random.default_rng(seed);c=rng.normal(size=len(self.channels));eps=np.full(len(c),1e-10);b=self.b-self.A@eps;lp=linprog(c,A_eq=self.A,b_eq=b,bounds=(0,None),method='highs');
+  rng=np.random.default_rng(seed);c=rng.normal(size=len(self.channels));eps=np.full(len(c),1e-10);b=self.b-self.A@eps;lp=linprog(c,A_eq=self.A,b_eq=b,bounds=(0,None),method='highs',options={'threads':1,'parallel':False});
   if not lp.success:raise ValueError('BULK_NOT_FEASIBLE')
   return lp.x+eps
  def equilibrium(self,P,T,label):
