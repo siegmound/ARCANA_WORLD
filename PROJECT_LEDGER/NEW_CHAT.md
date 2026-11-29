@@ -1,3 +1,19 @@
+# Stato corrente — P1-R8, T0-R-D e G49 — 2026-11-29
+
+P1-R8 costruisce un inventario indipendente da 78 elementi. Otto scenari normalizzati su dieci passano i vincoli lineari su cinque serbatoi, con ossigeno della fonte fisso e chiusura Fe sperimentale. I 54 fallimenti R7 sono preservati. Le lacune P–T–X, la mancata compatibilità termodinamica della lega calda e l'autorità sulle condizioni di interfaccia mantengono chiuso il preflight planetario. Ratifica T0-R-D esistente conservata. Lo shooting passa le sfere analitiche, con controlli EOS e postflight di stock.
+
+G49 ricostruisce topologia deal.II, vincoli, traccia, gauge e sistema a un rank senza leggere la numerazione S5. Passa a 62 e 496 celle. MPI PETSc/MUMPS passa a 62 celle su 2/4/8 rank. I tre casi da 496 celle falliscono la parità di velocità. I bilanci meccanici passano e il tentativo di correzione residua conserva il fallimento. Il solver associato resta esterno ad ASPECT. Bootstrap metadati rank 0, precondizionatore scalabile e restart restano aperti.
+
+P2 verifica oggettività e dissipazione a invarianti tridimensionali. P3 conserva in HistoryStore gli stock e il dossier del candidato locale a geometria prescritta. Nessuna integrazione fisica planetaria, assegnazione canonica, M01, spin-up, solve fisico globale, traiettoria regionale o avanzamento WORLD_HISTORY. Canon, SOURCE, runtime storico, G15-R e D024/D025 preservati.
+
+1. **T0-R** — completare speciazione e stock ARCANA, copertura fusione profonda, lega calda su riferimento comune e condizioni di interfaccia. Consegnare i certificati alla ratifica T0-R-D già registrata.
+2. **T0-M** — isolare e ridurre la differenza nel campo velocità G49 a 496 celle con confronti per modo e ordinamento. Conservare la tolleranza 10⁻¹⁰. Qualificare precondizionatore, metadati distribuiti dall'origine e checkpoint dopo la parità.
+3. **T0-C** — ammettere supporto geografico, fase, proprietà termiche e sorgenti reali prima di usare il contratto di scambio del candidato locale.
+
+[Handoff](../docs/arcana/R6_T0_P1R8_RADIAL_G49_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r8/receipt.json) · [Ripristino](../experiments/r6_t0_r8/RESTORE.md)
+
+---
+
 # Stato corrente — ratifica T0-R-D e campagna P1-R7/P2-R2/G49/P3-R2 — 2026-11-29
 
 T0-R-D ratificato sui byte della proposta originale, SHA256 `f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657`. Il preflight scientifico resta chiuso. K14 passa i controlli differenziali e fallisce i cinque confronti di forza motrice Fe hcp con Zhai. RTpress passa l'identità locale nei record validi e ha lacune di copertura. I candidati d'inventario conservano gli elementi tracciati e hanno deficit di ossigeno nello schema ferrico provato.

@@ -1,3 +1,11 @@
+# Stato corrente — P1-R8, T0-R-D e G49 — 2026-11-29
+
+Bundle FAIR con 524 file, SHA256 manifest 64bffa0b9e071258834c72687be24e14e536b12ee9998bc87afc75bbeba54b55. Include output delle sette build, confronti distribuiti, maschera RTpress, inventari e restore HistoryStore.
+
+[Handoff](../docs/arcana/R6_T0_P1R8_RADIAL_G49_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r8/receipt.json) · [Ripristino](../experiments/r6_t0_r8/RESTORE.md)
+
+---
+
 # Stato corrente — ratifica T0-R-D e campagna P1-R7/P2-R2/G49/P3-R2 — 2026-11-29
 
 Bundle FAIR con 281 file verificati, inclusi dati di controllo Fe/RTpress, inventari, kernel e log delle due build, candidato locale e snapshot del codice. Manifest SHA256 `73df0b8c31978c31bcbb06631a53a40a0a3838ad4e2509c501d1f371c9347912`.

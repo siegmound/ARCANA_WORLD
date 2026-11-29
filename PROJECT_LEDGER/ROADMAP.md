@@ -1,3 +1,15 @@
+# Stato corrente — P1-R8, T0-R-D e G49 — 2026-11-29
+
+1. **T0-R** — completare speciazione e stock ARCANA, copertura fusione profonda, lega calda su riferimento comune e condizioni di interfaccia. Consegnare i certificati alla ratifica T0-R-D già registrata.
+2. **T0-M** — isolare e ridurre la differenza nel campo velocità G49 a 496 celle con confronti per modo e ordinamento. Conservare la tolleranza 10⁻¹⁰. Qualificare precondizionatore, metadati distribuiti dall'origine e checkpoint dopo la parità.
+3. **T0-C** — ammettere supporto geografico, fase, proprietà termiche e sorgenti reali prima di usare il contratto di scambio del candidato locale.
+
+Il piano conserva la storia interrogabile da 210 Ma al presente, risorse, Deep, clima, suoli, idrologia, flora, fauna, popolazioni e civiltà.
+
+[Handoff](../docs/arcana/R6_T0_P1R8_RADIAL_G49_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r8/receipt.json) · [Ripristino](../experiments/r6_t0_r8/RESTORE.md)
+
+---
+
 # Stato corrente — ratifica T0-R-D e campagna P1-R7/P2-R2/G49/P3-R2 — 2026-11-29
 
 1. **T0-R** — chiudere inventari con O/H e volatili indipendenti, lega calda su riferimento comune, stabilità delle fasi lungo il profilo, struttura CMB e condizioni termiche di interfaccia. Il runner partirebbe soltanto dopo i certificati di stato verificati.

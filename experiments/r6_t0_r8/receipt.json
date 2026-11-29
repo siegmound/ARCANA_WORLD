@@ -1,0 +1,312 @@
+{
+  "schema": "arcana-r8-fair-delivery-v1",
+  "baseline": "ae9cd4bea3540dc0fcadd30f8d567cd5b7ec8d01",
+  "code_snapshot": "47bdb3a07b7447cdbf82b4e7a8e698e4d845adf9",
+  "code_branch": "r6/g36r2-fair-repair-20261127",
+  "evidence_branch": "evidence/r6-t0-p1r8-g49-20261129-new01",
+  "evidence_commit": "fc6e2c291e9d4a6181e621a7a08a7e0ee4039b3c",
+  "ratification": {
+    "schema": "arcana-author-ratification-v1",
+    "date": "2026-11-29",
+    "baseline": "470d073bb1ddee0ef395019b124e22c8465947cc",
+    "gate_path": "experiments/r6_t0_r6/t0_r_d_gate.json",
+    "gate_sha256": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+    "decision": "APPROVED_CANDIDATE_CONTRACT",
+    "scientific_admission": false,
+    "author_text": "Approvo il contratto candidato T0-R-D per l'inizializzazione differenziata, senza ammettere automaticamente alcun parametro o stato fisico."
+  },
+  "manifest": {
+    "root": "R6_T0_P1R8_RADIAL_G49_20261129_NEW01",
+    "manifest_sha256": "64bffa0b9e071258834c72687be24e14e536b12ee9998bc87afc75bbeba54b55",
+    "files": 524,
+    "bytes": 90800202,
+    "exact_inventory_and_every_sha256": true
+  },
+  "archive": {
+    "sha256": "3f9cd988139c5b8199efa9e39d404e24a3c10448f068c83e8d19e7eca178b15a",
+    "bytes": 22901830,
+    "file": "r8.tar.zst"
+  },
+  "fresh_restore": {
+    "archive_sha256_verified": true,
+    "inventory_verified_before_and_after_tests": true,
+    "passed_tests": 46,
+    "warnings": 1
+  },
+  "outcomes": {
+    "inventory": {
+      "elements": 78,
+      "feasible_cases": 8,
+      "normalized_cases": 10,
+      "prior_R7_failures_preserved": 54,
+      "oxygen_source_fixed": true,
+      "ARCANA_stock_admitted": false
+    },
+    "thermo": {
+      "Fe_reference_failures": 5,
+      "Fe_relative_gate": 0.02,
+      "max_quadrature_delta": 2.0035084702385575e-12,
+      "RTpress_interpolation_cells": 12634,
+      "RTpress_total_cells": 13680
+    },
+    "radial": {
+      "manufactured": [
+        "uniform",
+        "two_layer"
+      ],
+      "negative": {
+        "internal_gap": "EOS_INTERNAL_GAP",
+        "code_digest": "EOS_IMPLEMENTATION_OR_DOMAIN_SHA",
+        "wrong_composition": "EOS_DOMAIN"
+      },
+      "preflight": {
+        "product": "T0-R",
+        "preflight_pass": false,
+        "blockers": {
+          "CANON_R_G_SCOPE": "MISSING_AUTHORITY",
+          "CONSERVATIVE_COMPLETE_ELEMENT_ISOTOPE_VOLATILE_STOCK": "MISSING_AUTHORITY",
+          "ALL_PATH_MANTLE_LOCAL_PHASE_AND_MELT": "MISSING_AUTHORITY",
+          "ALL_PATH_HOT_CORE_COMPOSITION_EOS": "MISSING_AUTHORITY",
+          "ABSOLUTE_PRESSURE_AND_CMB_GEOMETRY_AUTHORITY": "MISSING_AUTHORITY",
+          "THERMAL_PROFILE_AND_BOUNDARY_SOURCE_AUTHORITY": "MISSING_AUTHORITY",
+          "INTERFACE_LAWS_OR_JUSTIFIED_BOUNDED_CLOSURE": "MISSING_AUTHORITY",
+          "PRE_D12_NO_DOUBLE_COUNT": "MISSING_AUTHORITY"
+        },
+        "planetary_calls": 0
+      }
+    },
+    "G49": {
+      "serial": [
+        {
+          "mesh": 62,
+          "passed": true,
+          "metrics": {
+            "action": 2.481283122697955e-15,
+            "rhs": 5.229727262522956e-14,
+            "augmented": 1.6444488347227857e-15,
+            "velocity": 2.2496628688137064e-12,
+            "pressure": 5.340231495278918e-13,
+            "reaction": 4.0103830595937805e-13,
+            "gauge": 1.5492637859890226e-14,
+            "original": 3.548145919304141e-14,
+            "force": 2.1749743664859087e-14,
+            "moment": 0.0,
+            "work": 1.5519691140192394e-15,
+            "net_force": 6.8139931363929764e-15,
+            "dg": 1.3465140460966474e-14,
+            "volume": 3.863576125695545e-14,
+            "inner": 3.219646771412954e-15,
+            "outer": 3.219646771412954e-15
+          }
+        },
+        {
+          "mesh": 496,
+          "passed": true,
+          "metrics": {
+            "action": 2.1933180187242773e-15,
+            "rhs": 4.0397046153466085e-14,
+            "augmented": 1.3200773425094892e-14,
+            "velocity": 8.834229544385089e-11,
+            "pressure": 5.22556380851664e-12,
+            "reaction": 5.588393666399858e-12,
+            "gauge": 5.226071000634275e-15,
+            "original": 7.093224565612121e-14,
+            "force": 3.0252568965282076e-14,
+            "moment": 0.0,
+            "work": 1.852221285211163e-15,
+            "net_force": 6.531314192313834e-15,
+            "dg": 2.3032103161528886e-14,
+            "volume": 1.0236256287043943e-13,
+            "inner": 7.105427357601002e-15,
+            "outer": 7.105427357601002e-15
+          }
+        }
+      ],
+      "mpi": [
+        {
+          "mesh": 62,
+          "ranks": 2,
+          "passed": true,
+          "metrics": {
+            "action": 2.5227838101500864e-15,
+            "rhs": 1.627339528588443e-14,
+            "augmented": 5.2468516364523743e-14,
+            "velocity": 6.918521349925667e-12,
+            "pressure": 5.50828656268322e-13,
+            "reaction": 4.626158675861055e-13,
+            "gauge": 5.2419929047763414e-15,
+            "original": 5.524553208323715e-14,
+            "force": 1.2438536237319146e-14,
+            "moment": 0.0,
+            "work": 5.043899620562618e-15,
+            "net_force": 4.492674140468552e-14,
+            "dg": 1.2727015621938342e-14,
+            "volume": 3.863576125695545e-14,
+            "inner": 3.219646771412954e-15,
+            "outer": 3.219646771412954e-15
+          }
+        },
+        {
+          "mesh": 62,
+          "ranks": 4,
+          "passed": true,
+          "metrics": {
+            "action": 2.4950700926651994e-15,
+            "rhs": 1.6221392531062172e-14,
+            "augmented": 5.108730366648661e-14,
+            "velocity": 1.2763297701237905e-11,
+            "pressure": 5.624780068214988e-13,
+            "reaction": 5.606599148941869e-13,
+            "gauge": 3.1340133449101886e-15,
+            "original": 5.359842408040055e-14,
+            "force": 2.545069307446796e-14,
+            "moment": 0.0,
+            "work": 7.759845570096328e-16,
+            "net_force": 4.853781304022606e-14,
+            "dg": 1.1188315898746914e-14,
+            "volume": 3.863576125695545e-14,
+            "inner": 3.219646771412954e-15,
+            "outer": 3.219646771412954e-15
+          }
+        },
+        {
+          "mesh": 62,
+          "ranks": 8,
+          "passed": true,
+          "metrics": {
+            "action": 2.506674237301304e-15,
+            "rhs": 1.6283722417852932e-14,
+            "augmented": 4.420143604521889e-14,
+            "velocity": 1.0543032006237996e-11,
+            "pressure": 5.523195498008611e-13,
+            "reaction": 4.961628127110158e-13,
+            "gauge": 2.4249199917110105e-15,
+            "original": 4.645099157198686e-14,
+            "force": 2.2299247047728682e-14,
+            "moment": 0.0,
+            "work": 4.785238101559399e-15,
+            "net_force": 4.487669107866579e-14,
+            "dg": 1.2130921267505812e-14,
+            "volume": 3.863576125695545e-14,
+            "inner": 3.219646771412954e-15,
+            "outer": 3.219646771412954e-15
+          }
+        },
+        {
+          "mesh": 496,
+          "ranks": 2,
+          "passed": false,
+          "metrics": {
+            "action": 2.2494266961787883e-15,
+            "rhs": 1.61372416156204e-14,
+            "augmented": 1.143516734142827e-14,
+            "velocity": 1.2090554644019205e-10,
+            "pressure": 5.222003915414361e-12,
+            "reaction": 5.59121516507718e-12,
+            "gauge": 2.2637362923906432e-15,
+            "original": 4.359852440548577e-14,
+            "force": 2.4193062716873993e-14,
+            "moment": 0.0,
+            "work": 2.9635540563378602e-15,
+            "net_force": 5.846466318131198e-15,
+            "dg": 2.2402307060191e-14,
+            "volume": 1.0236256287043943e-13,
+            "inner": 7.105427357601002e-15,
+            "outer": 7.105427357601002e-15
+          }
+        },
+        {
+          "mesh": 496,
+          "ranks": 4,
+          "passed": false,
+          "metrics": {
+            "action": 2.2487742948437366e-15,
+            "rhs": 1.5949378497693367e-14,
+            "augmented": 1.2653335276799702e-14,
+            "velocity": 1.1896312747131864e-10,
+            "pressure": 5.2234977542566735e-12,
+            "reaction": 5.593557870758169e-12,
+            "gauge": 2.2549932382006424e-15,
+            "original": 4.349331650672248e-14,
+            "force": 2.1414074622023904e-14,
+            "moment": 0.0,
+            "work": 2.469628380281551e-16,
+            "net_force": 5.9258687117565215e-15,
+            "dg": 2.2440769132259925e-14,
+            "volume": 1.0236256287043943e-13,
+            "inner": 7.105427357601002e-15,
+            "outer": 7.105427357601002e-15
+          }
+        },
+        {
+          "mesh": 496,
+          "ranks": 8,
+          "passed": false,
+          "metrics": {
+            "action": 2.2420154878699637e-15,
+            "rhs": 1.5306330498753042e-14,
+            "augmented": 1.9715611059490426e-14,
+            "velocity": 1.1931096381956297e-10,
+            "pressure": 5.224194592688443e-12,
+            "reaction": 5.5953584292806496e-12,
+            "gauge": 2.1912733678149993e-15,
+            "original": 4.422589437988854e-14,
+            "force": 2.8024495303825693e-14,
+            "moment": 0.0,
+            "work": 2.2226655422533953e-15,
+            "net_force": 6.1597992519025074e-15,
+            "dg": 2.2421778653582483e-14,
+            "volume": 1.0236256287043943e-13,
+            "inner": 7.105427357601002e-15,
+            "outer": 7.105427357601002e-15
+          }
+        }
+      ],
+      "threshold": 1e-10,
+      "refinement": {
+        "relative_velocity": 1.215807597905816e-10,
+        "passed": false,
+        "original_scope_preserved": true
+      },
+      "minres_block": {
+        "iterations": 1200,
+        "residual_relative": 1.47512e-12,
+        "convergence_reason": -3,
+        "qualified": false
+      },
+      "rank_zero_topology_bootstrap": true,
+      "associated_dealii_solver": true,
+      "ASPECT_simulator_qualified": false,
+      "restart_qualified": false
+    },
+    "P2_P3": {
+      "tensor_rheology_scope": "local olivine laboratory comparison",
+      "state": {
+        "state_id": "4d84990dedf9a57c7674d6bf8d3695f4d707167fc90b2cc536bbd4dd969b0df9",
+        "restored": [
+          "candidate.json",
+          "inventory.json"
+        ],
+        "physical_resolution": "missing_resolution",
+        "full_admission": false
+      }
+    }
+  },
+  "scope": {
+    "canon": "v0.3.73",
+    "SOURCE_verified": true,
+    "G15_R_sealed": true,
+    "D024": true,
+    "D025": true,
+    "radial_planetary_calls": 0,
+    "ASPECT_solver_calls": 0,
+    "restart_calls": 0,
+    "atomistic_calls": 0,
+    "M01": 0,
+    "spinup": 0,
+    "global_physical": 0,
+    "canonical_assignments": 0,
+    "new_regional": 0,
+    "WORLD_HISTORY_advance": 0
+  }
+}

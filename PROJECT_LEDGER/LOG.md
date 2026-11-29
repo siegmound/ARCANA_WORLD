@@ -1,3 +1,9 @@
+2026-11-29 — **R8 STOCK CONDIZIONALI E SHOOTING ANALITICO PASS, G49 MPI 496 FUORI SOGLIA.** Conservati fallimenti R7, tentativi compilazione/topologia, prove MPI e precondizionatore.
+
+[Handoff](../docs/arcana/R6_T0_P1R8_RADIAL_G49_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r8/receipt.json) · [Ripristino](../experiments/r6_t0_r8/RESTORE.md)
+
+---
+
 2026-11-29 — **T0-R-D RATIFICATO E PREFLIGHT SCIENTIFICO BLOCCATO.** G49 kernel privato passa a un rank. Conservati i cinque confronti Fe negativi, il limite RTpress, i tentativi iniziali e i fixture verificati.
 
 [Handoff](../docs/arcana/R6_T0_P1R7_P2R2_G49_P3R2_CLOSURE_20261129.md) · [Ratifica](../experiments/r6_t0_r7/author_ratification.json) · [Receipt](../experiments/r6_t0_r7/receipt.json) · [Ripristino](../experiments/r6_t0_r7/RESTORE.md)
