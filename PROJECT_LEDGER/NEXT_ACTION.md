@@ -1,3 +1,15 @@
+# Stato corrente — Ratifica gravitazionale e inizializzazione Earth-like — 2026-11-29
+
+L'autore seleziona A: riferimento radiale sferico newtoniano R=6371000 m, g=9.82 m/s², massa derivata gR²/G, rotazione separata. CANON_R_G_SCOPE: scelta autoriale acquisita, attestazione scientifica da completare; non dichiarare PASS senza verifica. ARCANA parte da condizioni simili alla Terra (quasi twin planet già differenziato), con geografia originale e storia indipendente generata da WorldSim, non una ricostruzione della storia terrestre. P1-B, P2, P3, A_FULL_MANTLE_ADAPTIVE e ratifica originale T0-R-D invariati. Nessun valore addizionale o stato fisico ammesso.
+
+R12 proposto: ensemble Earth-like correlato con prior scientifici e vincoli geografici R11, qualificazione degli input fisici, attestazione CANON_R_G_SCOPE, confronto ad alta accuratezza S5/G49, solve distribuito end-to-end e precondizionamento. Tutti i verdict storici, maschere, canon, SOURCE, G15-R, runtime storico e D024/D025 preservati. Preflight T0-R-D chiuso, nessuna autorizzazione nuova all'esecuzione per effetto di questa registrazione. WORLD_HISTORY immutata.
+
+[Receipt autoriale e handoff R12](../docs/arcana/R6_T0_NEWTONIAN_EARTH_LIKE_AUTHOR_SELECTION_20261129.md)
+
+---
+
+Chiusura storica R11 (la ratifica pendente riportata sotto è antecedente alla decisione sopra):
+
 # Stato corrente — P1-R11, T0-R-D e G49-R4 — 2026-11-29
 
 Per T0-R-D, vincolare la convenzione gravitazionale e le autorità per livello marino, struttura atmosferica, composizione delle riserve e domini termici. Il prior idrico R8 resta un comparatore. Servono endpoint Fe/Ni e Gibbs solidi e liquidi confrontabili, oltre alla copertura multi-ossido del mantello.
