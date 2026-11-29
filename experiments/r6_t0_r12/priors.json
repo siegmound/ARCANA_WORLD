@@ -1,0 +1,25 @@
+{
+ "reference_weights_are":"engineering normalized deviations, not covariance or posterior",
+ "families":{
+   "nominal":{"stock":"nominal","ferric":"0.01","salinity":0.03516504,"side":0},
+   "refractory_high":{"stock":"refractory_shared_high","ferric":"0.07","salinity":0.03516504,"side":1},
+   "volatile_low_diluted":{"stock":"volatile_shared_low","ferric":"0.01","salinity":0.01758252,"side":0}
+ },
+ "core_mass_fraction":[0.325,0.003],
+ "core_mass_fraction_source":"Wang et al. 2018 Icarus 299 460–474, doi:10.1016/j.icarus.2017.08.087",
+ "core_weight_fraction":{"Fe":[0.855,0.025],"Ni":[0.052,0.003],"Si":[0.06,0.025],"S":[0.019,0.006],"Cr":[0.009,0.004]},
+ "core_composition_source":"McDonough 2003, Si-bearing correlated reference column; scales express model sensitivity, not independent scientific uncertainties",
+ "mantle_oxide_weight_fraction":{"Si":[0.4495,0.0124],"Mg":[0.395,0.0153],"Al":[0.0352,0.006],"Fe":[0.0805,0.012]},
+ "mantle_source":"Lyubetskaya and Korenaga 2007 and McDonough & Sun, primitive mantle proxies; Fe oxide diagnostic FeO-equivalent, no mineral modal assignment",
+ "crust_source":"R8 continental Rudnick–Gao bounds and R11 Gale MORB proxy retained as joint constraints",
+ "radiogenic_silicate_bulk_element_fraction":{"U":[1.73e-8,3e-9],"Th":[6.26e-8,1.07e-8],"K":[1.9e-4,4e-5]},
+ "atmosphere_source":"fixed R8 mass/N2/O2/Ar dry comparator, no 210 Ma gas speciation",
+ "variants":{"balanced":{"core":1,"mantle":1,"isotope_parent_elements":1},"mantle_sensitive":{"core":1,"mantle":2,"isotope_parent_elements":1}},
+ "objective":"minimize maximum normalized discrepancy plus 0.01 average discrepancy; variants are weight-sensitivity controls",
+ "seawater":{"order":["Na+","Mg2+","Ca2+","K+","Sr2+","Cl-","SO4--","HCO3-","Br-","CO3--","B(OH)4-","F-","OH-","B(OH)3","CO2"],
+ "molar_masses_g_mol":[22.98976928,24.3050,40.078,39.0983,87.62,35.453,96.0626,61.01684,79.904,60.0089,78.8404,18.9984032,17.00733,61.8330,44.0095],
+ "valences":[1,2,2,1,2,-1,-2,-1,-1,-2,-1,-1,-1,0,0],
+ "mass_fraction_rounding_half_unit":5e-8,
+ "mass_to_mole_charge_tolerance_mol_per_kg_salt":0.00002,
+ "source":"https://www.teos-10.org/pubs/gsw/v3_06/pdf/TEOS-10_Manual.pdf"}
+}
