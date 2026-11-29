@@ -1,0 +1,16 @@
+{
+ "version":"P3-R1/silicate-pair/1",
+ "status":"PROPOSED_BLOCKED_PHYSICAL_AUTHORITY",
+ "proposal":"two contiguous solid silicate control volumes in the same locally qualified P-T-X support, one oriented internal conductive face",
+ "inventory":{"extensive":["mass_kg","element_mass_kg","isotope_mass_kg","H_J"],"ownership":"one owner per control volume; one id per oriented face; preserve D12/source masks and uncertainty",
+ "alternative_inputs":"R6 undivided silicate inventories are provisional source hypotheses; establish actual spatial support before splitting them into volumes"},
+ "interface":{"mass_exchange":"unknown until interface law or physically bounded impermeability verified",
+ "heat":"k_eff A ΔT / distance; same integrated W exactly opposite signs; use enthalpy storage, no duplicate latent term",
+ "external":"own each G43/parent boundary term, PΔV work, isotope stock power and source domain explicitly; missing term blocks physical use",
+ "Deep":"separate canon owner; no viscous proxy and no zero implied by missing model"},
+ "candidate_authority":["qualified local melting/phase regime and enthalpy","known absolute P, domain geometry and each external face","defined transport validity and timestep/event horizon","energy and element closure and cross-interface work","verified replay manifest and native restart contract"],
+ "proof_fixture":"synthetic fixed-stock conduction pair and P2 source/flux checks only",
+ "provenance":{"preserve":["original bytes","raw manifest","checkpoint","masks","uncertainties","lineage","H0","CHA-1","12 anchors"],
+ "classification":{"stored_exact":"verified same native bytes","derived_refinement":"interpolation of stored fields","physical_refinement_candidate":"qualified finer native operator/replay with parent lineage; separate physical admission","missing_resolution":"no support or proof"}},
+ "promotion":false
+}
