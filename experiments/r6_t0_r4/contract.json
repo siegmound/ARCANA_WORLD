@@ -1,0 +1,10 @@
+{
+  "baseline":"6a5bbf632aa92ff3fe50d9ecb15f45aa346329f5",
+  "scope":"conditional chemistry and finite manufactured mechanics only",
+  "cpu":{"mantle_physical_cpus":"0-3,16-19,32-35,48-51","G48_physical_cpus":"4-7,20-23,36-39,52-55","one_thread_per_worker":true},
+  "mantle":{"providers":["SLB_2011","SLB_2024"],"fixed_base_oxide_stock":"R3 Pool with Fe/(Fe+Mg) perturbed by conserving Mg+Fe and oxygen","Fe_molar_fractions":[0.12,0.15,0.18],"baseline_knots_GPa":[15,40,75,115,135],"paths":{"warm":"T=1725+4*P_GPa","cool":"T=1550+4*P_GPa"},"seeds":[11,47],"adaptive_levels":2,"min_bracket_GPa":1,"max_state_solves":256,"max_seconds":720,"G_gap":1e-8,"phase_amount_L1":0.0001,"balance":1e-10,"response":{"probe_GPa":[40,75,115],"P_steps_GPa":[0.2,0.1],"T_steps_K":[4,2],"relative_step_convergence":0.02,"maxwell_relative":0.05,"envelope_relative":0.005}},
+  "iron":{"sources":["10.1038/srep41863 Table S1-S4","10.1029/2009JB006442 Table 3"],"pressure_GPa":[125,200,250,300,328.9],"temperature_K":[3500,6000],"maximum_node_books":4,"reported_controls":[[125,4033],[328.9,5882]],"max_node_errors":{"temperature_K":50,"derivative_relative":0.02,"interpolated_crossing_K":50},"restricted_if_source_incomplete":true},
+  "G48":{"q":16,"radial":[[1,1,1],[1,1,2],[1,1,4]],"tangential":[[1,1,1],[2,2,1],[4,4,1]],"isotropic":[[1,1,1],[2,2,2],[4,4,4]],"AMR":[6,13,20],"max_distinct_meshes":9,"seconds_per_mesh":180,"pressure":"p=z+0.2*(r^2-93/35), lambda=p on both boundaries","velocity":"R3 toroidal manufactured minus analytic rigid component","geometry_rotation_balance_residual":1e-10,"beta_min":1e-8,"spectral_rank":1e-10,"isotropic_finest_rate":{"velocity":1,"pressure":0.5,"reaction":0.5},"AMR_requires_final_strict_improvement_u_p_reaction_DG":"6 -> 13 -> 20, endpoints and finest pair","MPI_rank_if_all_gates":[1,2,4,8],"ASPECT":0},
+  "storage":{"codecs":["zlib6"],"budget_bytes":2000000000,"scope":"experimental outputs, no canonical epoch or resolution gain"},
+  "admission":{"radial":"full mantle, core alloy and thermodynamic partition gate required","canonical_advance":0,"regional_trajectories":0,"M01":0}
+}
