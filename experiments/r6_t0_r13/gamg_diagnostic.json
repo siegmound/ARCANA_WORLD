@@ -1,0 +1,11 @@
+{
+  "scope": "Inspect existing nodal GAMG hierarchy with the frozen WIP matrix and block actions; no outer solve or PC variant",
+  "ranks": 4,
+  "followup": "Reconstruct the symmetric V-cycle quadratic from 2 b^T s - s^T A s on smoother levels and b^T C b at the coarse level, propagating the actual restricted residual.",
+  "samples": ["sin(i+0.42)", "cos(1.21*i+0.17)"],
+  "scaled_power_iterations_per_level": 80,
+  "test_budget_seconds": 150,
+  "build_budget_seconds": 600,
+  "rank_address_space_limit_KiB": 2621440,
+  "new_MINRES_solves": 0
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "arcana-g49-numerical-equivalence-proposal-v1",
+  "status": "PROPOSED_INACTIVE",
+  "historical_rule": {"frozen_oracle": "S5", "original_velocity_coefficient_threshold": 1e-10, "verdict": "FAIL", "replacement": false},
+  "applicability": "Manufactured 62- and 496-cell G49 systems; each prescribed rank and mesh combination. Gate review requires a frozen scale per measured block, exact input provenance and an independent replication.",
+  "proposed_requirements": {
+    "operator_and_rhs": "Seal basis, ownership, DOF restrictions, constraints and A/RHS. Reproduce within each implementation across ranks. Cross paired A/RHS and compare refined solutions to isolate solver versus assembly error.",
+    "same_frozen_operator": "Converged reason, true original residual <= 1e-10 and coefficient agreement <= 1e-10 against a same-operator independently refined solution.",
+    "cross_implementation": "Retain all S5 coefficient errors. Evaluate basis-aware physical velocity L2, Q1 pressure L2, normal trace L2 and gauge multipliers on the common atlas. Candidate tolerance <= 1e-10 per normalized measurement, with exact gauge conventions and invariant reference scaling declared before each test.",
+    "mechanics": "Each force, moment, work, net force, DG discrepancy, kernel and gauge invariant must meet its declared scaled tolerance <= 1e-10.",
+    "preconditioner": "Require a mathematical SPD justification for the configured action, corroborated by independent numerical symmetry, linearity and positivity checks. Finite sample positivity alone cannot qualify it. A failed preconditioner stays failed.",
+    "coverage": "Validate full mesh and rank combinations. Treat four cell ordinals, selected Decimal entries and deterministic quadratic probes as diagnostics. Seal payloads, parsers and separate failure evidence."
+  },
+  "evidence": {
+    "R9": "Frozen A/RHS crossover attributes the dominant coefficient change to the RHS; same matrix UMFPACK/MUMPS delta was about 5.53e-12.",
+    "R10": "Rank association reproduces A/RHS bitwise; historical comparison still fails, and the offline block trial fails true residual.",
+    "R11": "Direct constraints and distributed atlas evidence on both mesh sizes; large transformed state fails S5.",
+    "R12": "Independent higher-precision references separate estimated S5 forward error about 4.39e-12 from refined operator difference about 1.218e-10. Mechanical audits pass on the root-free rows.",
+    "R13": "Three archived MINRES states pass the mechanical postflight on the common matrix, while the historical coefficient rule still fails. Four selected cells agree locally at roundoff. GAMG has an independently reproduced negative action."
+  },
+  "applied_to_gate": false,
+  "ASPECT_native_authorized": false,
+  "restart_authorized": false
+}
