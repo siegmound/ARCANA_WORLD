@@ -1,0 +1,7 @@
+{
+  "SLB2024":{"P_GPa":[25,50,75,100,125,150],"T_K":[1800,2000,2200],"diagnostic_V_over_V0":[0.40,1.25,171],"requirement":"positive isothermal modulus and forward pressure bracket; observational only, no changes to admitted provider roots"},
+  "conditional_SLB2011":[[40,2000],[60,2050],[90,2100],[110,2150]],
+  "inventory":{"masses":"sealed REFERENCE_METAL_CONTROL global stock and BurnMan atomic masses","basis":["MgO","FeO","SiO2","Al2O3","CaO","Na2O","Fe_core","Ni_core"],"sensitivity":"add NiO as a stoichiometric column only","max_residual":1e-10,"physical_partition":false},
+  "sources":{"10.5281/zenodo.20534802":"metadata and README only; inspect for common numerical reference rather than adopting kinetic simulations","10.1103/9ctg-8fp7":"pure Ni and Fe-O method check"},
+  "G48":{"natural_norm":"reuse R3 Hminus-16 method only through 48 cells; sparse generalized Schur screen for the 192-cell operator","matrix_free":"local-tensor action using identical C and boundary lift, deterministic single-process action as MPI seam","action_relative":1e-10}
+}
