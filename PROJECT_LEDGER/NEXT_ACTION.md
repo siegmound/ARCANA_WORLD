@@ -1,3 +1,13 @@
+# CURRENT — Differentiated T0 initialization and P2/P3 selected — 2026-11-29
+
+Author ratifies initialization B (already differentiated at 210 Ma, source-bound conservative inventories, explicit exchange laws), P2 SOURCE_CALIBRATED_THERMOCHEMICAL and P3 MINIMUM_CLOSED_SUBSYSTEM_CAUSAL_STORE. P1-B and A_FULL_MANTLE_ADAPTIVE unchanged. This is family-level authority only; no values or physical states admitted. Next: propose separate T0-R-D candidate gate for differentiated stocks; R4 radial gate remains in force for its original scope and no new radial runs until separate approval of the new gate. P1-R6 source/phase coverage, P2/P3 implementation contracts and G48-S5 distributed assembly proposed for separately authorized bounded campaign. G48-S4 finite AMR/MPI CSR PASS preserved; native ASPECT and distributed FE assembly not yet qualified. T0-R/M/C not admitted; all canonical/physical/history execution and promotion gates remain closed. Canon v0.3.73, SOURCE, G15-R, D024/D025 unchanged. No execution implied by this record.
+
+[Author receipt and next campaign handoff](../docs/arcana/R6_T0_DIFFERENTIATED_P2_P3_AUTHOR_SELECTION_AND_HANDOFF_20261129.md)
+
+---
+
+Historical closure below describes the previous campaign; its null selections are not the current authorial state.
+
 # Stato corrente — P1-R5, G48-S4 e prodotti T0 — 2026-11-29
 
 P1-R5 preserva il fallimento Dorogokupets a 328,9 GPa e lo riproduce con un controllo indipendente in volume. Komabayashi–Fei fornisce proprietà P–V–T ad alta pressione, ma il Gibbs hcp resta bloccato sul ramo di riferimento a 1 bar oltre 2631,7 K. Li–Scandolo, Wu e PALEOS v1.2.1 mantengono qualificazioni separate. I 28 solve SLB2011 solidi al bordo convergono. Il confronto col solidus secco segnala quattro punti in possibile fusione. Lega, partizionamento e gate radiale restano aperti.
