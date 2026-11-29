@@ -1,6 +1,5 @@
 """Pseudocompound LP with continuous pricing and active KKT refinement."""
 from base import *
-bounded()
 import warnings
 import numpy as np
 from scipy.optimize import linprog, minimize, least_squares
@@ -10,46 +9,66 @@ from burnman.utils.chemistry import atomic_masses
 class NoBudget:
     pass
 
-def solve(pool, pressure, temperature, seed):
+def price_phase(pool,j,lam,starts):
+    g=pool.groups[j]
+    matrix=pool.A[:,g['slice']]
+    n=matrix.shape[1]
+    rt=Rgas*pool.T
+    def f(x):
+        value,mu=pool.phase_values(g,x)
+        return value/rt-lam@(matrix@x),mu/rt-matrix.T@lam
+    best=(float('inf'),None)
+    for x in starts:
+        trial=minimize(f,x,jac=True,method='SLSQP',bounds=[(0,1)]*n,
+            constraints={'type':'eq','fun':lambda y:y.sum()-1,'jac':lambda y:np.ones(n)},
+            options={'maxiter':100,'ftol':1e-12}) if n>1 else None
+        y=trial.x if trial is not None else x
+        if abs(y.sum()-1)>1e-10 or min(y)<0:
+            continue
+        val=f(y)[0]
+        if val<best[0]:
+            best=(val,y)
+    return (j,*best)
+
+
+def solve(pool, pressure, temperature, seed, evaluator=None):
     pool.set_state(pressure,temperature)
     rng = np.random.default_rng(seed)
     rt = Rgas*temperature
     columns = []
-    def add(j,x):
+    def add(j,x,gibbs=None):
         g = pool.groups[j]
         if any(k==j and np.max(abs(z-x))<1e-11 for k,z,_,_ in columns):
             return
         assert len(columns)<CON['A']['max_columns']
         a = pool.A[:,g['slice']]@x
-        columns.append((j,x,a,pool.phase_values(g,x)[0]/rt))
+        columns.append((j,x,a,(pool.phase_values(g,x)[0] if gibbs is None else gibbs)/rt))
+    initial = []
     for j,g in enumerate(pool.groups):
         n=len(g['allowed'])
-        for x in np.eye(n): add(j,x)
+        initial.extend((j,x) for x in np.eye(n))
         if n>1:
-            add(j,np.ones(n)/n)
-            for x in rng.dirichlet(np.ones(n),16): add(j,x)
+            initial.append((j,np.ones(n)/n))
+            initial.extend((j,x) for x in rng.dirichlet(np.ones(n),16))
+    if evaluator is None:
+        for j,x in initial:
+            add(j,x)
+    else:
+        payloads = [(pool.version,pressure,temperature,j,x) for j,x in initial]
+        for (j,x),gibbs in zip(initial,evaluator("column",payloads),strict=True):
+            add(j,x,gibbs)
 
     def pricing(lam):
-        result=[]
+        payloads=[]
         for j,g in enumerate(pool.groups):
-            A=pool.A[:,g['slice']]
-            n=A.shape[1]
-            def f(x):
-                value,mu=pool.phase_values(g,x)
-                return value/rt-lam@(A@x),mu/rt-A.T@lam
+            n=len(g['allowed'])
             starts=[np.ones(n)/n,*np.eye(n)]
-            if n>1: starts.extend(rng.dirichlet(np.ones(n),2))
-            best=(float('inf'),None)
-            for x in starts:
-                trial=minimize(f,x,jac=True,method='SLSQP',bounds=[(0,1)]*n,
-                    constraints={'type':'eq','fun':lambda y:y.sum()-1,'jac':lambda y:np.ones(n)},
-                    options={'maxiter':100,'ftol':1e-12}) if n>1 else None
-                y=trial.x if trial is not None else x
-                if abs(y.sum()-1)>1e-10 or min(y)<0: continue
-                val=f(y)[0]
-                if val<best[0]:best=(val,y)
-            result.append((j,*best))
-        return result
+            if n>1:
+                starts.extend(rng.dirichlet(np.ones(n),2))
+            payloads.append((pool.version,pressure,temperature,j,lam,starts))
+        if evaluator is None:
+            return [price_phase(pool,j,lam,starts) for _,_,_,j,lam,starts in payloads]
+        return list(evaluator("price",payloads))
 
     rounds=[]
     for _ in range(CON['A']['max_rounds']):
@@ -143,4 +162,6 @@ def run():
         print(version,p,result['pass_gate'],flush=True)
     report(version+'.json',rows)
 
-if __name__=='__main__':run()
+if __name__=='__main__':
+    bounded()
+    run()
