@@ -1,3 +1,11 @@
+# Stato corrente — chiusura P1-R13, P2, P3 e G49-R6 — 2026-11-30
+
+R13 è archiviato. Restano aperti lo stock congiunto elementale-isotopico a T0, i comparatori multicomponente e di fusione, le condizioni fisiche di superficie e CMB e le leggi di scambio. G49 conserva la soglia S5 e il fallimento GAMG. La proposta alternativa e la matrice WorldSim sono registrate per una futura valutazione autorizzata.
+
+[Chiusura](../docs/arcana/R6_T0_P1R13_G49R6_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r13/receipt.json) · [Ripristino](../experiments/r6_t0_r13/RESTORE.md) · [Matrice WorldSim](../experiments/r6_t0_r13/WORLDSIM_DEPENDENCIES.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/cda326361faab8a5dbb7e6f528ff8bb2ea368958/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R12, CANON_R_G_SCOPE, T0-R-D e G49-R5 — 2026-11-29
 
 Per T0-R-D, chiudere lo stato fisico delle riserve, i confini di superficie e CMB, i riferimenti Gibbs comuni, fusione idrata e reologia di assemblaggio. Il contratto ridotto alternativo è una proposta separata per valutazione autoriale. La ratifica originale e CANON_R_G_SCOPE restano acquisiti.

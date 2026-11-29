@@ -1,3 +1,11 @@
+# Stato corrente — chiusura P1-R13, P2, P3 e G49-R6 — 2026-11-30
+
+Bundle Git LFS verificato da clone fresco con 242 file indicizzati, manifest SHA256 `470d3aadad2d7d3282dbdce28978885b243bb6963074d2dff23960ac44f73f8d`. Postflight e audit statico riprodotti dal download. 64 test superati, con il timeout dei worker verificato e nessun processo o semaforo residuo.
+
+[Chiusura](../docs/arcana/R6_T0_P1R13_G49R6_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r13/receipt.json) · [Ripristino](../experiments/r6_t0_r13/RESTORE.md) · [Matrice WorldSim](../experiments/r6_t0_r13/WORLDSIM_DEPENDENCIES.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/cda326361faab8a5dbb7e6f528ff8bb2ea368958/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R12, CANON_R_G_SCOPE, T0-R-D e G49-R5 — 2026-11-29
 
 Bundle Git LFS di 511 file verificato da clone fresco, manifest SHA256 `f33ab30ea7acf2d5eed811f7858e994f535a0609580195665fd21c568d4dd243`. Comprende otto solve root-free, tentativi GAMG, quattro incroci A/RHS, scenari, certificato, termochimica e restore. 59 test ripetuti sullo snapshot.

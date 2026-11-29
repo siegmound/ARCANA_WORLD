@@ -1,3 +1,15 @@
+# Stato corrente — chiusura P1-R13, P2, P3 e G49-R6 — 2026-11-30
+
+Ripresa dal WIP `691d8ac6`. I 30 confronti SLB2011 qualificano il congelamento locale sul modello ridotto. Il controllo radiogenico trova incompatibilità fra U/Th a T0 e stock elementali congelati in 6/6 candidati. Le due colonne PRE confermano il profilo statico. Il nodo 41955 chiude il bilancio con storage PRE dichiarato. Il nodo 38687 richiede storage senza tasso PRE qualificato. HistoryStore ripristina 41 chunk e due payload byte per byte.
+
+G49 Exact, Pressure e Rational passano il postflight meccanico e falliscono la soglia storica S5. Il limite spettrale sottostimato dello smoother fine è responsabile dell'azione GAMG negativa. Il contratto numerico alternativo è inattivo. CANON_R_G_SCOPE resta PASS. Preflight, ASPECT nativo e restart chiusi. Zero evoluzione fisica.
+
+Bundle Git LFS verificato da clone fresco con 242 file indicizzati, manifest SHA256 `470d3aadad2d7d3282dbdce28978885b243bb6963074d2dff23960ac44f73f8d`. Postflight e audit statico riprodotti dal download. 64 test superati, con il timeout dei worker verificato e nessun processo o semaforo residuo.
+
+[Chiusura](../docs/arcana/R6_T0_P1R13_G49R6_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r13/receipt.json) · [Ripristino](../experiments/r6_t0_r13/RESTORE.md) · [Matrice WorldSim](../experiments/r6_t0_r13/WORLDSIM_DEPENDENCIES.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/cda326361faab8a5dbb7e6f528ff8bb2ea368958/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R12, CANON_R_G_SCOPE, T0-R-D e G49-R5 — 2026-11-29
 
 CANON_R_G_SCOPE passa con raggio 6371000 m, gravità newtoniana 9,82 m/s², massa totale derivata 5,9720161608×10²⁴ kg e rotazione separata. È l'unico requisito scientifico completamente chiuso.

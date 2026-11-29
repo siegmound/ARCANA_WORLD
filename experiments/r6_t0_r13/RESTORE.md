@@ -11,6 +11,7 @@ suite=experiments/r6_t0_r13
 d=$(mktemp -d)
 GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 --single-branch \
   --branch evidence/r6-t0-p1r13-g49r6-20261129-new01 https://github.com/siegmound/ARCANA_WORLD.git "$d/evidence"
+git -C "$d/evidence" lfs install --local
 git -C "$d/evidence" lfs pull origin
 (cd "$d/evidence" && sha256sum -c SHA256SUMS)
 "$py" experiments/r6_thermo_provider_pilot_v1/arcana_g47_archive.py extract \
