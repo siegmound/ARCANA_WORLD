@@ -1,0 +1,17 @@
+{
+  "schema": "P1B_SLB_ROOT_PRECISION_V2_TRIAL_V1",
+  "frozen_before_evaluation": true,
+  "reason": "v1 independent volume discrepancy1.22537e-8 passes1e-6reference but does not qualify frozen1e-10volume-root requirement; v1planet profiles remain diagnostics, not silently requalified",
+  "source_before_sha256": "a136ac970aa725f2e2ab3e9e1ca7ab4e289a823a6248a8740e3ed880c52d4606",
+  "candidate_sha256": "b2c0d51c7404eeb3adae6d10e96f6a770e179b6b8cd07000a99fd58545c17d01",
+  "patch_sha256": "0d8f58c9c86995fb54916990ac9bc394983a0bd5270147eb311b6ef4edbe309d",
+  "change": "Brent absolute toleranceV0*1e-14 and relative1e-13, same root equation, parameters, brackets and physical formulation",
+  "runtime": "new runtime_precision_v2; original privatev1 and source preserved",
+  "tolerances_unchanged": true,
+  "tests": "51phase/temperature combinations x9interiorpressure points, raw inverse residual normalized bymax(P,K0)<=1e-10; independentBM3Debye12pointsVrelative<=1e-10; compare original inversion separately",
+  "qualification_points_reserved_upper_bound": 930,
+  "qualification_points_total_upper_bound": 4024,
+  "new_planet_cases": 0,
+  "new_ASPECT_calls": 0,
+  "full_T0_admission": false
+}

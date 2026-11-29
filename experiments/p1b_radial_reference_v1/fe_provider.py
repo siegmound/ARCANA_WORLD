@@ -2,7 +2,7 @@ import json,itertools
 from pathlib import Path
 import numpy as np
 from scipy.interpolate import CubicSpline
-from provider import Provider,SLB_2011,ROOT,ADD
+from provider import Provider,SLB_2011,ROOT,ADD,DomainError
 FE=json.loads(Path(__file__).with_name('fe_mantle_addendum.json').read_text())
 class FeProvider(Provider):
  phase_names=ADD['mantle']['endmembers']+FE['new_endmembers']
@@ -18,6 +18,7 @@ class FeProvider(Provider):
   oxygen=np.array([r['formula'].get('O',0) for r in rows]);assert np.max(abs(v@oxygen-(b[0]+b[1]+2)))<1e-10
   return v
  def load(fe=.2):
+  if fe not in [.1,.2,.3]:raise DomainError('UNFROZEN_FE_COMPOSITION')
   folder=ROOT/'fe_qualification_attempt01';audit=json.loads((folder/'RESULT.json').read_text());assert audit['status']=='PASS'
   obj=FeProvider.__new__(FeProvider);base=Provider.load(1000);obj.__dict__.update(base.__dict__);obj.fe=fe
   for name in FE['new_endmembers']:

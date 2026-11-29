@@ -7,6 +7,12 @@ from acquire import ROOT,sha
 CON=json.loads(Path(__file__).with_name('execution_contract.json').read_text())
 ADD=json.loads(Path(__file__).with_name('provider_domain_addendum.json').read_text())
 assert sha(ROOT/'provider_domain_addendum.json')==sha(Path(__file__).with_name('provider_domain_addendum.json'))
+sys.dont_write_bytecode=True
+assert sha(ROOT/'execution_contract.json')==sha(Path(__file__).with_name('execution_contract.json'))
+prep=json.loads((ROOT/'PROVIDER_PREPARATION.json').read_text())
+for patch in prep['patches']:assert sha(ROOT/'runtime/burnman-2.1'/patch['path'])==patch['new_sha256'],'PROVIDER_PATCH_BINDING'
+repair=json.loads(Path(__file__).with_name('brosh_derivative_addendum.json').read_text())
+assert sha(ROOT/'runtime/burnman-2.1/burnman/eos/brosh_calphad.py')==repair['candidate_sha256'],'BROSH_SOURCE_BINDING'
 sys.path[:0]=[str(ROOT/'runtime/dependencies'),str(ROOT/'runtime/burnman-2.1')]
 from burnman.minerals import SLB_2011,SE_2015
 FIELDS=['molar_gibbs','molar_volume','isothermal_bulk_modulus_reuss','molar_heat_capacity_p','thermal_expansivity','molar_enthalpy','molar_entropy']
@@ -69,7 +75,10 @@ class Provider:
   (folder/'AUDIT.json').write_text(json.dumps({'T_K':self.T,'Mg_Si':self.mgsi,'holdouts':self.holdouts,'rejected_constructions':self.rejections,'constructed_states':self.constructed_states,'full_T0_provider_qualified':False},indent=2))
  def load(T,mgsi=1.2):
   """Load only a passed independent qualification's tables; no reconstruction."""
-  source=ROOT/'qualification_attempt03';report=json.loads((source/'RESULT.json').read_text());assert report['status']=='PASS'
+  if T not in ADD['cases']['temperature_sensitivities_K'] or not .9<=mgsi<=1.5:raise DomainError('UNFROZEN_T_OR_X')
+  source=ROOT/'qualification_attempt03'
+  for gate in ['INDEPENDENT_EOS.json','BOUNDARY_SAFE_DERIVATIVES.json','GIBBS_HOLDOUTS.json']:assert json.loads((ROOT/gate).read_text())['status']=='PASS','PROVIDER_QUALIFICATION_GATE'
+  report=json.loads((source/'RESULT.json').read_text());assert report['status']=='PASS'
   obj=Provider.__new__(Provider);obj.T=T;obj.mgsi=mgsi;obj.groups={};obj.rejections=[];obj.holdouts=[];obj.constructed_states=0
   for group,names,module in [('mantle',ADD['mantle']['endmembers'],SLB_2011),('core',['bcc_iron','fcc_iron','hcp_iron','liquid_iron'],SE_2015)]:
    rows=[]
