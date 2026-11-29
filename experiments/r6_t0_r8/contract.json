@@ -1,0 +1,12 @@
+{
+  "baseline": "ae9cd4bea3540dc0fcadd30f8d567cd5b7ec8d01",
+  "ratified_gate_sha256": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+  "parent_manifest": "73df0b8c31978c31bcbb06631a53a40a0a3838ad4e2509c501d1f371c9347912",
+  "budgets": {"workstation_jobs": 8, "native_build_seconds": 720, "native_seconds_per_case": 480, "native_rank_one_meshes": [62,496], "native_attempts": 8, "per_native_process_gib": 12, "radial_fixture_variants": 8, "radial_eos_calls_per_variant": 50000, "planetary_cases": 0, "atomistic_production_cases": 0, "evidence_bytes": 1000000000},
+  "tolerances": {"rank_parity_relative": 1e-10, "inventory_relative": 1e-10, "Fe_reference_relative": 0.02},
+  "radial_tolerances": "unchanged R7, independent postflight required",
+  "g49": "associated deal.II solver against retained ASPECT ABI; a one-rank failure blocks 2/4/8 ranks and restart; no native ASPECT promotion from external solver",
+  "inventory": "element table independent of R7; grouped sensitivity assumptions frozen separately, unknown inputs are not ARCANA stocks",
+  "sources": ["McDonough 2003 Table 3", "10.1029/2005JB004223", "10.1029/2010JB008179", "10.5670/oceanog.2010.51", "10.1126/science.1192448", "10.1016/j.epsl.2011.02.006", "10.1002/2013JB010616", "10.1029/2026GL124720", "10.5281/zenodo.20534802"],
+  "excluded": ["M01", "physical spinup", "canonical assignment", "physical global solve", "new regional trajectory", "WORLD_HISTORY advance"]
+}
