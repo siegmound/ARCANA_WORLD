@@ -1,3 +1,7 @@
+CURRENT — 2026-11-29 — **S4 AMR AND 1/2/4/8-RANK SYNTHETIC MPI PASS; HIGH-T HCP GIBBS PATH GATED.** Preserved R4 and S3 negatives. Distinct T0-R/M/C contracts record P2/P3 ownership and author decisions. [Handoff](../docs/arcana/R6_T0_P1R5_G48S4_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r5/receipt.json) · [Ripristino](../experiments/r6_t0_r5/RESTORE.md)
+
+---
+
 CURRENT — 2026-11-29 — **P1-R4 REACTIVE RESPONSE, PURE FE BENCHMARK; G48 ISOTROPIC PASS AND AMR GATE CLOSED.** 192 conditional mantle solves, Fe benchmark admits 125 GPa, retains higher-pressure phase ordering failure. Isotropic up to 384 cells passed, AMR reaction and pressure convergence failed. Conditional P2/P3 interfaces and exact HistoryStore archive recorded. [Handoff](../docs/arcana/R6_T0_P1R4_G48S3_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r4/receipt.json) · [Ripristino](../experiments/r6_t0_r4/RESTORE.md)
 
 ---

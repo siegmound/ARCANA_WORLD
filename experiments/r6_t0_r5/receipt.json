@@ -1,0 +1,67 @@
+{
+  "schema": "arcana-t0-p1r5-g48s4-delivery-v1",
+  "baseline": "a546520be20fb8aa80a7d35ce8eafe5019b49f9a",
+  "code_snapshot": "0dc7c3e8c439ee1ec2a761f065588d7c22a435e2",
+  "frozen_commits": [
+    "9c63cbef",
+    "010e7ef6",
+    "dd28a643",
+    "09993e64",
+    "70a36187",
+    "df72bbfe"
+  ],
+  "code_branch": "r6/g36r2-fair-repair-20261127",
+  "evidence_branch": "evidence/r6-t0-p1r5-g48s4-20261129-new01",
+  "evidence_commit": "3d51e1a5663f7005107f6d0805fd447603286edc",
+  "archive": {
+    "file": "t0_p1r5_g48s4.tar.zst",
+    "sha256": "d261e77a58ff26b9513f9c6100a38beeb5e50443bd9b7567c3607fbba1016c91",
+    "bytes": 1626648
+  },
+  "manifest": {
+    "root": "R6_T0_P1R5_G48S4_20261129_NEW01",
+    "manifest_sha256": "2202ef2cb3c86df4779ddb4cdab07d80f988dae25e719fb656f4da8bb0b6fd2c",
+    "files": 150,
+    "bytes": 2312080,
+    "exact_inventory_and_every_sha256": true
+  },
+  "fresh_clone": {
+    "archive_sha256_verified": true,
+    "inventory_verified_before_and_after_tests": true,
+    "tests_passed": 29
+  },
+  "outcomes": {
+    "Dorogokupets_R4_preserved": true,
+    "KF_high_pressure_properties": true,
+    "KF_high_T_common_hcp_Gibbs": false,
+    "FeNi_benchmark_only": true,
+    "mantle_solid_solves": 28,
+    "mantle_melting_admitted": false,
+    "global_partition_admitted": false,
+    "G48_S4_AMR_finite": true,
+    "prior_S3_failure_preserved": true,
+    "MPI_CSR_solves_passed": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "MPI_max_original_relative": 9.774380740909536e-14,
+    "MPI_max_serial_solution_relative": 1.653147085333071e-12,
+    "T0_R_admitted": false,
+    "T0_M_admitted": false,
+    "T0_C_admitted": false,
+    "P2": null,
+    "P3": null,
+    "radial_runs": 0,
+    "native_ASPECT_runs": 0,
+    "M01": 0,
+    "global_solves": 0,
+    "new_regional_trajectories": 0,
+    "world_history_advance": 0,
+    "G15_R_sealed": true,
+    "SOURCE_clean": true
+  },
+  "handoff": "docs/arcana/R6_T0_P1R5_G48S4_CLOSURE_20261129.md",
+  "restore": "experiments/r6_t0_r5/RESTORE.md"
+}
