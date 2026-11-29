@@ -1,0 +1,12 @@
+{
+  "sizes":[4096,262144,1048576],"quadrature_sizes":[4096,65536],
+  "repeats":5,
+  "memory_limit_bytes":134217728,
+  "seconds_per_device":180,
+  "EOS":"cold third-order Birch-Murnaghan pressure kernel, fixed representative mineral parameters K0=128 GPa and Kprime=4.2; V/V0 in [0.72,1]; source-slice Fe-Ni hcp mixing kernel at 323 GPa/6000 K; neither is a complete provider",
+  "quadrature":"64 point weighted Q1 shape contraction; compare two complementary basis functions and partition of unity per row",
+  "mixed":"float input, double arithmetic and accumulation",
+  "timing":"end-to-end synchronous transfers and kernel, steady state including data movement, plus cold context and device allocation",
+  "FP64_relative_or_normalized_absolute_max":1e-10,
+  "qualification":"both outputs within tolerance and quadrature conservation; single-core CPU reference; report whether comparison versus optimized full CPU path exists"
+}
