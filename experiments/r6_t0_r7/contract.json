@@ -1,0 +1,14 @@
+{
+  "schema": "arcana-r7-bounded-candidate-v1",
+  "baseline": "470d073bb1ddee0ef395019b124e22c8465947cc",
+  "parent_manifest": "3875a7ed6d69e8af3df8f58263ced432faad703c7c81eea74031aa5c54f5aea3",
+  "source_ids": ["10.1002/2014JB010980", "10.1029/2026GL124720", "10.5281/zenodo.20534802", "10.1029/2021JB022568", "10.1002/2015JB011929", "10.1016/j.pepi.2018.01.004", "10.1029/138gm06", "10.1029/2018JB015853", "10.1002/2017GC006997"],
+  "cpu": {"science": "8-9,24-25,40-41,56-57", "g49": "4-5,20-21,36-37,52-53", "threads_per_worker": 1},
+  "budgets": {"radial_solves_max": 4, "eos_calls_max_per_solve": 50000, "radial_seconds_max": 600, "source_probe_calls_max": 48, "diagnostics_seconds_max": 180, "native_build_seconds_max": 720, "native_compile_Jobs": 4, "native_seconds_max_per_case": 300, "native_proof_cases_max": 4, "native_restart_calls": 0, "evidence_bytes_max": 1000000000},
+  "radial_tolerances": {"EOS_volume_inverse_relative": 1e-10, "element_reservoir_relative": 1e-10, "interface_pressure_relative": 1e-9, "radial_hydrostatic_relative": 1e-5, "radial_mass_relative": 1e-6, "radial_refinement_relative": 1e-5, "surface_g_relative": 1e-6, "thermodynamic_derivative_relative": 1e-4},
+  "radial_required": "all original T0-R-D gates, strictly verified; postflight using independent shell volume and pressure integration with convergence and sensitivity evidence",
+  "k14": {"relative_control": 0.02, "pure_demo_P_GPa": [135, 230, 330], "pure_demo_T_K": [4000, 5000, 6000], "scope": "pressure-slope/Gibbs derivative diagnostic; interior path requires separate phase and alloy evidence"},
+  "p2": {"relative_fixture": 1e-10, "regime": "olivine-only HK03 comparison, composition and water-specific basis; no homogenization or deep extrapolation", "test_P_Pa": 2000000000, "test_T_K": 1573},
+  "g49": {"relative_parity": 1e-10, "mesh_cells": [62, 496], "rank_sequence": [1, 2, 4, 8], "release_gate": "independent one-rank assembly and original-space parity, force moment work and DG plus geometry; halt before expansion on absent or failed gate", "production_steps": 0},
+  "excluded": ["T21", "M01", "physical spin-up", "canonical assignment", "physical global solve", "regional trajectory", "WORLD_HISTORY advance"]
+}
