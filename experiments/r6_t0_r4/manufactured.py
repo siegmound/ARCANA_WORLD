@@ -105,7 +105,7 @@ def integrate_errors(d,cells,state):
                 total_force_relative=normalized(force+d["F"][:-3].reshape(-1,3).sum(axis=0),expected_force))
 
 
-def screen(d,cells):
+def screen(d,cells,solver=None,on_state=None):
     A,M,B,D,Mp,Ml,F=[d[k] for k in ("A","M","B","Dc","Mp","Ml","F")]
     n,nq=d["nv"],d["npres"]
     J=sp.vstack((B,D),format="csr")
@@ -148,7 +148,8 @@ def screen(d,cells):
     if null!=1 or beta<C["beta_min"] or row.get("natural_nullity",1)!=1:
         return {**row,"stop":"JOINT_STABILITY"}
     aug=sp.bmat([[K,G.T],[G,None]],format="csc")
-    x=spsolve(aug,np.r_[rhs,np.zeros(4)])
+    rhs_aug=np.r_[rhs,np.zeros(4)]
+    x=spsolve(aug,rhs_aug) if solver is None else solver(d,aug,rhs_aug,W)
     state=x[:-4]
     if not np.isfinite(state).all():
         return {**row,"stop":"NONFINITE"}
@@ -162,6 +163,8 @@ def screen(d,cells):
     for key in ("force_transfer","moment_transfer","virtual_work","total_force_relative"):
         invariants[key]=row[key]
     row["finite_pass"]=max(invariants.values())<=C["geometry_rotation_balance_residual"]
+    if on_state is not None:
+        on_state(aug,x,rhs_aug)
     return row
 
 
