@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.13.4)
+find_package(Aspect 2.4.0 REQUIRED HINTS /home/dealii/aspect/build /home/dealii/aspect/lib/cmake/Aspect)
+DEAL_II_INITIALIZE_CACHED_VARIABLES()
+project(arcana_g49_kernel)
+add_executable(arcana_g49_kernel kernel.cc)
+deal_ii_setup_target(arcana_g49_kernel RELEASE)
