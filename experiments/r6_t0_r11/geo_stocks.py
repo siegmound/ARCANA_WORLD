@@ -37,7 +37,7 @@ def solutes():
     return weights
 
 
-def lp(bulk,ferric,targets,salinity,objective=None,strict_water_prior=False):
+def lp(bulk,ferric,targets,salinity,objective=None,strict_water_prior=False,optimizer=None):
     elems=tuple(bulk)
     ix={(r,e):i for i,(r,e) in enumerate(itertools.product(OWNERS,elems))}
     n=len(ix)
@@ -98,7 +98,10 @@ def lp(bulk,ferric,targets,salinity,objective=None,strict_water_prior=False):
     if strict_water_prior:
         U=np.vstack((U,total["ocean"]*(1-salinity)/unsalted))
         UB=np.r_[UB,R8["hydrosphere"]["water_mass_fraction_range"][1]/unsalted]
-    fit=linprog(cost,A_eq=E,b_eq=EB,A_ub=U,b_ub=UB,bounds=bounds,method="highs",options=SETTINGS)
+    if optimizer is None:
+        fit=linprog(cost,A_eq=E,b_eq=EB,A_ub=U,b_ub=UB,bounds=bounds,method="highs",options=SETTINGS)
+    else:
+        fit=optimizer(E,EB,U,UB,bounds,evec,total)
     result=dict(LP_status=int(fit.status),feasible=bool(fit.success),water_kg_kg=unsalted,solutes_kg_kg=ocean*salinity,
                 salt_elements_kg_kg={e:f*ocean*salinity for e,f in composition.items()},
                 target_mass_kg_kg=targets)

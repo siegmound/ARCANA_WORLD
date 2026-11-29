@@ -1,0 +1,14 @@
+{
+ "status":"PROPOSED_NOT_ACTIVE",
+ "scope":"scientific review of a bounded multicomponent reduced thermochemical model under T0-R-D",
+ "preserved_original_gate_sha256":"f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+ "trigger":"existing hot alloy and hydrated silicate phase authorities cannot establish a common all-path potential",
+ "candidate_strategy":[
+  "Keep explicit element and isotope stocks; partition EOS-active oxides/alloys, geochemical pools and tracers with a bijective accounting ledger.",
+  "Use overlapping calibrated domains with comparable Gibbs reference and provenance; retain omitted chemistry in bounded physical coupling terms only when source data support them.",
+  "Include all competing phases whose stability is unresolved and require independent tie-lines/melting/latent heat checks; reject unresolved transitions or holes and report per-segment scope."
+ ],
+ "required_tests":["mass and elemental closure <=1e-10 with no implicit renormalization","thermodynamic identity, P/T derivatives, Maxwell and equilibrium response under existing criteria","independent bracketing of full-versus-reduced property error and uncertainty where both descriptions exist","hold-out phase stability and phase-boundary verification","adequate T0 absolute boundary and interface authorities","no arbitrary Gibbs offsets, forced phase order or out-of-domain substitution"],
+ "unresolved":["no compatible full multicomponent comparator to bound omitted-component property error","source data missing for validated common hot alloy Gibbs across requested P-T-X","hydrated multi-oxide solid/liquid join not qualified"],
+ "execution_authorized":false,"applies_without_authorial_review":false,"planetary_integration_authorized":false
+}

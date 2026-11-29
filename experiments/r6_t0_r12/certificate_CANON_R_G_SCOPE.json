@@ -1,0 +1,58 @@
+{
+  "schema": "arcana-executable-scientific-attestation-v1",
+  "gate": "CANON_R_G_SCOPE",
+  "verdict": "PASS",
+  "authority_hashes": {
+    "author": "96f3ff6012a6ca10331be52f808c9d806dbb10427e041b25f197d336fea72f84",
+    "original_gate": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+    "original_ratification": "dcf6226141b9113c3ce5bbc919014ebcb45ba7fd92fef7cc3e9b8abe729d4fa7",
+    "canon": "58ce3ccdef7a1e395877446948b5e4a06c1316bc1b5a79e9af679b66448778fd",
+    "source_members": {
+      "R6_PRE_ORBDATA_MATERIAL_REFERENCE_COLUMN_V1.json": "5bca81121e296c38e1f7dab9957df7107bac8a91456c53bcc6a99409cb302aa3",
+      "R6_INITIAL_WORLD_MATERIALIZATION_MANIFEST.json": "6aaf918775514eb86362133526a08af295f5df7caf74773da9262076288e830f",
+      "R6_PRE_ORBDATA_HEAT_FLOW_MISSING_AUTHORITY_CLOSURE.json": "ee8d4f2cba01803ff011f36a18e5c48fdd53a93506a100380266db50b751b90e",
+      "R6_PRE_ORBDATA_MATERIAL_REFERENCE_COLUMN_AUTHORITY.json": "1cc6ad7492a0f70f2cec8bb4f46b6b61f7b1ba2c4118f4446197a918b1f3be8e",
+      "R6_PRE_ORBDATA_TRANSIENT_THERMAL_COUPLING.json": "9b35d54d0fb40ad19217edb5d58a1187b956e98319d73ff680ed78f32212d60b",
+      "geography_payload": "a6edad24f639bd6283dc3dbd2a16306af5cda8e01152df2512231c9d5462506c"
+    }
+  },
+  "source_commit": "901cbb4a38916190df6a881bb561b6558dd997dd",
+  "derived_mass_total_kg": 5.972016160795889e+24,
+  "derived_mass_decimal_kg": "5972016160795888707429992.65840612498689001094",
+  "GM_m3_s2": 398590274620000.0,
+  "g_Newtonian_m_s2": 9.82,
+  "R_reference_m": 6371000,
+  "G_PIN": {
+    "value": 6.6743e-11,
+    "sigma": 1.5e-15,
+    "source": "https://physics.nist.gov/cgi-bin/cuu/Value?bg"
+  },
+  "mass_sigma_from_G_alone_kg": 1.3421668551299511e+20,
+  "independent_Gaussian_surface_flux_mass_kg": 5.972016160795888e+24,
+  "independent_inversion_g_m_s2": 9.82,
+  "rotation": {
+    "period_s": 86164.1,
+    "angular_speed_rad_s": 7.29211505392569e-05,
+    "equatorial_centrifugal_m_s2": 0.03387775552251828,
+    "polar_centrifugal_m_s2": 0,
+    "equatorial_effective_spherical_diagnostic_m_s2": 9.786122244477482,
+    "applied_to_gravitating_mass": false,
+    "oblateness_admitted": false
+  },
+  "reservoir_scope": {
+    "total": "mantle + core + crust/reserves + ocean + atmosphere",
+    "rock_and_metal_mass_including_unqualified_liquid_fraction_kg": [
+      5.970129372584345e+24,
+      5.970695923881966e+24
+    ],
+    "atmospheric_and_ocean_mass_kg": [
+      1.3202369139234437e+21,
+      1.8867882115433654e+21
+    ],
+    "strictly_solid_phase_mass_kg": null,
+    "source": "R11 conditional scenarios only"
+  },
+  "scientific_scope": "spherical Newtonian monopole anchored at SOURCE mean radius; derived closure mass, not an independent observation",
+  "other_gate_admissions": false,
+  "planetary_integration_authorized": false
+}
