@@ -1,0 +1,12 @@
+{
+ "baseline":"8b0758dee0e02c05cfbaa3319560cabbcd4727b2",
+ "parent_S4":"2202ef2cb3c86df4779ddb4cdab07d80f988dae25e719fb656f4da8bb0b6fd2c",
+ "selected":["A_FULL_MANTLE_ADAPTIVE","SOURCE_CALIBRATED_ORIGINAL_ARCANA","B_PRE_DIFFERENTIATED_210_Ma","SOURCE_CALIBRATED_THERMOCHEMICAL","MINIMUM_CLOSED_SUBSYSTEM_CAUSAL_STORE"],
+ "sources":["10.1002/2014JB010980","10.1029/2001GC000217","10.1093/petrology/egab012","10.1029/2005GC001148","10.1016/j.epsl.2020.116208","sealed S4 and G43"],
+ "allocation":{"oracle":"0-3,16-19,32-35,48-51","MPI":"4-5,20-21,36-37,52-53","P1_P2":"8-9,24-25,40-41,56-57","blas_threads":1},
+ "S5":{"cells":[62,496],"q":16,"ranks":[1,2,4,8],"operators_max":8,"serial_oracles_max":2,"seconds_per_case":270,"worker_GiB":3,"oracle_GiB":12,"parity":1e-10,"time_and_PSS":true,"solve":"distributed Jacobi-MINRES independent on 62; both meshes action, original residual and physical invariants on routed reference state","no_native_ASPECT":true},
+ "providers":{"max_numeric_tables":3,"differential_rel":0.02,"balance":1e-10,"energy_references":"unaltered, never splice unequivalent references","qualification":"positive controls and admitted domain only, missing data explicit"},
+ "P2":{"max_fixtures":16,"relative":1e-10,"static_prescribed_geometry_only":true},
+ "P3":{"max_fixtures":16,"production_cap_bytes_provisional":500000000000,"evidence_bytes":1000000000,"native_replay_calls":0},
+ "radial_gate_approval":null,"radial_calls":0,"global_physical_solves":0,"M01":0,"spinup":0,"advance":0
+}
