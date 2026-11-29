@@ -1,3 +1,13 @@
+# Stato corrente — P1-R9, T0-R-D e G49-R2 — 2026-11-29
+
+Per G49, verificare un accumulo riproducibile dei contributi off-rank del RHS, collegare ownership e vincoli distribuiti al solver e qualificare Schur e MINRES sul sistema completo. Conservare il confronto originale 10⁻¹⁰ e subordinare ASPECT e restart al suo superamento.
+
+Per T0-R-D, chiudere l’autorità gravitazionale, il ledger elementale e isotopico, i domini Gibbs solidi e liquidi del mantello e del nucleo, pressioni e interfacce fisiche, condizioni termiche planetarie e il join PRE/D12 completo. Il receipt vincola ciascuno degli otto prerequisiti. Per T0-M resta la qualifica nativa. Per T0-C restano le leggi di assemblaggio e il bilancio di scambio sul supporto comune.
+
+[Handoff](../docs/arcana/R6_T0_P1R9_G49R2_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r9/receipt.json) · [Ripristino](../experiments/r6_t0_r9/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e6445ca9ab1df5d805018b77e2fa976f2c4ec4b5/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R8, T0-R-D e G49 — 2026-11-29
 
 1. **T0-R** — completare speciazione e stock ARCANA, copertura fusione profonda, lega calda su riferimento comune e condizioni di interfaccia. Consegnare i certificati alla ratifica T0-R-D già registrata.

@@ -1,3 +1,13 @@
+# Stato corrente — P1-R9, T0-R-D e G49-R2 — 2026-11-29
+
+La diagnosi a 496 celle separa gli effetti del solver da quelli dell’assembly. Sulla stessa matrice e sullo stesso RHS, UMFPACK e MUMPS differiscono di 5,53×10⁻¹² nei coefficienti. La perturbazione del RHS domina la risposta fra assembly seriale e MPI. La soglia storica 10⁻¹⁰ resta fallita a 2/4/8 rank. Cholesky passa per il modello Schur ridotto e le firme dei master distribuiti coincidono a 1/2/4/8 rank nel prototipo. Precondizionatore completo, integrazione ASPECT e restart restano aperti.
+
+Confermati autorità SOURCE/PRE/G43, 16 alternative a speciazione parziale da otto witness R8 e massa di crosta sul solo supporto PRE. Il runner a masse imposte passa tre sfere stratificate comprimibili con contatti termici e interfacce a raggio libero. Il candidato di trasporto di tracce ripristina byte per byte stock, autorità e dossier. Restano due prerequisiti T0-R-D bloccati e sei parziali. Nessuna integrazione radiale planetaria, solve fisico, assegnazione canonica o avanzamento WORLD_HISTORY.
+
+[Handoff](../docs/arcana/R6_T0_P1R9_G49R2_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r9/receipt.json) · [Ripristino](../experiments/r6_t0_r9/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e6445ca9ab1df5d805018b77e2fa976f2c4ec4b5/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R8, T0-R-D e G49 — 2026-11-29
 
 P1-R8 costruisce un inventario indipendente da 78 elementi. Otto scenari normalizzati su dieci passano i vincoli lineari su cinque serbatoi, con ossigeno della fonte fisso e chiusura Fe sperimentale. I 54 fallimenti R7 sono preservati. Le lacune P–T–X, la mancata compatibilità termodinamica della lega calda e l'autorità sulle condizioni di interfaccia mantengono chiuso il preflight planetario. Ratifica T0-R-D esistente conservata. Lo shooting passa le sfere analitiche, con controlli EOS e postflight di stock.
