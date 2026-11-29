@@ -1,0 +1,60 @@
+{
+  "schema": "arcana-fair-parallel-delivery-v1",
+  "baseline": "10bfeadac336a038b20333c8905565c78ebd92bf",
+  "scientific_code_snapshot": "6b45f81644738ad193e88b6c125808dc56018969",
+  "contract_commits": [
+    "6048cb59",
+    "47da04c8",
+    "f1f94957",
+    "102c33e5"
+  ],
+  "code_branch": "r6/g36r2-fair-repair-20261127",
+  "evidence_branch": "evidence/r6-fair-parallel-20261129-new01",
+  "evidence_commit": "33bd2a5b8a293bf362bf954344498de799b6e001",
+  "archive": {
+    "filename": "fair_parallel.tar.zst",
+    "bytes": 51814756,
+    "sha256": "ce1788503fc780035d8c3ff72824028da552b941dd7e9085125ce6bb233e30c6"
+  },
+  "manifest": {
+    "root": "R6_FAIR_PARALLEL_20261129_NEW01",
+    "manifest_sha256": "98b891c36fba63c2b6e7e4298cb633f799a433b784fc8eb7c8e178fa4e64adb8",
+    "files": 3097,
+    "bytes": 388979715,
+    "exact_inventory_and_every_sha256": true
+  },
+  "fresh_clone": {
+    "lfs_sha256_verified": true,
+    "exact_inventory_before_and_after_tests": true,
+    "tests": 17,
+    "log": ".................                                                        [100%]\n17 passed in 2.47s"
+  },
+  "physical_core_counts": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "scope": {
+    "runtime": "PASS_IN_SCOPE",
+    "P1_parallel": "PASS_R3_ORACLE_ALL_WORKER_COUNTS_AND_FINE_PHASES",
+    "P1_physical": "GATED_FULL_PROVIDER_HOT_GIBBS_PARTITION_AND_RADIAL",
+    "G48": "PASS_SPARSE_FINITE_SCREEN_192_CELLS_AMR_CONVERGENCE_OPEN",
+    "HistoryStore": "PASS_G46_G15_CHECKPOINT_EXACT_TWO_CODECS",
+    "GPU": "FP64_PROTOTYPE_ONLY",
+    "physical_T0_admitted": false,
+    "P2": "open",
+    "P3": "open",
+    "canonical_advance": 0,
+    "native_ASPECT_calls": 0,
+    "physical_global_solves": 0,
+    "new_regional_trajectories": 0,
+    "M01": 0,
+    "G15_R_sealed": true
+  },
+  "restore": "experiments/r6_parallel/RESTORE.md",
+  "handoff": "docs/arcana/R6_FAIR_PARALLEL_QUALIFICATION_20261129.md"
+}

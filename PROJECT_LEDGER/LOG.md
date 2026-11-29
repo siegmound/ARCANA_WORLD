@@ -1,3 +1,7 @@
+CURRENT — 2026-11-29 — **FAIR PARALLEL CPU, SPARSE G48, HISTORYSTORE AND GPU PROBES QUALIFIED IN SCOPE.** P1 parity at all seven physical worker counts. G48 dense oracle preserved and sparse diagnostics through 192 cells. Transactional checkpoint restores verified. GPU remains a prototype. T0 and WORLD_HISTORY remain gated. [Handoff](../docs/arcana/R6_FAIR_PARALLEL_QUALIFICATION_20261129.md) · [Benchmark](../experiments/r6_parallel/benchmark_summary.csv) · [Receipt](../experiments/r6_parallel/receipt.json) · [Ripristino](../experiments/r6_parallel/RESTORE.md)
+
+---
+
 CURRENT — 2026-11-29 — **P1-R3 LOCAL EQUILIBRIUM, G48-S2 FINITE SCREEN, HISTORYSTORE-R2 G46 RESTART.** Three of four equilibrium points pass. Common hot Fe-Ni Gibbs and full T0 remain gated. Continuous AMR trace passes one screen. The scoped G46 replay matches exactly and the three G15-R inputs remain sealed. [Handoff](../docs/arcana/R6_P1R3_G48S2_HISTORYSTORE_R2_CLOSURE_20261129.md) · [Receipt e manifest](../experiments/r6_r3/receipt.json) · [Ripristino](../experiments/r6_r3/RESTORE.md)
 
 ---
