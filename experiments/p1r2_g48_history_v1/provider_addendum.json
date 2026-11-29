@@ -1,0 +1,312 @@
+{
+  "SLB_v2_sha256": "b2c0d51c7404eeb3adae6d10e96f6a770e179b6b8cd07000a99fd58545c17d01",
+  "alloy_liquid": [
+    {
+      "EOS": "BM3 + source exponentialrho0(T),linearKT(T)",
+      "G_S_Cp": null,
+      "K0_GPa": 40.7,
+      "Kprime": 10.6,
+      "T0_K": 1650,
+      "alpha_K_inv": 0.0001,
+      "atomic_fractions": {
+        "Fe": 0.73,
+        "Ni": 0.1,
+        "S": 0.17
+      },
+      "dKT_dT_GPa_K": -0.014,
+      "evaluation_P_GPa": [
+        2,
+        5,
+        10
+      ],
+      "evaluation_T_K": 2000.0,
+      "id": "Fe73Ni10S17",
+      "phase": "liquid",
+      "phase_stability": "liquid data/model only, no solidliquid Gibbs boundary",
+      "rho0_g_cm3": 5.91,
+      "source": "Terasaki2019Table4andAppendixB3B7"
+    },
+    {
+      "EOS": "BM3 + source exponentialrho0(T),linearKT(T)",
+      "G_S_Cp": null,
+      "K0_GPa": 27.7,
+      "Kprime": 7.8,
+      "T0_K": 1650,
+      "alpha_K_inv": 0.00011,
+      "atomic_fractions": {
+        "Fe": 0.6,
+        "Ni": 0.1,
+        "S": 0.3
+      },
+      "dKT_dT_GPa_K": -0.018,
+      "evaluation_P_GPa": [
+        2,
+        5,
+        10
+      ],
+      "evaluation_T_K": 2000.0,
+      "id": "Fe60Ni10S30",
+      "phase": "liquid",
+      "phase_stability": "liquid data/model only, no solidliquid Gibbs boundary",
+      "rho0_g_cm3": 5.24,
+      "source": "Terasaki2019Table4andAppendixB3B7"
+    },
+    {
+      "EOS": "BM3 + source exponentialrho0(T),linearKT(T)",
+      "G_S_Cp": null,
+      "K0_GPa": 76.8,
+      "Kprime": 8.3,
+      "T0_K": 1650,
+      "alpha_K_inv": 9.6e-05,
+      "atomic_fractions": {
+        "Fe": 0.61,
+        "Ni": 0.1,
+        "Si": 0.29
+      },
+      "dKT_dT_GPa_K": -0.022,
+      "evaluation_P_GPa": [
+        2,
+        5,
+        10
+      ],
+      "evaluation_T_K": 2000.0,
+      "id": "Fe61Ni10Si29",
+      "phase": "liquid",
+      "phase_stability": "liquid data/model only, no solidliquid Gibbs boundary",
+      "rho0_g_cm3": 6.15,
+      "source": "Terasaki2019Table4andAppendixB3B7"
+    },
+    {
+      "EOS": "BM3 + source exponentialrho0(T),linearKT(T)",
+      "G_S_Cp": null,
+      "K0_GPa": 69.0,
+      "Kprime": 7.5,
+      "T0_K": 1550,
+      "alpha_K_inv": 0.000197,
+      "atomic_fractions": {
+        "Fe": 0.52,
+        "Ni": 0.1,
+        "Si": 0.38
+      },
+      "dKT_dT_GPa_K": -0.05,
+      "evaluation_P_GPa": [
+        2,
+        5,
+        10
+      ],
+      "evaluation_T_K": 2000.0,
+      "id": "Fe52Ni10Si38",
+      "phase": "liquid",
+      "phase_stability": "liquid data/model only, no solidliquid Gibbs boundary",
+      "rho0_g_cm3": 5.94,
+      "source": "Terasaki2019Table4andAppendixB3B7"
+    }
+  ],
+  "alloy_solid": [
+    {
+      "EOS": "Vinet",
+      "G_S_Cp": null,
+      "K0_GPa": 146.7,
+      "Kprime": 6.42,
+      "T_K": 300.0,
+      "V0_A3_two_atoms": 23.635,
+      "atomic_fractions": {
+        "Fe": 0.91,
+        "Ni": 0.09
+      },
+      "id": "bcc_FeNi",
+      "marginal_parameter_errors": [
+        0.006,
+        3.0,
+        0.6
+      ],
+      "phase": "bcc",
+      "pressure_GPa": [
+        0,
+        15.2
+      ],
+      "source": "Morrison2018JGRTable1, independently reproduced in CC-BY4 Morrison2019SI TableS2"
+    },
+    {
+      "EOS": "Vinet",
+      "G_S_Cp": null,
+      "K0_GPa": 157.5,
+      "Kprime": 5.61,
+      "T_K": 300.0,
+      "V0_A3_two_atoms": 22.505,
+      "atomic_fractions": {
+        "Fe": 0.91,
+        "Ni": 0.09
+      },
+      "id": "hcp_FeNi",
+      "marginal_parameter_errors": [
+        0.042,
+        3.9,
+        0.1
+      ],
+      "phase": "hcp",
+      "pressure_GPa": [
+        14.6,
+        167
+      ],
+      "source": "Morrison2018JGRTable1, independently reproduced in CC-BY4 Morrison2019SI TableS2"
+    },
+    {
+      "EOS": "Vinet",
+      "G_S_Cp": null,
+      "K0_GPa": 155.6,
+      "Kprime": 5.7,
+      "T_K": 300.0,
+      "V0_A3_two_atoms": 23.385,
+      "atomic_fractions": {
+        "Fe": 0.8,
+        "Ni": 0.1,
+        "Si": 0.1
+      },
+      "id": "bcc_FeNiSi",
+      "marginal_parameter_errors": [
+        0.009,
+        7.4,
+        1.2
+      ],
+      "phase": "bcc",
+      "pressure_GPa": [
+        0,
+        21.6
+      ],
+      "source": "Morrison2018JGRTable1, independently reproduced in CC-BY4 Morrison2019SI TableS2"
+    },
+    {
+      "EOS": "Vinet",
+      "G_S_Cp": null,
+      "K0_GPa": 125.2,
+      "Kprime": 6.38,
+      "T_K": 300.0,
+      "V0_A3_two_atoms": 22.952,
+      "atomic_fractions": {
+        "Fe": 0.8,
+        "Ni": 0.1,
+        "Si": 0.1
+      },
+      "id": "hcp_FeNiSi",
+      "marginal_parameter_errors": [
+        0.072,
+        4.6,
+        0.12
+      ],
+      "phase": "hcp",
+      "pressure_GPa": [
+        21.6,
+        175
+      ],
+      "source": "Morrison2018JGRTable1, independently reproduced in CC-BY4 Morrison2019SI TableS2"
+    }
+  ],
+  "alloy_stopping": "solid300K,data<=175GPa and limitedX, liquid<=14GPa experimentaldata, no commonG/S/Cp; cannot serve0..365GPa/hot core orFe95Ni5reference by guessedinterpolation",
+  "burnman_commit": "8175d647be944656039f00d89c779b66a7c847f3",
+  "datasets": {
+    "SLB_2011": {
+      "ferric": "FeII/O closure benchmark; ferric or Cr endmembers have exactly zero admissible amount; this is not full redox qualification",
+      "file_sha256": "76c1ff82452357d0fbfe6c5e5ff811e0f41377e9edd3a322d5f18c61d56c22fd",
+      "native_mixing_models_unchanged": true,
+      "native_relaxed_classes": [],
+      "solution_classes": [
+        "c2c_pyroxene",
+        "ca_ferrite_structured_phase",
+        "clinopyroxene",
+        "garnet",
+        "akimotoite",
+        "ferropericlase",
+        "mg_fe_olivine",
+        "orthopyroxene",
+        "plagioclase",
+        "post_perovskite",
+        "mg_fe_perovskite",
+        "mg_fe_ringwoodite",
+        "mg_fe_aluminous_spinel",
+        "mg_fe_wadsleyite"
+      ],
+      "spin": "explicit high/lowspin endmember variables free in globalGmin; native relaxed wrappers independently compared if supported"
+    },
+    "SLB_2024": {
+      "ferric": "FeII/O closure benchmark; ferric or Cr endmembers have exactly zero admissible amount; this is not full redox qualification",
+      "file_sha256": "ce75b05593ded571227f641123d404631489191dca407c904bd80527e9eddd59",
+      "native_mixing_models_unchanged": true,
+      "native_relaxed_classes": [
+        "ferropericlase_relaxed",
+        "bridgmanite_relaxed"
+      ],
+      "solution_classes": [
+        "c2c_pyroxene",
+        "calcium_ferrite_structured_phase",
+        "clinopyroxene",
+        "garnet",
+        "ilmenite",
+        "ferropericlase",
+        "new_aluminous_phase",
+        "olivine",
+        "orthopyroxene",
+        "plagioclase",
+        "post_perovskite",
+        "bridgmanite",
+        "ringwoodite",
+        "mg_fe_aluminous_spinel",
+        "wadsleyite"
+      ],
+      "spin": "explicit high/lowspin endmember variables free in globalGmin; native relaxed wrappers independently compared if supported"
+    }
+  },
+  "element_order": [
+    "Mg",
+    "Fe",
+    "Si",
+    "Al",
+    "Ca",
+    "Na"
+  ],
+  "equilibrium": "native solution Gibbs and partialchemicalpotentials; mass constrainedSLSQP, tangentplanephaseappearance checked independently for absent and active phases; no invented idealmixing",
+  "equilibrium_grid_P_GPa": [
+    1,
+    25,
+    125
+  ],
+  "equilibrium_grid_T_K": [
+    1500,
+    2000
+  ],
+  "equilibrium_starts": 2,
+  "oxygen": "exactly retained via ferrousmajoroxide charge balance, FeIII not silently selected",
+  "pressure_T_model_envelope": "1..150GPa,300..2500K experimental solidmodel evaluation only; complete source phase/melt and redox validation not inferred",
+  "radial_gate": "allthermochemical/source/domain/phase/alloy/caloric gates required; otherwise0newradial",
+  "schema": "P1R2_EXACT_PROVIDER_V1",
+  "source_license_policy": "fullGPL code and CC-BY4 SI published; unknownrights fullpapers quarantined outsidebundles; factualEOSparametertranscription cited; failedretrievals retained",
+  "table_P_GPa": [
+    1,
+    150
+  ],
+  "table_T_K": [
+    300,
+    1500,
+    2000
+  ],
+  "table_holdout_count_each": 9,
+  "table_pressure_nodes": [
+    33,
+    65,
+    129
+  ],
+  "table_qualification": "rho interpolation1e-6,Gscale1e-6, raw inverse1e-10, positivity; failures masks, never silently fill",
+  "thermal_reference": {
+    "P_GPa": 25,
+    "T_K": 2000,
+    "adiabat": "nativeentropy root for frozen referenceassemblage, chemicalstability rechecked before claiming full equilibriumadiabat",
+    "boundary_layer_deltaT_K": 100,
+    "boundary_layer_pressure_width_GPa": 1,
+    "not_P2_selection": true,
+    "pressure_steps_GPa": [
+      25,
+      26,
+      27
+    ]
+  }
+}
