@@ -75,7 +75,7 @@ def shapes(q):
     return z,w,n,dn,Q
 
 
-def volume(cell,q):
+def volume(cell,q,additional_force=None):
     z,w,N,dN,Q=shapes(q)
     X,J=cell.map(z)
     det=np.linalg.det(J)
@@ -95,6 +95,8 @@ def volume(cell,q):
     Mp=np.einsum("qi,qj,q->ij",Q,Q,weights)
     r=np.linalg.norm(X,axis=1)
     f=(np.pi**2*np.cos(np.pi*(r-1))+4*np.pi*np.sin(np.pi*(r-1))/r)[:,None]*np.cross(AXES[2],X)
+    if additional_force is not None:
+        f+=additional_force(X)
     F=np.einsum("qia,qa,q->i",V,f,weights)
     return A,M,B,Mp,F,Q.T@weights,float(min(det))
 
