@@ -1,3 +1,15 @@
+# Stato corrente — T0 differenziato, P1-R6, P2-R1, G48-S5 e P3-R1 — 2026-11-29
+
+Selezioni autoriali confermate a livello di famiglia: A_FULL_MANTLE_ADAPTIVE, P1-B SOURCE_CALIBRATED_ORIGINAL_ARCANA, inizializzazione B differenziata a 210 Ma, P2 SOURCE_CALIBRATED_THERMOCHEMICAL e P3 MINIMUM_CLOSED_SUBSYSTEM_CAUSAL_STORE. T0-R, T0-M e T0-C restano in attesa delle rispettive autorità.
+
+P1-R6 fornisce inventari candidati conservativi, controlli Fe/Fe–FeO Komabayashi e campioni di fusione pMELTS a bassa pressione. P2-R1 verifica fixture termiche/reologiche e raccordo G43 conservativo. G48-S5 supera assembly e solve MPI indipendenti su 62/496 celle a 1/2/4/8 rank. P3-R1 fornisce gate d’ammissione eseguibili e ripristina sei file di un checkpoint nativo G46, byte per byte.
+
+Canon v0.3.73, SOURCE, G15-R e D024/D025 preservati. Integrazioni radiali, campagne native ASPECT, M01, spin-up, solve fisici globali, nuove traiettorie regionali e avanzamenti WORLD_HISTORY eseguiti: zero.
+
+[Handoff](../docs/arcana/R6_T0_DIFFERENTIATED_P1R6_P2R1_G48S5_P3R1_CLOSURE_20261129.md) · [Gate proposto](../experiments/r6_t0_r6/t0_r_d_gate.json) · [Receipt](../experiments/r6_t0_r6/receipt.json) · [Ripristino](../experiments/r6_t0_r6/RESTORE.md)
+
+---
+
 # CURRENT — Authorial families confirmed — 2026-11-29
 
 Author ratifies initialization B (already differentiated at 210 Ma, source-bound conservative inventories, explicit exchange laws), P2 SOURCE_CALIBRATED_THERMOCHEMICAL and P3 MINIMUM_CLOSED_SUBSYSTEM_CAUSAL_STORE. P1-B and A_FULL_MANTLE_ADAPTIVE unchanged. This is family-level authority only; no values or physical states admitted. Next: propose separate T0-R-D candidate gate for differentiated stocks; R4 radial gate remains in force for its original scope and no new radial runs until separate approval of the new gate. P1-R6 source/phase coverage, P2/P3 implementation contracts and G48-S5 distributed assembly proposed for separately authorized bounded campaign. G48-S4 finite AMR/MPI CSR PASS preserved; native ASPECT and distributed FE assembly not yet qualified. T0-R/M/C not admitted; all canonical/physical/history execution and promotion gates remain closed. Canon v0.3.73, SOURCE, G15-R, D024/D025 unchanged. No execution implied by this record.

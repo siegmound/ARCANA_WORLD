@@ -1,3 +1,11 @@
+# Stato corrente — T0 differenziato, P1-R6, P2-R1, G48-S5 e P3-R1 — 2026-11-29
+
+Bundle FAIR con fonti, inventari, controlli, oracle, solve MPI, esiti negativi, recuperi, HistoryStore e copia del codice. Manifest indicizzato con 247 file, SHA256 `3875a7ed6d69e8af3df8f58263ced432faad703c7c81eea74031aa5c54f5aea3`.
+
+[Handoff](../docs/arcana/R6_T0_DIFFERENTIATED_P1R6_P2R1_G48S5_P3R1_CLOSURE_20261129.md) · [Gate proposto](../experiments/r6_t0_r6/t0_r_d_gate.json) · [Receipt](../experiments/r6_t0_r6/receipt.json) · [Ripristino](../experiments/r6_t0_r6/RESTORE.md)
+
+---
+
 # Stato corrente — P1-R5, G48-S4 e prodotti T0 — 2026-11-29
 
 P1-R5 preserva il fallimento Dorogokupets a 328,9 GPa e lo riproduce con un controllo indipendente in volume. Komabayashi–Fei fornisce proprietà P–V–T ad alta pressione, ma il Gibbs hcp resta bloccato sul ramo di riferimento a 1 bar oltre 2631,7 K. Li–Scandolo, Wu e PALEOS v1.2.1 mantengono qualificazioni separate. I 28 solve SLB2011 solidi al bordo convergono. Il confronto col solidus secco segnala quattro punti in possibile fusione. Lega, partizionamento e gate radiale restano aperti.

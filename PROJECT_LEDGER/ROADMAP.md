@@ -1,3 +1,17 @@
+# Stato corrente — T0 differenziato, P1-R6, P2-R1, G48-S5 e P3-R1 — 2026-11-29
+
+Selezioni autoriali confermate a livello di famiglia: A_FULL_MANTLE_ADAPTIVE, P1-B SOURCE_CALIBRATED_ORIGINAL_ARCANA, inizializzazione B differenziata a 210 Ma, P2 SOURCE_CALIBRATED_THERMOCHEMICAL e P3 MINIMUM_CLOSED_SUBSYSTEM_CAUSAL_STORE. T0-R, T0-M e T0-C restano in attesa delle rispettive autorità.
+
+1. **T0-R** — esaminare e approvare separatamente il gate T0-R-D. Qualificare la lega calda e le regioni mantellari con fusione irrisolta, completare gli stock e ammettere le condizioni termiche e le interfacce. Il gate storico R4 conserva il proprio ambito.
+2. **T0-M** — raccogliere gli input G43/D12 e la reologia P2, quindi sottoporre ad autorizzazione l’integrazione privata G49 con restart e bilanci nativi.
+3. **T0-C** — qualificare supporto comune, sorgenti, scambi e leggi di confine dei primi due volumi silicatici. Usare HistoryStore per checkpoint e causalità con scope esplicito.
+
+Preservare H0, CHA-1 e 12 anchor. Il percorso causale da 210 Ma al presente comprende geologia, risorse naturali, Deep, clima, idrologia, flora, fauna, popolazioni e civiltà con interrogazione e raffinamento regionale.
+
+[Handoff](../docs/arcana/R6_T0_DIFFERENTIATED_P1R6_P2R1_G48S5_P3R1_CLOSURE_20261129.md) · [Gate proposto](../experiments/r6_t0_r6/t0_r_d_gate.json) · [Receipt](../experiments/r6_t0_r6/receipt.json) · [Ripristino](../experiments/r6_t0_r6/RESTORE.md)
+
+---
+
 # Stato corrente — P1-R5, G48-S4 e prodotti T0 — 2026-11-29
 
 P1-R5 preserva il fallimento Dorogokupets a 328,9 GPa e lo riproduce con un controllo indipendente in volume. Komabayashi–Fei fornisce proprietà P–V–T ad alta pressione, ma il Gibbs hcp resta bloccato sul ramo di riferimento a 1 bar oltre 2631,7 K. Li–Scandolo, Wu e PALEOS v1.2.1 mantengono qualificazioni separate. I 28 solve SLB2011 solidi al bordo convergono. Il confronto col solidus secco segnala quattro punti in possibile fusione. Lega, partizionamento e gate radiale restano aperti.

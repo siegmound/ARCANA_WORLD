@@ -1,3 +1,9 @@
+2026-11-29 — **G48-S5 MPI DISTRIBUITO PASS SINTETICO, T0-R-D PROPOSTO.** Candidati P1/P2, contratti P3 e recupero nativo esatto. Due mesh e quattro conteggi rank, con tentativi negativi preservati.
+
+[Handoff](../docs/arcana/R6_T0_DIFFERENTIATED_P1R6_P2R1_G48S5_P3R1_CLOSURE_20261129.md) · [Gate proposto](../experiments/r6_t0_r6/t0_r_d_gate.json) · [Receipt](../experiments/r6_t0_r6/receipt.json) · [Ripristino](../experiments/r6_t0_r6/RESTORE.md)
+
+---
+
 CURRENT — 2026-11-29 — **S4 AMR AND 1/2/4/8-RANK SYNTHETIC MPI PASS; HIGH-T HCP GIBBS PATH GATED.** Preserved R4 and S3 negatives. Distinct T0-R/M/C contracts record P2/P3 ownership and author decisions. [Handoff](../docs/arcana/R6_T0_P1R5_G48S4_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r5/receipt.json) · [Ripristino](../experiments/r6_t0_r5/RESTORE.md)
 
 ---

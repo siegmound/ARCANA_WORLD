@@ -1,3 +1,13 @@
+# Stato corrente — T0 differenziato, P1-R6, P2-R1, G48-S5 e P3-R1 — 2026-11-29
+
+1. **T0-R** — esaminare e approvare separatamente il gate T0-R-D. Qualificare la lega calda e le regioni mantellari con fusione irrisolta, completare gli stock e ammettere le condizioni termiche e le interfacce. Il gate storico R4 conserva il proprio ambito.
+2. **T0-M** — raccogliere gli input G43/D12 e la reologia P2, quindi sottoporre ad autorizzazione l’integrazione privata G49 con restart e bilanci nativi.
+3. **T0-C** — qualificare supporto comune, sorgenti, scambi e leggi di confine dei primi due volumi silicatici. Usare HistoryStore per checkpoint e causalità con scope esplicito.
+
+[Handoff](../docs/arcana/R6_T0_DIFFERENTIATED_P1R6_P2R1_G48S5_P3R1_CLOSURE_20261129.md) · [Gate proposto](../experiments/r6_t0_r6/t0_r_d_gate.json) · [Receipt](../experiments/r6_t0_r6/receipt.json) · [Ripristino](../experiments/r6_t0_r6/RESTORE.md)
+
+---
+
 # CURRENT — Differentiated T0 initialization and P2/P3 selected — 2026-11-29
 
 Author ratifies initialization B (already differentiated at 210 Ma, source-bound conservative inventories, explicit exchange laws), P2 SOURCE_CALIBRATED_THERMOCHEMICAL and P3 MINIMUM_CLOSED_SUBSYSTEM_CAUSAL_STORE. P1-B and A_FULL_MANTLE_ADAPTIVE unchanged. This is family-level authority only; no values or physical states admitted. Next: propose separate T0-R-D candidate gate for differentiated stocks; R4 radial gate remains in force for its original scope and no new radial runs until separate approval of the new gate. P1-R6 source/phase coverage, P2/P3 implementation contracts and G48-S5 distributed assembly proposed for separately authorized bounded campaign. G48-S4 finite AMR/MPI CSR PASS preserved; native ASPECT and distributed FE assembly not yet qualified. T0-R/M/C not admitted; all canonical/physical/history execution and promotion gates remain closed. Canon v0.3.73, SOURCE, G15-R, D024/D025 unchanged. No execution implied by this record.
