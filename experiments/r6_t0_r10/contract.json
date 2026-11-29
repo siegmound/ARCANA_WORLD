@@ -1,0 +1,10 @@
+{
+  "baseline": "6e5034a6f8757c096d978b4ea07da7f2d3b3d437",
+  "scope": "FAIR synthetic G49 and static conditional T0 dossier",
+  "sources": ["10.1126/sciadv.adu1998", "10.1073/pnas.2316477121", "10.1029/2017GC006997", "R8 and R9 sealed manifests", "SOURCE 901cbb4a38916190df6a881bb561b6558dd997dd"],
+  "Wei": {"valid_comparator": "phase-specific Figure 2A at 323 GPa and 6000 K; distinguish Figure 1A, S1 and S2", "fit_error_meV_atom_from_source": 2, "digitization": "marker center and calibrated axes, conservative pixel bound; report unresolved overlap", "gibbs": "only with compatible pure endpoints and phase corrections"},
+  "G49": {"cells": 496, "ranks": [1,2,4,8], "bitwise_matrix_rhs_gate": true, "velocity_coefficient_relative_gate": 1e-10, "oracle": "S5 unchanged", "reduction": "one original constrained RHS term per cell/local DOF, one final cell-local matrix entry per global row/column; canonical owner order; sequential, compensated and extended precision diagnostics", "native_and_restart_cases": 0},
+  "T0": {"planetary_cases": 0, "atomistic_cases": 0, "scenario_limit": 4, "material_admission": false, "mass_relative_error": 1e-10, "preserve_unknown": true, "new_ratification": "spherical gravity convention only; original gate ratification remains valid"},
+  "budget": {"successful_G49_cases": 4, "failed_G49_cases_max": 8, "seconds_per_rank_case": 420, "memory_per_rank_GiB": 1.5, "compile_seconds_per_attempt": 720, "static_seconds": 300, "maximum_evidence_bytes": 1000000000},
+  "forbidden": ["M01","physical spin-up","canonical material assignment","global physical solve","regional trajectory","WORLD_HISTORY advancement"]
+}
