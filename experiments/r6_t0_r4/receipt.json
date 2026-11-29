@@ -1,0 +1,66 @@
+{
+  "schema": "arcana-t0-p1r4-g48s3-delivery-v1",
+  "baseline": "6a5bbf632aa92ff3fe50d9ecb15f45aa346329f5",
+  "code_snapshot": "5873067a012f73c79f052a9801dea0395b3eedce",
+  "frozen_commits": [
+    "8e83ca3b",
+    "08375382",
+    "4e479bbb",
+    "45f902be"
+  ],
+  "code_branch": "r6/g36r2-fair-repair-20261127",
+  "evidence_branch": "evidence/r6-t0-p1r4-g48s3-20261129-new01",
+  "evidence_commit": "9d2635dd685f1c22f0ef8670a0cadab9f2dbbce5",
+  "archive": {
+    "file": "t0_p1r4_g48s3.tar.zst",
+    "sha256": "4e7120cd426c6e011235cfd8350df502b979d14ce7069a82b6ccc12efc0a1f66",
+    "bytes": 861645
+  },
+  "manifest": {
+    "root": "R6_T0_P1R4_G48S3_20261129_NEW01",
+    "manifest_sha256": "f5e6fd86b5699a34b8f3a438bc8ee9ac0cc9d0e21a6690adb0c9badf2e4e1bc7",
+    "files": 211,
+    "bytes": 5033242,
+    "exact_inventory_and_every_sha256": true
+  },
+  "fresh_clone": {
+    "archive_sha256_verified": true,
+    "inventory_verified_before_and_after_tests": true,
+    "tests_passed": 23,
+    "warning": "BurnMan imports deprecated scipy.ndimage.filters.gaussian_filter; runtime is frozen"
+  },
+  "outcome": {
+    "P1_R4": {
+      "state_solves": 192,
+      "pointwise_responders": [
+        "40",
+        "75",
+        "115"
+      ],
+      "complete_mantle_domain": false,
+      "nonphysical_Fe_benchmark": [
+        125
+      ],
+      "high_pressure_phase_order": false,
+      "alloy": false,
+      "thermodynamic_partition": false
+    },
+    "G48_isotropic": true,
+    "G48_AMR": false,
+    "MPI_runs": 0,
+    "ASPECT_runs": 0,
+    "HistoryStore_exact": true,
+    "P2": null,
+    "P3": null,
+    "radial_runs": 0,
+    "T0_complete_admitted": false,
+    "canonical_epoch_advance": 0,
+    "M01": 0,
+    "global_solves": 0,
+    "regional_trajectories": 0,
+    "SOURCE_clean": true,
+    "G15_R_sealed": true
+  },
+  "handoff": "docs/arcana/R6_T0_P1R4_G48S3_CLOSURE_20261129.md",
+  "restore": "experiments/r6_t0_r4/RESTORE.md"
+}
