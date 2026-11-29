@@ -1,0 +1,101 @@
+{
+  "schema": "arcana-r7-fair-delivery-v1",
+  "baseline": "470d073bb1ddee0ef395019b124e22c8465947cc",
+  "code_snapshot": "7f6a0e23bf3034c675deae78c75b3e5adbccc4fe",
+  "code_branch": "r6/g36r2-fair-repair-20261127",
+  "evidence_branch": "evidence/r6-t0-p1r7-g49-20261129-new01",
+  "evidence_commit": "0ec1bf9881ff32732476b21a19e25df98377185a",
+  "ratification": {
+    "schema": "arcana-author-ratification-v1",
+    "date": "2026-11-29",
+    "baseline": "470d073bb1ddee0ef395019b124e22c8465947cc",
+    "gate_path": "experiments/r6_t0_r6/t0_r_d_gate.json",
+    "gate_sha256": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+    "decision": "APPROVED_CANDIDATE_CONTRACT",
+    "scientific_admission": false,
+    "author_text": "Approvo il contratto candidato T0-R-D per l'inizializzazione differenziata, senza ammettere automaticamente alcun parametro o stato fisico."
+  },
+  "manifest": {
+    "root": "R6_T0_P1R7_P2R2_G49_P3R2_20261129_NEW01",
+    "manifest_sha256": "73df0b8c31978c31bcbb06631a53a40a0a3838ad4e2509c501d1f371c9347912",
+    "files": 281,
+    "bytes": 13497713,
+    "exact_inventory_and_every_sha256": true
+  },
+  "archive": {
+    "sha256": "643dc45da4f6fea9f10dfd45a4b8a9f7a31cddc72944ba9df46c0c68ac34eb2f",
+    "bytes": 2973798,
+    "file": "r7.tar.zst"
+  },
+  "fresh_restore": {
+    "archive_sha256_verified": true,
+    "inventory_verified_before_and_after_tests": true,
+    "passed_tests": 42,
+    "warnings": 1
+  },
+  "outcomes": {
+    "P1_R7": {
+      "T0_R_D_preflight": {
+        "product": "T0-R",
+        "preflight_pass": false,
+        "blockers": {
+          "CANON_R_G_SCOPE": "MISSING_AUTHORITY",
+          "CONSERVATIVE_COMPLETE_ELEMENT_ISOTOPE_VOLATILE_STOCK": "MISSING_AUTHORITY",
+          "ALL_PATH_MANTLE_LOCAL_PHASE_AND_MELT": "MISSING_AUTHORITY",
+          "ALL_PATH_HOT_CORE_COMPOSITION_EOS": "MISSING_AUTHORITY",
+          "ABSOLUTE_PRESSURE_AND_CMB_GEOMETRY_AUTHORITY": "MISSING_AUTHORITY",
+          "THERMAL_PROFILE_AND_BOUNDARY_SOURCE_AUTHORITY": "MISSING_AUTHORITY",
+          "INTERFACE_LAWS_OR_JUSTIFIED_BOUNDED_CLOSURE": "MISSING_AUTHORITY",
+          "PRE_D12_NO_DOUBLE_COUNT": "MISSING_AUTHORITY"
+        }
+      },
+      "K14_differential_pass_count": 9,
+      "Zhai_K14_failed_controls": 5,
+      "Zhai_CC_BY_archive_rows": 419,
+      "RTpress_valid_rows": 12869,
+      "RTpress_domain_rows": 13915,
+      "RTpress_full_rectangle_pass": false,
+      "stock_screen_rows": 54,
+      "ferric_O_deficit_rows": 54
+    },
+    "P2_R2": {
+      "lab_olivine_candidate": true,
+      "radiogenic_analogue_only": true,
+      "G43_physical_admission": false
+    },
+    "G49": {
+      "compiled_against_Fair_ASPECT_dependencies": true,
+      "rank_one_native_kernel_meshes": [
+        62,
+        496
+      ],
+      "max_relative_error": 1.2829096588249867e-13,
+      "native_ASPECT_solver_or_topology": false,
+      "scalable_preconditioner_qualified": false,
+      "rank_expansion_released": false
+    },
+    "P3_R2": {
+      "local_analog_exact_restore": true,
+      "local_state_sha256": "ff82ff1eaadad43315f2a0b2e1a5c7423b3c0eabe431dadd9f2f7b3592769c14",
+      "T0_R": false,
+      "T0_M": false,
+      "T0_C": false
+    }
+  },
+  "scope": {
+    "canon": "v0.3.73",
+    "SOURCE_verified": true,
+    "G15_R_sealed": true,
+    "D024": true,
+    "D025": true,
+    "radial_calls": 0,
+    "ASPECT_solver_calls": 0,
+    "restart_calls": 0,
+    "M01": 0,
+    "spinup": 0,
+    "global_physical": 0,
+    "canonical_assignments": 0,
+    "new_regional": 0,
+    "WORLD_HISTORY_advance": 0
+  }
+}

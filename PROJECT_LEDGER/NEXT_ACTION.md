@@ -1,3 +1,13 @@
+# Stato corrente — ratifica T0-R-D e campagna P1-R7/P2-R2/G49/P3-R2 — 2026-11-29
+
+1. **T0-R** — chiudere inventari con O/H e volatili indipendenti, lega calda su riferimento comune, stabilità delle fasi lungo il profilo, struttura CMB e condizioni termiche di interfaccia. Il runner partirebbe soltanto dopo i certificati di stato verificati.
+2. **T0-M** — collegare il kernel G49 a mapping, ownership e vincoli della triangolazione ASPECT privata. Ottenere parità di solve indipendente a un rank, poi qualificare distribuzione e precondizionatore. Vincolare separatamente autorità G43/P2 e restart.
+3. **T0-C** — chiudere geometria, inventari e scambi del sottosistema locale e conservarne stati, eventi e proprietà in HistoryStore con semantica della risoluzione verificata.
+
+[Handoff](../docs/arcana/R6_T0_P1R7_P2R2_G49_P3R2_CLOSURE_20261129.md) · [Ratifica](../experiments/r6_t0_r7/author_ratification.json) · [Receipt](../experiments/r6_t0_r7/receipt.json) · [Ripristino](../experiments/r6_t0_r7/RESTORE.md)
+
+---
+
 # Stato corrente — T0 differenziato, P1-R6, P2-R1, G48-S5 e P3-R1 — 2026-11-29
 
 1. **T0-R** — esaminare e approvare separatamente il gate T0-R-D. Qualificare la lega calda e le regioni mantellari con fusione irrisolta, completare gli stock e ammettere le condizioni termiche e le interfacce. Il gate storico R4 conserva il proprio ambito.

@@ -1,3 +1,15 @@
+# Stato corrente — ratifica T0-R-D e campagna P1-R7/P2-R2/G49/P3-R2 — 2026-11-29
+
+T0-R-D ratificato sui byte della proposta originale, SHA256 `f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657`. Il preflight scientifico resta chiuso. K14 passa i controlli differenziali e fallisce i cinque confronti di forza motrice Fe hcp con Zhai. RTpress passa l'identità locale nei record validi e ha lacune di copertura. I candidati d'inventario conservano gli elementi tracciati e hanno deficit di ossigeno nello schema ferrico provato.
+
+P2-R2 introduce leggi candidate olivina e intervalli radiogenici di confronto. G49 supera i confronti del kernel C++ a un rank su 62/496 celle. Il solve in ASPECT, la topologia nativa e l'eventuale estensione 2/4/8 rank restano aperti. P3-R2 verifica identità, compatibilità e manifest dei certificati e ripristina esattamente il candidato locale di forsterite.
+
+Zero integrazioni radiali, solve ASPECT, stati fisici ammessi, M01, spin-up, assegnazioni canoniche, solve fisici globali, nuove traiettorie regionali e avanzamenti WORLD_HISTORY. Canon v0.3.73, SOURCE, G15-R e D024/D025 preservati.
+
+[Handoff](../docs/arcana/R6_T0_P1R7_P2R2_G49_P3R2_CLOSURE_20261129.md) · [Ratifica](../experiments/r6_t0_r7/author_ratification.json) · [Receipt](../experiments/r6_t0_r7/receipt.json) · [Ripristino](../experiments/r6_t0_r7/RESTORE.md)
+
+---
+
 # Stato corrente — T0 differenziato, P1-R6, P2-R1, G48-S5 e P3-R1 — 2026-11-29
 
 Selezioni autoriali confermate a livello di famiglia: A_FULL_MANTLE_ADAPTIVE, P1-B SOURCE_CALIBRATED_ORIGINAL_ARCANA, inizializzazione B differenziata a 210 Ma, P2 SOURCE_CALIBRATED_THERMOCHEMICAL e P3 MINIMUM_CLOSED_SUBSYSTEM_CAUSAL_STORE. T0-R, T0-M e T0-C restano in attesa delle rispettive autorità.

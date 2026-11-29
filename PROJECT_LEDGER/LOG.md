@@ -1,3 +1,9 @@
+2026-11-29 — **T0-R-D RATIFICATO E PREFLIGHT SCIENTIFICO BLOCCATO.** G49 kernel privato passa a un rank. Conservati i cinque confronti Fe negativi, il limite RTpress, i tentativi iniziali e i fixture verificati.
+
+[Handoff](../docs/arcana/R6_T0_P1R7_P2R2_G49_P3R2_CLOSURE_20261129.md) · [Ratifica](../experiments/r6_t0_r7/author_ratification.json) · [Receipt](../experiments/r6_t0_r7/receipt.json) · [Ripristino](../experiments/r6_t0_r7/RESTORE.md)
+
+---
+
 2026-11-29 — **G48-S5 MPI DISTRIBUITO PASS SINTETICO, T0-R-D PROPOSTO.** Candidati P1/P2, contratti P3 e recupero nativo esatto. Due mesh e quattro conteggi rank, con tentativi negativi preservati.
 
 [Handoff](../docs/arcana/R6_T0_DIFFERENTIATED_P1R6_P2R1_G48S5_P3R1_CLOSURE_20261129.md) · [Gate proposto](../experiments/r6_t0_r6/t0_r_d_gate.json) · [Receipt](../experiments/r6_t0_r6/receipt.json) · [Ripristino](../experiments/r6_t0_r6/RESTORE.md)
