@@ -1,11 +1,77 @@
 {
- "base":"d042fead5dd1f694d5b1746bc6b3d368106aea55",
- "SOURCE":"901cbb4a38916190df6a881bb561b6558dd997dd",
- "G48S5_manifest":"3875a7ed6d69e8af3df8f58263ced432faad703c7c81eea74031aa5c54f5aea3",
- "R10_manifest":"7d033ba70fdf039f4f351ca0e848390e52b03058456ca99999f7629406495d87",
- "geo":{"scope":"R10 source hashes and G43 PRE support; strict partition by triangle owner","gravity":"Newtonian sphere as conditional sensitivity only","datum_m":0,"other_datums":"inner endpoints of the existing-wet/dry interval, inset 1% of width; zero included only when compatible","reserve":"positive no-D12/transitional area times fully supported ocean-crust mass per area, low and high conditional bounds; scenarios remain non-canonical","water_density":"PRE range endpoints and nominal","NaCl_fraction_of_dissolved_mass":[0.80,0.86],"salinity_mass_fraction":0.03516504,"ocean_composition":"Gale 2013 ALL MORB interval 5–95% for 4 oxides, proxy only", "ocean_oxide_wt_percent":{"Si":[49.22,52.03],"Fe":[8.01,13.47],"Mg":[6.21,9.04],"Ca":[9.91,12.49]}},
- "LP":{"row_feasibility":1e-9,"element_balance":1e-10,"bounds":"freeze dry continuous masses and supported compositions; explicitly reserve unresolved crust; no canonical assignment","budget":96,"seconds":180,"workers":4},
- "G49":{"oracle_regenerations":2,"new_full_solves":2,"small_block_cases":1,"workers":16,"quadrature_S5":16,"seconds":250,"memory_GiB":12,"parity":1e-10,"restart":0,"native_ASPECT":0},
- "science":{"sources":["10.1029/2012GC004334","10.1016/j.dsr.2007.10.001","10.1038/359123a0","10.1029/2000GC000070","10.1029/2002GC000433","10.1126/sciadv.adu1998","10.1029/2026GL124720","10.5281/zenodo.20534802"],"total_planetary_cases":0,"deep_authority":"separate"},
- "prohibited":["M01","spin-up","canonical assignment","global physical solve","regional trajectory","WORLD_HISTORY advancement"]
+  "base": "d042fead5dd1f694d5b1746bc6b3d368106aea55",
+  "SOURCE": "901cbb4a38916190df6a881bb561b6558dd997dd",
+  "G48S5_manifest": "3875a7ed6d69e8af3df8f58263ced432faad703c7c81eea74031aa5c54f5aea3",
+  "R10_manifest": "7d033ba70fdf039f4f351ca0e848390e52b03058456ca99999f7629406495d87",
+  "geo": {
+    "scope": "R10 source hashes and G43 PRE support; strict partition by triangle owner",
+    "gravity": "Newtonian sphere as conditional sensitivity only",
+    "datum_m": 0,
+    "other_datums": "inner endpoints of the existing-wet/dry interval, inset 1% of width; zero included only when compatible",
+    "reserve": "positive no-D12/transitional area times fully supported ocean-crust mass per area, low and high conditional bounds; scenarios remain non-canonical",
+    "water_density": "PRE range endpoints and nominal",
+    "salinity_mass_fraction": 0.03516504,
+    "ocean_composition": "Gale 2013 ALL MORB interval 5\u201395% for 4 oxides, proxy only",
+    "ocean_oxide_wt_percent": {
+      "Si": [
+        49.22,
+        52.03
+      ],
+      "Fe": [
+        8.01,
+        13.47
+      ],
+      "Mg": [
+        6.21,
+        9.04
+      ],
+      "Ca": [
+        9.91,
+        12.49
+      ]
+    },
+    "solute_pin": "seawater.json independently pinned before LP"
+  },
+  "LP": {
+    "row_feasibility": 1e-09,
+    "element_balance": 1e-10,
+    "bounds": "freeze dry continuous masses and supported compositions; explicitly reserve unresolved crust; no canonical assignment",
+    "budget": 96,
+    "seconds": 180,
+    "workers": 4
+  },
+  "G49": {
+    "oracle_regenerations": 2,
+    "new_full_solves": 2,
+    "small_block_cases": 1,
+    "workers": 16,
+    "quadrature_S5": 16,
+    "seconds": 250,
+    "memory_GiB": 12,
+    "parity": 1e-10,
+    "restart": 0,
+    "native_ASPECT": 0
+  },
+  "science": {
+    "sources": [
+      "10.1029/2012GC004334",
+      "10.1016/j.dsr.2007.10.001",
+      "10.1038/359123a0",
+      "10.1029/2000GC000070",
+      "10.1029/2002GC000433",
+      "10.1126/sciadv.adu1998",
+      "10.1029/2026GL124720",
+      "10.5281/zenodo.20534802"
+    ],
+    "total_planetary_cases": 0,
+    "deep_authority": "separate"
+  },
+  "prohibited": [
+    "M01",
+    "spin-up",
+    "canonical assignment",
+    "global physical solve",
+    "regional trajectory",
+    "WORLD_HISTORY advancement"
+  ]
 }
