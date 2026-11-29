@@ -1,0 +1,11 @@
+{
+  "variant":"sphere spectral H^-1/2 evaluation; replaces unexecuted SIPG design by a separable natural norm on exact spheres",
+  "norm":"On each radius r, integrate each discontinuous face basis against Y_lm/r. Weight squared coefficient by (1+l(l+1)/r^2)^(-1/2). Complete the unresolved tail L2 Gram with an upper weight at l=L+1. Report sensitivity to L and lower bound from retained spectral terms, where usable. Pressure L2 unchanged.",
+  "degrees":[8,16],
+  "velocity_norm":"A+M, unchanged",
+  "new_uniform_levels":[48],
+  "max_new_assemblies":2,
+  "original_acceptance_unchanged":true,
+  "manufactured":"toroidal field already used for forcing; evaluate volume L2 and normal reaction in L2 and the natural norm, exact continuous p=lambda=0",
+  "scope":"finite matrices and mode shapes, no proof of uniform stability"
+}
