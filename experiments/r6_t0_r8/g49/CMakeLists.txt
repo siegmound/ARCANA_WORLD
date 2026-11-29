@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.13.4)
+find_package(Aspect 2.4.0 REQUIRED HINTS /home/dealii/aspect/build)
+DEAL_II_INITIALIZE_CACHED_VARIABLES()
+project(arcana_g49_solver)
+add_executable(arcana_g49_solver solver.cc)
+deal_ii_setup_target(arcana_g49_solver RELEASE)
