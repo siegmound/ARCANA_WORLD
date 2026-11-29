@@ -1,0 +1,16 @@
+{
+  "baseline":"10bfeadac336a038b20333c8905565c78ebd92bf",
+  "rank_counts":[1,2,4,8,16,32,64],
+  "cpu":"one logical CPU per physical core, NUMA round robin, local first touch, exclusive campaign CPU windows",
+  "threads_per_worker":1,
+  "max_seconds_per_benchmark":360,
+  "max_worker_address_space_GiB":3,
+  "min_available_memory_GiB_per_worker":3,
+  "max_artifact_GiB":2,
+  "P1":{"provider_versions":["SLB_2011","SLB_2024"],"oracle":"sealed P1-R3 decisions and state values","thermochemical_inputs":"R3 oracle plus candidate diagnostic states; no radial closure","pricing_order":"fixed parent RNG and deterministic phase/column order","relative_G":1e-8,"composition_L1":0.0001,"balance":1e-10,"stationarity_RT":1e-6,"tangent_RT":1e-6,"roots":"unchanged BurnMan runtime, diagnose without provider extrapolation"},
+  "G48":{"mesh_cells":[6,13,20,48,192],"quadrature":16,"operator_parity":1e-10,"conservation_and_residual":1e-10,"rank_screen":1e-8,"native_calls":0,"stability":"retain original DG residual and distinguish finite screens from uniform stability"},
+  "history":{"datasets":["three sealed consecutive G15-R checkpoints","sealed G46 native checkpoint"],"chunk_bytes":262144,"codecs":["zlib6","lzma3"],"pending_per_worker":2,"native_calls":0,"restore":"exact SHA256","crash":"uncommitted catalog publication after durable files"},
+  "gpu":{"scope":"two isolated devices, Fe-Ni source-slice mixing and local quadrature contractions","precisions":["FP64","FP32","mixed"],"fp64_normalized_error":1e-10,"low_precision_diagnostic":true,"promotion":"requires FP64 gate, conservation, and useful end-to-end speedup"},
+  "physical T0":false,
+  "canonical_advance":0
+}
