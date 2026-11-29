@@ -1,0 +1,283 @@
+{
+  "baseline": "6e5034a6f8757c096d978b4ea07da7f2d3b3d437",
+  "date_Europe_Rome": "2026-11-29",
+  "code_snapshot": "eb1e63e711d93a1d342f9bc72a683cd2c231ee75",
+  "contract_sha256": {
+    "experiments/r6_t0_r10/contract.json": "f5f9144cb38692e9275061eaa138c8c415cf9e2fcae3d2b6d8aa99d10ea7ded8",
+    "experiments/r6_t0_r10/dossier_pin.json": "a0a02febd0ea9c033e9059fa1633ebe7ee6d763730340b2e1d83a3feae7ff505",
+    "experiments/r6_t0_r10/g49/audit_pin.json": "dc6f86243097e14ceb313da0ae920303c53f7d6d31d326cfafccbd866a1a509a",
+    "experiments/r6_t0_r10/g49/block_pin.json": "96e83554d6a02d9cc3c50c98f32c29f6047de3f41d5eed6212d6cf5e0c7dc4ec",
+    "experiments/r6_t0_r10/mantle_pin.json": "884eb4fe5ae3238e8c1edd0e22f1801d6b63ea51bce86a1632768803930ab953",
+    "experiments/r6_t0_r10/wei_pin.json": "6a20b75ad8a42b38023fe8c13b508121f01d2f52911d2e06d212dd23600267e7"
+  },
+  "evidence": {
+    "root": "R6_T0_P1R10_G49R3_20261129_NEW01",
+    "manifest_sha256": "7d033ba70fdf039f4f351ca0e848390e52b03058456ca99999f7629406495d87",
+    "files": 376,
+    "bytes": 212773937,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r10-g49r3-20261129-new01",
+    "commit": "ea891641ff3b27f41328c23d83c8ee58d7b185e9",
+    "archive_sha256": "ee70c60e15ab156b07741bd3266b07ddf3bed9fd275ee94406985a7169f1831b",
+    "archive_bytes": 64831596,
+    "archive": "r10.tar.zst",
+    "restored_from_fresh_github_LFS": true,
+    "restore_tests": 53,
+    "historical_warnings": 1
+  },
+  "original_inputs": [
+    {
+      "root": "R6_T0_P1R9_G49R2_20261129_NEW01",
+      "manifest_sha256": "3d376ff53549202be485935f23f269703f42e9464c29002228dc04b767e63512",
+      "files": 387,
+      "bytes": 211334893,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R8_RADIAL_G49_20261129_NEW01",
+      "manifest_sha256": "64bffa0b9e071258834c72687be24e14e536b12ee9998bc87afc75bbeba54b55",
+      "files": 524,
+      "bytes": 90800202,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R6_P2R1_G48S5_P3R1_20261129_NEW01",
+      "manifest_sha256": "3875a7ed6d69e8af3df8f58263ced432faad703c7c81eea74031aa5c54f5aea3",
+      "files": 247,
+      "bytes": 7610690,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_G43_T0_MANTLE_HANDOFF_NEW01",
+      "manifest_sha256": "44bac8b010a6fbdcf31ba1bcb1ab4dd7cada7148d0f7960b4a8135a561d43a62",
+      "files": 6,
+      "bytes": 9703467,
+      "exact_inventory_and_every_sha256": true
+    }
+  ],
+  "canon_sha256": "58ce3ccdef7a1e395877446948b5e4a06c1316bc1b5a79e9af679b66448778fd",
+  "source_head": "901cbb4a38916190df6a881bb561b6558dd997dd",
+  "source_worktree_clean": true,
+  "historical_ASPECT_sha256": "4068070e47ac1a10b17ebd476d5286d7f22bdf1060f12d8c388b99cf69b263cb",
+  "Wei": {
+    "figure1_accepted_anchor": false,
+    "original_negative_record_sha256": "fb0d9a53aade28ba801faea78f721cfd9f8eff3d96327e6a30115367b58e558b",
+    "bcc_discrepancies": [
+      0.05,
+      0.1,
+      0.2,
+      0.3
+    ],
+    "alloy_EOS_admitted": false,
+    "Sun_distributed": false
+  },
+  "G49": {
+    "assembly_bitwise": true,
+    "ranks": [
+      {
+        "rank": 1,
+        "matrix_bitwise": true,
+        "rhs_bitwise": true,
+        "matrix_frobenius_difference": 0.0,
+        "rhs_max_abs_difference": 0.0,
+        "assembled_s": 149.152,
+        "solve_s": 3.38816,
+        "relative_residual": 1.24583e-14,
+        "PSS_KiB": 464544.0,
+        "exchange_payload_bytes": 0,
+        "canonical_vs_kahan_RHS_max": 1.55431e-15,
+        "canonical_vs_extended_RHS_max": 7.19043e-16,
+        "coefficients": {
+          "original_velocity": 1.2315131287081756e-10,
+          "Q2": 1.2314326261762765e-10,
+          "rotation": 8.48486781431362e-11,
+          "absolute_rotation": 8.48486781431362e-11,
+          "pressure_reaction_gauge": 5.338733580273836e-12
+        },
+        "physical_L2_relative": 2.6214990483408216e-13,
+        "S5_velocity_pass": false
+      },
+      {
+        "rank": 2,
+        "matrix_bitwise": true,
+        "rhs_bitwise": true,
+        "matrix_frobenius_difference": 0.0,
+        "rhs_max_abs_difference": 0.0,
+        "assembled_s": 8.50907,
+        "solve_s": 2.51451,
+        "relative_residual": 1.3458e-14,
+        "PSS_KiB": 560394.0,
+        "exchange_payload_bytes": 13882368,
+        "canonical_vs_kahan_RHS_max": 1.55431e-15,
+        "canonical_vs_extended_RHS_max": 7.19043e-16,
+        "coefficients": {
+          "original_velocity": 1.2158336577330348e-10,
+          "Q2": 1.2157546390454106e-10,
+          "rotation": 8.35494253830479e-11,
+          "absolute_rotation": 8.35494253830479e-11,
+          "pressure_reaction_gauge": 5.336611606560318e-12
+        },
+        "physical_L2_relative": 2.5896301615576083e-13,
+        "S5_velocity_pass": false
+      },
+      {
+        "rank": 4,
+        "matrix_bitwise": true,
+        "rhs_bitwise": true,
+        "matrix_frobenius_difference": 0.0,
+        "rhs_max_abs_difference": 0.0,
+        "assembled_s": 5.15333,
+        "solve_s": 1.60194,
+        "relative_residual": 1.23542e-14,
+        "PSS_KiB": 594003.0,
+        "exchange_payload_bytes": 23895840,
+        "canonical_vs_kahan_RHS_max": 1.55431e-15,
+        "canonical_vs_extended_RHS_max": 7.19043e-16,
+        "coefficients": {
+          "original_velocity": 1.1897219454201022e-10,
+          "Q2": 1.1896448714403133e-10,
+          "rotation": 8.163666416323824e-11,
+          "absolute_rotation": 8.163666416323824e-11,
+          "pressure_reaction_gauge": 5.334727980796615e-12
+        },
+        "physical_L2_relative": 2.543143313434894e-13,
+        "S5_velocity_pass": false
+      },
+      {
+        "rank": 8,
+        "matrix_bitwise": true,
+        "rhs_bitwise": true,
+        "matrix_frobenius_difference": 0.0,
+        "rhs_max_abs_difference": 0.0,
+        "assembled_s": 2.87992,
+        "solve_s": 1.27999,
+        "relative_residual": 4.1072e-14,
+        "PSS_KiB": 759663.0,
+        "exchange_payload_bytes": 32475072,
+        "canonical_vs_kahan_RHS_max": 1.55431e-15,
+        "canonical_vs_extended_RHS_max": 7.19043e-16,
+        "coefficients": {
+          "original_velocity": 1.1824874510442478e-10,
+          "Q2": 1.1824103420316687e-10,
+          "rotation": 8.138090487444014e-11,
+          "absolute_rotation": 8.138090487444014e-11,
+          "pressure_reaction_gauge": 5.3336540916605964e-12
+        },
+        "physical_L2_relative": 2.536644883502123e-13,
+        "S5_velocity_pass": false
+      }
+    ],
+    "coefficient_parity_pass": false,
+    "basis": {
+      "inverse_error": 7.557657660205732e-17,
+      "original_to_congruent_residual_error": 6.284959276917355e-14,
+      "nonprimal_constraints_error": 3.527283772896112e-14,
+      "original_modes_residual": [
+        0.06181108504899194,
+        0.06106401713941101,
+        0.06106401713940716
+      ],
+      "congruent_modes_residual": [
+        0.06494473392214843,
+        0.06414849166306091,
+        0.06414849166309138
+      ],
+      "symmetry_rel": 1.1733761584589815e-16,
+      "MINRES": {
+        "positive_diagonal_min": 0.00023936014171524816,
+        "info": 400,
+        "iterations": 400,
+        "true_relative_residual": 0.0013368200187197183,
+        "original_solution_error": 0.003437508343548295,
+        "pressure_Schur": "Jacobi Gram",
+        "trace_Schur": "Jacobi Gram",
+        "qualified": false
+      }
+    },
+    "full_offline_block_trial": {
+      "seconds": 15.76269082725048,
+      "SPD_factors": true,
+      "SPD_symmetry_probe": 8.158055553616952e-18,
+      "MINRES_info": 800,
+      "iterations": 800,
+      "true_residual_original": 0.0014600943610295649,
+      "coefficients_S5": {
+        "original_velocity": 0.006582416919198346,
+        "Q2": 0.006581987739399209,
+        "rotation": 0.00452987927131316,
+        "absolute_rotation": 0.00452987927131316,
+        "pressure_reaction_gauge": 0.009294680366014036
+      },
+      "pressure_and_trace_Schur": "joint inverse-diagonal energy Gram",
+      "gauge": "four positive constraint row energies",
+      "rotations": "explicit 3x3 dense Cholesky",
+      "projected_trace_norm_qualified": false,
+      "qualified": false,
+      "residual_pass": false,
+      "coefficient_pass": false
+    },
+    "root_free_topology_admitted": false
+  },
+  "T0_R_D": {
+    "gate_original_sha256": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+    "original_author_ratification_preserved": true,
+    "planetary_executions": 0,
+    "scientific_prerequisites": {
+      "CANON_R_G_SCOPE": {
+        "status": "PENDING_SPECIFIC_AUTHOR_RATIFICATION",
+        "evidence": "Verificati R e g di progetto. Attestazione candidata sfera newtoniana R=6371000 m, g=9.82 m/s², M=5.972016160795889e24 kg. Alternativa equatoriale efficace M=5.992618859723788e24 kg. Ratifica distinta dalla ratifica del gate."
+      },
+      "CONSERVATIVE_COMPLETE_ELEMENT_ISOTOPE_VOLATILE_STOCK": {
+        "status": "BLOCKED_SCIENCE",
+        "evidence": "Quattro scenari con bilancio globale e Ar riservato una sola volta. Contributi dei figli e calore calcolati separatamente. Scenari di massa incompatibili con crosta e oceano di riferimento. Speciazione, redox, stock iniziali dei figli e trasporto ancora incompleti."
+      },
+      "ALL_PATH_MANTLE_LOCAL_PHASE_AND_MELT": {
+        "status": "BLOCKED_SCIENCE",
+        "evidence": "A 135 GPa alcuni punti hanno supporto RTpress come puro liquido e gli analoghi solidus divergono. Manca riferimento chimico comune multi-ossido e copertura del percorso."
+      },
+      "ALL_PATH_HOT_CORE_COMPOSITION_EOS": {
+        "status": "BLOCKED_SCIENCE",
+        "evidence": "Adjudication distingue figura 1A e supplemento S1. S2 bcc discorda dai marker di figura 2A. Mancano endpoint Gibbs su riferimento comune e leghe con elementi leggeri. Precedenti K14–Zhai e Dorogokupets immutati."
+      },
+      "ABSOLUTE_PRESSURE_AND_CMB_GEOMETRY_AUTHORITY": {
+        "status": "PARTIAL",
+        "evidence": "Pressioni condizionali ricavate da massa atmosferica e sovraccarico oceanico. Mancano struttura atmosferica, livello marino e stock compatibili e geometria CMB fisica."
+      },
+      "THERMAL_PROFILE_AND_BOUNDARY_SOURCE_AUTHORITY": {
+        "status": "PARTIAL",
+        "evidence": "Conduzione PRE sul supporto continentale, entalpia relativa, resistenza e tempi diffusivi calcolati. Temperature assolute, calore latente e flussi globali non ammessi."
+      },
+      "INTERFACE_LAWS_OR_JUSTIFIED_BOUNDED_CLOSURE": {
+        "status": "PARTIAL",
+        "evidence": "Proprietà di colonna e tempi termici vincolano un confronto locale. Servono scambi fisici e domini di proprietà per CMB, fusione e serbatoi. UNKNOWN resta esplicito."
+      },
+      "PRE_D12_NO_DOUBLE_COUNT": {
+        "status": "BLOCKED_SCIENCE",
+        "evidence": "Crosta supportata contata una volta alla quota locale. I quattro scenari non forniscono la massa minima nemmeno prima di contabilizzare aree UNKNOWN/transizionali."
+      }
+    }
+  },
+  "material_dossier": {
+    "scenarios": 4,
+    "crust_lower_bound_compatible": 0,
+    "water_lower_bound_compatible": 0,
+    "history": {
+      "state_id": "49b3bbce25f711d6eb5e696a5080b06fef89267deadaf2cddf674fee805a0c07",
+      "dossier_sha256": "5960126da4ee4a0cbd85b522889b092c656827d3219bfde47549926d5e59dc11",
+      "restore_exact": true
+    },
+    "physical_admitted": false
+  },
+  "prohibited_or_gated_executions": {
+    "planetary_radial": 0,
+    "M01": 0,
+    "physical_spin_up": 0,
+    "canonical_assignment": 0,
+    "global_physical_solve": 0,
+    "new_regional_trajectory": 0,
+    "WORLD_HISTORY_advance": 0,
+    "native_ASPECT": 0,
+    "restart": 0,
+    "atomistic_microbenchmark": 0
+  }
+}

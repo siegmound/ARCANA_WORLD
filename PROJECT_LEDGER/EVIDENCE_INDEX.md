@@ -1,3 +1,11 @@
+# Stato corrente — P1-R10, T0-R-D e G49-R3 — 2026-11-29
+
+Bundle Git LFS di 376 file verificato da clone fresco, manifest SHA256 `7d033ba70fdf039f4f351ca0e848390e52b03058456ca99999f7629406495d87`. Comprende matrici, RHS, dati di digitizzazione derivati, tentativi MPI e MINRES negativi, dossier e istruzioni di ripristino. 53 test ripetuti sullo snapshot.
+
+[Handoff](../docs/arcana/R6_T0_P1R10_G49R3_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r10/receipt.json) · [Ripristino](../experiments/r6_t0_r10/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/ea891641ff3b27f41328c23d83c8ee58d7b185e9/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R9, T0-R-D e G49-R2 — 2026-11-29
 
 Bundle Git LFS verificato da clone fresco, 387 file, 64,595,683 byte compressi. SHA256 manifest `3d376ff53549202be485935f23f269703f42e9464c29002228dc04b767e63512`. Contiene operatori, run negativi, raw diagnostici, snapshot di codice e restore. 50 test superati sullo snapshot ripristinato con l’ambiente FAIR esistente.

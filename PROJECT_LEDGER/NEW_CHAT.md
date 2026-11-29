@@ -1,3 +1,19 @@
+# Stato corrente — P1-R10, T0-R-D e G49-R3 — 2026-11-29
+
+Wei figura 1A misura una differenza fra metodi, S1 contiene un controllo distinto e S2 bcc fallisce il confronto coi marker della figura 2A. Restano aperti Gibbs comune e copertura di nucleo e mantello.
+
+G49-R3 assembla matrice e RHS bit per bit a 1/2/4/8 rank. La metrica originale S5 resta fallita fra 1,18 e 1,23×10⁻¹⁰. La variante a blocchi SPD offline fallisce MINRES sul residuo vero. Restano aperti bootstrap topologico distribuito, precondizionatore completo, restart e ASPECT.
+
+Il dossier statico unifica quattro scenari, chiude il bilancio con Ar riservato, separa figli radiogenici e calore, e ripristina HistoryStore esattamente. Tutti i quattro scenari falliscono i minimi di massa di crosta e oceano. Preflight T0-R-D chiuso. Zero esecuzioni planetarie e avanzamenti WORLD_HISTORY.
+
+G49 richiede di isolare la quota di differenza contro S5 ormai indipendente dall'assembly MPI, qualificare lo Schur con massa di pressione e norma della traccia e integrare master/ghost senza bootstrap rank 0.
+
+Per T0-R-D, portare a selezione la sola convenzione gravitazionale. Il dossier conserva la ratifica esistente del gate. Ricalcolare inventari vincolati ai supporti minimi di crosta e superficie senza cancellare UNKNOWN. Servono anche riferimenti Gibbs compatibili, leggi d'interfaccia e termica planetaria ammissibile.
+
+[Handoff](../docs/arcana/R6_T0_P1R10_G49R3_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r10/receipt.json) · [Ripristino](../experiments/r6_t0_r10/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/ea891641ff3b27f41328c23d83c8ee58d7b185e9/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R9, T0-R-D e G49-R2 — 2026-11-29
 
 La diagnosi a 496 celle separa gli effetti del solver da quelli dell’assembly. Sulla stessa matrice e sullo stesso RHS, UMFPACK e MUMPS differiscono di 5,53×10⁻¹² nei coefficienti. La perturbazione del RHS domina la risposta fra assembly seriale e MPI. La soglia storica 10⁻¹⁰ resta fallita a 2/4/8 rank. Cholesky passa per il modello Schur ridotto e le firme dei master distribuiti coincidono a 1/2/4/8 rank nel prototipo. Precondizionatore completo, integrazione ASPECT e restart restano aperti.

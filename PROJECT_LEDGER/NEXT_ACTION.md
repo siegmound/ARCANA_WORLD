@@ -1,3 +1,13 @@
+# Stato corrente — P1-R10, T0-R-D e G49-R3 — 2026-11-29
+
+G49 richiede di isolare la quota di differenza contro S5 ormai indipendente dall'assembly MPI, qualificare lo Schur con massa di pressione e norma della traccia e integrare master/ghost senza bootstrap rank 0.
+
+Per T0-R-D, portare a selezione la sola convenzione gravitazionale. Il dossier conserva la ratifica esistente del gate. Ricalcolare inventari vincolati ai supporti minimi di crosta e superficie senza cancellare UNKNOWN. Servono anche riferimenti Gibbs compatibili, leggi d'interfaccia e termica planetaria ammissibile.
+
+[Handoff](../docs/arcana/R6_T0_P1R10_G49R3_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r10/receipt.json) · [Ripristino](../experiments/r6_t0_r10/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/ea891641ff3b27f41328c23d83c8ee58d7b185e9/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R9, T0-R-D e G49-R2 — 2026-11-29
 
 Per G49, verificare un accumulo riproducibile dei contributi off-rank del RHS, collegare ownership e vincoli distribuiti al solver e qualificare Schur e MINRES sul sistema completo. Conservare il confronto originale 10⁻¹⁰ e subordinare ASPECT e restart al suo superamento.
