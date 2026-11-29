@@ -1619,3 +1619,5 @@ Evidence commitd87e06f041e47441779678bf668c9a87f82a01cd published with full1,483
 2026-11-29 — Final tolerance audit separates v1EOS reference accuracy1e-6PASS from volume-root1e-10notqualified (observed1.225e-8discrepancy). Freeze source-preserving private SLB precisionv2 trial before evaluation, at most930additionalqualification states/4024total, zero additional planet integrations. Earlier profiles/source unchanged and remain rejected diagnostics.
 
 2026-11-29 — P1-B/G48: verifiche scientifiche chiuse; confezionamento/pubblicazione delle evidenze in corso. 18testPASS,12chiusure R/gFAIL, v1root1e-10nonqualificata e v2tighterPASS senza cambiofisica;4024EOSqualificationstates upperbound; G48DESIGN_ONLY, G15-Rsigillato, tutti i gate fisici/canonici/historychiusi. Handoff e receipt nel CURRENT.
+
+2026-11-29 — P1-B/G48: pubblicazione e verifica remota completate; receipt e manifest collegati sotto. 18testPASS,12chiusure R/gFAIL, v1root1e-10nonqualificata e v2tighterPASS senza cambiofisica;4024EOSqualificationstates upperbound; G48DESIGN_ONLY, G15-Rsigillato, tutti i gate fisici/canonici/historychiusi. Handoff e receipt nel CURRENT.

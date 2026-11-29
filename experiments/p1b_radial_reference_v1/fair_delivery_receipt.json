@@ -1,0 +1,131 @@
+{
+  "schema": "ARCANA_P1B_G48_FAIR_GITHUB_DELIVERY_RECEIPT_V1",
+  "date": "2026-11-29 Europe/Rome",
+  "baseline_commit": "25c45af31088e5a152e92bcc5b815408455b8bf3",
+  "code_branch": "r6/g36r2-fair-repair-20261127",
+  "tested_scientific_code_commit": "5ba06d570572e46ea433035020891b1d8aff3674",
+  "receipt_commit": "recover with git log -1 --format=%H -- experiments/p1b_radial_reference_v1/fair_delivery_receipt.json; no circular self-SHA",
+  "evidence_branch": "evidence/p1b-g48-20261129-new01",
+  "evidence_commit": "08c5f1c8b8426f6bd187b230886594953b5a70e9",
+  "archive": {
+    "name": "p1b_g48_full_evidence.tar.zst",
+    "sha256": "5f57f5da9fbd20902095ef11936693bd712ca82e619af3f8b67884ddbfbdf699",
+    "bytes": 81722864
+  },
+  "sealed_roots": [
+    {
+      "root": "R6_T0_P1B_RADIAL_REFERENCE_20261129_NEW01",
+      "manifest_sha256": "986030294e86e7617d8996fad186ad69b209b65a3565073786caacbdb4cf57c0",
+      "files": 5246,
+      "bytes": 153270226,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_G48_AMR_DESIGN_20261129_NEW01",
+      "manifest_sha256": "bab4b6cc9e9f9f07c1581856fe32cb8c5ee0e33d97504b3531a5426f42c30a14",
+      "files": 50,
+      "bytes": 178748,
+      "exact_inventory_and_every_sha256": true
+    }
+  ],
+  "new_download_and_every_manifest_file_verified": true,
+  "fresh_clone_initial_cache_empty": true,
+  "fresh_readonly_tests_passed": 18,
+  "fresh_verification_report_sha256": "27ea4e805040a41889beb2b9325d2468209f756d59bd7199b928f84efb86134c",
+  "fresh_tests_stdout_sha256": "16609d326fdce0b54eefdac0dff3c3706aa9590d322a799400c806ebd9b54b02",
+  "fresh_extracted_member_files": 5298,
+  "postflight": {
+    "all_parent_inventories_and_every_SHA256_unchanged": true,
+    "parents": [
+      {
+        "root": "R6_G43_T0_MANTLE_HANDOFF_NEW01",
+        "manifest_sha256": "44bac8b010a6fbdcf31ba1bcb1ab4dd7cada7148d0f7960b4a8135a561d43a62",
+        "files": 6,
+        "bytes": 9703467,
+        "exact_inventory_and_every_sha256": true
+      },
+      {
+        "root": "R6_G47_GEOMETRY_COMPATIBILITY_20261128_NEW01",
+        "manifest_sha256": "5292d2ee1ebb149dccf203d1eb6545dd1dd7d66776666c78a478a0912487c644",
+        "files": 831,
+        "bytes": 116356188,
+        "exact_inventory_and_every_sha256": true
+      },
+      {
+        "root": "R6_G15R_CORRECTED_REGIONAL_20261128_NEW01",
+        "manifest_sha256": "826e6874f444c2b21c6633ea3a816acc1f20dec412e629ce7b5232a919b4add4",
+        "files": 273852,
+        "bytes": 20463841029,
+        "exact_inventory_and_every_sha256": true
+      },
+      {
+        "root": "R6_G47_T0_DECISION_PACKS_20261128_NEW01",
+        "manifest_sha256": "57d52d37693ede68b60f76e28fe8e692968f36fe77f7e0c87c1c63ad85c891f4",
+        "files": 736,
+        "bytes": 16013997,
+        "exact_inventory_and_every_sha256": true
+      },
+      {
+        "root": "R6_G47_THREE_TRACK_DELIVERY_VALIDATION_NEW01",
+        "manifest_sha256": "cef590495c21395415f453a7e9e42ee44c606f1811040298048c55dbbbfbdaea",
+        "files": 3,
+        "bytes": 7554,
+        "exact_inventory_and_every_sha256": true
+      }
+    ],
+    "protected_authority_file_hashes_unchanged": true,
+    "frozen_SOURCE_clean": true,
+    "source_commit": "901cbb4a38916190df6a881bb561b6558dd997dd",
+    "canon_original_archive_unchanged": true,
+    "canon_numbered_303_identity_pass": true,
+    "recorded_radial_case_reservations": 21,
+    "recorded_radial_ODE_integrations": 534,
+    "recorded_radial_rhs": 1125624,
+    "manufactured_fixture_last_full_counts": {
+      "ODE_integrations": 4,
+      "rhs": 1733
+    },
+    "total_including_conservative_five_fixture_batches": {
+      "ODE_integrations_upper_bound": 554,
+      "rhs_upper_bound": 1134289
+    },
+    "qualification_points_upper_bound": 4024,
+    "all_budgets_within_frozen_caps": true,
+    "native_ASPECT_calls": 0,
+    "regional_calls": 0,
+    "M01_calls": 0,
+    "WORLD_HISTORY_advance_years": 0,
+    "canonical_material_assignments": 0
+  },
+  "scientific_results": {
+    "P1B": "reduced static prototype only;12R/gclosuresFAIL; no full ARCANA interior admitted",
+    "v1_volume_root_1e_10": "FAILED_NOT_QUALIFIED; profiles remain diagnostics",
+    "v2_volume_root_1e_10": "PASS459sampled inverse states +12independent references; no v2radialprofile run",
+    "EOS_qualification_points_conservative_upper_bound": 4024,
+    "G48": "concrete formulation DESIGN_ONLY; mathematical/native prereqs still unqualified",
+    "G15R": "unchanged sealed PASS162yr/198native regional solves from prior campaign",
+    "composition_stocks": "3alternatives x3CMFpriors, exact element/reservoir closure, no alloy EOS or canonical assignment"
+  },
+  "no_new_ASPECT_calls": true,
+  "no_M01": true,
+  "no_new_regional_trajectory": true,
+  "no_canonical_material_assignments": true,
+  "no_WORLD_HISTORY_advance": true,
+  "P2_P3_open": true,
+  "historical_ASPECT_runtime_and_SOURCE_untouched": true,
+  "scope": "static experimental candidates and documentation, no physical/canonical promotion",
+  "restore_example_commands": [
+    "export PATH=/home/jlpfritas/HPC-POMDP/Arcana/ARCANA_DELIVERY_TOOLS/git-lfs-3.8.1:$PATH",
+    "GIT_LFS_SKIP_SMUDGE=1 git clone --single-branch --branch evidence/p1b-g48-20261129-new01 git@github.com:siegmound/ARCANA_WORLD.git /home/jlpfritas/HPC-POMDP/Arcana/ARCANA_P1B_G48_DOWNLOAD_NEW01",
+    "git -C /home/jlpfritas/HPC-POMDP/Arcana/ARCANA_P1B_G48_DOWNLOAD_NEW01 lfs install --local",
+    "git -C /home/jlpfritas/HPC-POMDP/Arcana/ARCANA_P1B_G48_DOWNLOAD_NEW01 lfs pull origin",
+    "sha256sum /home/jlpfritas/HPC-POMDP/Arcana/ARCANA_P1B_G48_DOWNLOAD_NEW01/p1b_g48_full_evidence.tar.zst",
+    "/home/jlpfritas/miniforge3/envs/arcana-r6-linux/bin/python /home/jlpfritas/HPC-POMDP/Arcana/ARCANA_WORLD_G36R2_DEV/experiments/r6_thermo_provider_pilot_v1/arcana_g47_archive.py extract --archive /home/jlpfritas/HPC-POMDP/Arcana/ARCANA_P1B_G48_DOWNLOAD_NEW01/p1b_g48_full_evidence.tar.zst --destination /home/jlpfritas/HPC-POMDP/Arcana/ARCANA_P1B_G48_RESTORE_NEW01 --report /home/jlpfritas/HPC-POMDP/Arcana/ARCANA_P1B_G48_RESTORE_NEW01_REPORT.json"
+  ],
+  "restore_notes": "use unused directories/report names, compare archive SHA to receipt; no deletion, source reinstall or new scientific campaign needed for inspection",
+  "publication_operational_corrections": [
+    "initial staging without git-lfs PATH failed before commit; corrected local PATH",
+    "initial fresh lfs pull fetched object but skipped checkout until local lfs install; corrected, digest checked",
+    "first verification compared differently ordered root lists; corrected to identity-keyed equality without changing any file"
+  ]
+}

@@ -3,7 +3,7 @@
 
 P1-B SOURCE_CALIBRATED_ORIGINAL_ARCANA confermato dall’autore. Prototipo radiale statico implementato; **12 tentativi di chiusura R/g falliti** nelle famiglie ridotte, nessun interno completo ammesso. **18 test PASS**; controlli EOS indipendenti, conservazione e raffinamento nei domini dichiarati. V1 non qualificata per la radice1e-10; variante privata SLB precision v2 PASS nei punti verificati, senza promuovere i profili v1. Budget EOS4024/4096. Tre alternative composizionali e nove inventari elementali chiusi sono prior da valutare, non materiali assegnati.
 
-G48: formulazione concreta con geometria sferica annidata, arricchimento rigido e moltiplicatore normale; confronto Nitsche/near-null e prerequisiti nel progetto. DESIGN_ONLY, zero ASPECT. G15-R162anni/198solve resta PASS e sigillato; parent integralmente riverificati. P2/P3 aperti; A_FULL_MANTLE_ADAPTIVE e D024/D025 invariati. Nessun M01, nuova traiettoria, solve fisico globale, materiale canonico o avanzamento WORLD_HISTORY. Nessun solve in corso; verifiche scientifiche chiuse; confezionamento/pubblicazione delle evidenze in corso.
+G48: formulazione concreta con geometria sferica annidata, arricchimento rigido e moltiplicatore normale; confronto Nitsche/near-null e prerequisiti nel progetto. DESIGN_ONLY, zero ASPECT. G15-R162anni/198solve resta PASS e sigillato; parent integralmente riverificati. P2/P3 aperti; A_FULL_MANTLE_ADAPTIVE e D024/D025 invariati. Nessun M01, nuova traiettoria, solve fisico globale, materiale canonico o avanzamento WORLD_HISTORY. Nessun solve in corso; pubblicazione e verifica remota completate; receipt e manifest collegati sotto.
 
 [Handoff completo](../docs/arcana/R6_P1B_RADIAL_REFERENCE_G48_CLOSURE_20261129.md) · [Codice/contratti](../experiments/p1b_radial_reference_v1/README.md) · [G48 formulazione](../experiments/g48_amr_formulation_v1/FORMULATION.md).
 
@@ -11,6 +11,8 @@ G48: formulazione concreta con geometria sferica annidata, arricchimento rigido 
 2. Portare all’autore alternative composizionali e termiche/rheologiche condizionate, distinguendo prior progettuali e dati calibrati. P2/P3 e valori materiali non selezionati; nessuna promozione fisica.
 3. G48: implementazione futura privata e piccoli operatori soltanto sotto nuovo contratto/ambito autorizzato; prima stabilità, geometria/C/lift/kernel/datum e residuo originale. Questa richiesta autorizza progettazione, non nuovi solve nativi.
 4. Preservare G15-R e tutti i parent. Proseguire verso il primo sottosistema fisico chiuso (D024), poi Physical T1 e WORLD_HISTORY completo; non usare il prototipo radiale come storia planetaria.
+
+[Ricevuta finale](../experiments/p1b_radial_reference_v1/fair_delivery_receipt.json). Codice e archivio GitLFS pubblicati; nuovo clone/cache vuota e inventari estratti verificati.
 
 <!-- P1B_CURRENT_END -->
 
