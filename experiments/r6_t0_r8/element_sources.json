@@ -1,0 +1,15 @@
+{
+  "scope": "Earth source analogues for feasible experimental stocks, no ARCANA assignment",
+  "bulk_table": "McDonough 2003 Table 3 doi:10.1016/B0-08-043751-6/02015-6",
+  "ppm": {"H":260,"C":730,"N":25,"O":297000,"Na":1800,"Mg":154000,"Al":15900,"Si":161000,"P":715,"S":6350,"Cl":76,"K":160,"Ca":17100,"Ti":810,"V":105,"Cr":4700,"Mn":800,"Fe":320000,"Co":880,"Ni":18200,"Cu":60,"Zn":40,"Ga":3,"Ge":7,"As":1.7,"Se":2.7,"Br":0.3,"Rb":0.4,"Sr":13,"Y":2.9,"Zr":7.1,"Nb":0.44,"Mo":1.7,"Ru":1.3,"Rh":0.24,"Pd":1,"Ag":0.05,"Cd":0.08,"In":0.007,"Sn":0.25,"Sb":0.05,"Te":0.3,"I":0.05,"Cs":0.035,"Ba":4.5,"La":0.44,"Ce":1.13,"Pr":0.17,"Nd":0.84,"Sm":0.27,"Eu":0.10,"Gd":0.37,"Tb":0.067,"Dy":0.46,"Ho":0.10,"Er":0.30,"Tm":0.046,"Yb":0.30,"Lu":0.046,"Hf":0.19,"Ta":0.025,"W":0.17,"Re":0.075,"Os":0.9,"Ir":0.9,"Pt":1.9,"Au":0.16,"Hg":0.02,"Tl":0.012,"Pb":0.23,"Bi":0.01,"Th":0.055,"U":0.015,"Li":1.1,"Be":0.05,"B":0.2,"F":10,"Sc":10.9},
+  "hydrosphere": {"source":"10.5670/oceanog.2010.51", "nominal_volume_m3":1.3324e18,"water_mass_fraction_range":[0.00020,0.00024]},
+  "atmosphere": {"source":"10.1175/JCLI-3299.1","global_mass_kg":5.148e18,"N_O_Ar_mass_fractions_for_benchmark":[0.755,0.232,0.013],"share":8.62e-7,"Ar_bulk_stock":null},
+  "crust": {"source":"Rudnick & Gao bulk continental crust major-oxide subset already pinned in R7", "mass_bounds":[0.002,0.006],"major_mass_fractions":{"O":[0.43,0.50],"Si":[0.25,0.32],"Al":[0.07,0.10],"Mg":[0.02,0.04],"Fe":[0.04,0.07],"Ca":[0.03,0.06],"Na":[0.018,0.03]}},
+  "redox_ferric_fraction":[0.01,0.07],
+  "core_mass_bounds":[0.28,0.35],
+  "partition_bounds_stock_fraction":{"O":[0,0.035],"H":[0,0.80],"S":[0.7,1],"Ni":[0.88,0.99],"Fe":[0.85,0.95],"Si":[0.02,0.17],"Mg":[0,0.001],"Ca":[0,0.001],"Al":[0,0.001],"Na":[0,0.001],"C":[0.30,0.95],"N":[0.10,0.90],"Th":[0,0.001],"U":[0,0.001],"K":[0,0.10]},
+  "partition_policy":"exploratory intervals with unbound tracers left unconstrained; bound ranges are not observation likelihoods",
+  "source_uncertainty_scenarios":{"nominal":[1,1],"refractory_shared_low":[0.995,1],"refractory_shared_high":[1.005,1],"volatile_shared_low":[1,0.60],"volatile_shared_high":[1,1.40]},
+  "isotope_shares":{"K40":["K",0.0001196],"U235":["U",0.00711],"U238":["U",0.99284],"Th232":["Th",1]},
+  "isotope_scope":"terrestrial natural diagnostic fractions; ARCANA values unknown"
+}
