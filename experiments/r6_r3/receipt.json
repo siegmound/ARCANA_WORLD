@@ -1,0 +1,57 @@
+{
+  "schema": "arcana-r6-r3-delivery-v1",
+  "date": "2026-11-29",
+  "host": "FAIR",
+  "baseline": "63b9f0c90fdbf1b6509874920bbb1213f2300ebd",
+  "code_snapshot": "a2c0989c65cabf85379b146c05b0d91dfd96f284",
+  "contract_commit": "078ea876",
+  "delivery_branch": "r6/g36r2-fair-repair-20261127",
+  "lfs_evidence_branch": "evidence/p1r3-g48s2-historyr2-20261129-new01",
+  "lfs_evidence_commit": "eb45446e8d489c09fbbdb9c3bbab3551da5b3eeb",
+  "archive": {
+    "filename": "p1r3_g48s2_historyr2.tar.zst",
+    "bytes": 19922976,
+    "sha256": "da100027a25923806c7d7c992a58734d2356a537e12354f6a6a6b05ac14f8e17"
+  },
+  "manifest": {
+    "root": "R6_P1R3_G48S2_HISTORYR2_20261129_NEW01",
+    "manifest_sha256": "b769acf0bbd93dc7701f3c9e60dfb37e795b8731229131080870e19facd7d312",
+    "files": 362,
+    "bytes": 76210978,
+    "exact_inventory_and_every_sha256": true
+  },
+  "fresh_lfs_download": {
+    "archive_sha256_verified": true,
+    "inventory_verified_before_and_after_tests": true,
+    "test_log": ".........                                                                [100%]\n9 passed in 0.09s",
+    "tests_passed": 9
+  },
+  "restore_instructions": "experiments/r6_r3/RESTORE.md",
+  "handoff": "docs/arcana/R6_P1R3_G48S2_HISTORYSTORE_R2_CLOSURE_20261129.md",
+  "acceptance": {
+    "P1_R3": "LOCAL_EQUILIBRIUM_3_OF_4; FULL_PROVIDER_AND_RADIAL_GATED",
+    "G48_S2": "FINITE_STABILITY_DIAGNOSTIC_AND_MORTAR_SCREEN; UNIFORM_AMR_STABILITY_OPEN",
+    "HISTORYSTORE_R2": "PASS_SCOPED_NATIVE_G46_RESTART_AND_G15_CHECKPOINT_ARCHIVE"
+  },
+  "scope": {
+    "new_radial_integrations": 0,
+    "new_g48_native_ASPECT_runs": 0,
+    "g46_native_restarts": 1,
+    "g46_rank": 1,
+    "g46_final_accepted_step": 2,
+    "g46_final_s": 0.002,
+    "G15_R_sealed": true,
+    "canon": "v0.3.73",
+    "P1": "P1-B",
+    "P2": "open",
+    "P3": "open",
+    "architecture": "A_FULL_MANTLE_ADAPTIVE",
+    "decisions": [
+      "D024",
+      "D025"
+    ],
+    "physical_T0_admitted": false,
+    "physical_history_advance": 0,
+    "M01": 0
+  }
+}

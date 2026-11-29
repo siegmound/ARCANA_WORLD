@@ -1,3 +1,7 @@
+CURRENT — 2026-11-29 — **P1-R3 LOCAL EQUILIBRIUM, G48-S2 FINITE SCREEN, HISTORYSTORE-R2 G46 RESTART.** Three of four equilibrium points pass. Common hot Fe-Ni Gibbs and full T0 remain gated. Continuous AMR trace passes one screen. The scoped G46 replay matches exactly and the three G15-R inputs remain sealed. [Handoff](../docs/arcana/R6_P1R3_G48S2_HISTORYSTORE_R2_CLOSURE_20261129.md) · [Receipt e manifest](../experiments/r6_r3/receipt.json) · [Ripristino](../experiments/r6_r3/RESTORE.md)
+
+---
+
 CURRENT — 2026-11-27 — **C10 CONTROLLED REGIONAL CONFIGURATION COMPLETE; AUTHORIAL RATIFICATION REQUIRED.** Consolidated C09 operator report (736/736, exit unavailable) and independently reproduced its members. Compiled NVFORTRAN 25.11 hard-stop fixture. Linear and smooth traces preserve all distal source components. Biot, compatibility-depth and four negative controls passed. Added seven regressions. Previous sealed archives remain distinct. Report and operator command in `docs/arcana/R6_THERMO_C10_CONTROLLED_REGIONAL_MECHANICAL_CONFIGURATION_20261127.md`.
 
 ---
