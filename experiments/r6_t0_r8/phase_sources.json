@@ -1,0 +1,12 @@
+{
+  "controls": [
+    {"source":"10.1126/science.1192448","composition":"natural fertile peridotite KLB-1", "study_pressure_GPa":[36,140],"anchor_pressure_GPa":135,"solidus_K":[4030,4330],"method":"in situ diffuse synchrotron scattering"},
+    {"source":"10.1016/j.epsl.2011.02.006","composition":"chondritic mantle analogue", "anchor_pressure_GPa":135,"solidus_K":[4000,4300],"liquidus_K":[4575,4875],"method":"laser-heated DAC diffraction and plateau"},
+    {"source":"10.1002/2013JB010616","composition":"pyrolitic material", "study_pressure_GPa":[34,179],"anchor_pressure_GPa":135,"solidus_K":[3370,3770],"method":"quenched melting textures and phase sequence; composition and alkalis differ"}
+  ],
+  "classify_temperatures_K":[3200,3500,3800,4200,4700,5000],
+  "RTpress_rectangle_Pa_K":[[25000000000,140000000000],[4000,6000]],
+  "RTpress_rule":"A cell is interpolation eligible only if all four corners match the same grid and all four property tables are valid. This is an endmember data-domain mask only, with no full EOS or phase admission.",
+  "Fe_review":{"reference_relative":0.02,"orders":[40,64],"thermodynamic_reference":"hcp pure Fe driving force comparison; no mixing offset"},
+  "atomistic":{"production_cases":0,"future_microbenchmark_atom_cap":1024,"future_microbenchmark_steps_cap":1000,"stage":"single snapshot CPU force, virial and energy comparison before short MD or GPU; exact potential revision, licence and provenance required"}
+}
