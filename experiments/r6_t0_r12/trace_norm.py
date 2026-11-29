@@ -14,7 +14,7 @@ from g48_sparse import basis,quadrature
 PIN=json.loads((HERE/"trace_pin.json").read_text())
 
 
-def make_trace(source):
+def make_trace(source, export=None):
     mesh=amr(4)
     Lift=sp.load_npz(source/"trace_lift.npz").tocsr()
     M=sp.load_npz(source/"trace_L2_mass.npz").tocsc()
@@ -60,7 +60,10 @@ def make_trace(source):
         raise ValueError(f"TRACE_RATIONAL_ERROR:{rel}")
     B=M@P
     H=(B/np.sqrt(s)[None,:])@B.T
-    F=cho_factor((H+H.T)*.5)
+    H=(H+H.T)*.5
+    if export is not None:
+        export(M, K, H, t2, coeff)
+    F=cho_factor(H)
     exact=lambda x:cho_solve(F,x)
     Mf=splu(M)
     shifted=[splu((K+(1+q)*M).tocsc()) for q in t2]
