@@ -1,3 +1,19 @@
+# Stato corrente — P1-R2, G48-S0/S1, HistoryStore — 2026-11-29
+
+P1-B confermato. P1-R2 ha 270/282 tabelle accettate ai punti di prova, 29 controlli differenziali locali e 32 inversioni volumetriche di lega. Equilibrio stabile, copertura delle transizioni e nucleo caldo non qualificati. Zero nuove chiusure radiali. P2/P3 aperti.
+
+G48-S0/S1 PASS su sei operatori seriali, mesh da 6/13/20 celle. Inf-sup decrescente e stabilità uniforme aperta. Zero ASPECT e MPI. HistoryStore PASS sperimentale su sei layout e recupero esatto del checkpoint dell’adapter G15-R. Nessuna qualifica di restart ASPECT o archivio storico produttivo. 27 test verificati anche da nuovo download LFS.
+
+Canon v0.3.73 verificato, G15-R 162 anni regionali sigillato, A_FULL_MANTLE_ADAPTIVE e D024/D025 attivi. Zero M01, spin-up, assegnazioni, solve fisici globali, nuove traiettorie e avanzamenti WORLD_HISTORY.
+
+P1-R2: chiudere il Gibbs comune solido/liquido e i domini X/P/T del nucleo, poi copertura e stabilità chimica del mantello. G48: stabilità uniforme e specifica nativa prima di proporre l’espansione. HistoryStore: qualifica futura di checkpoint nativo e supporti geografici.
+
+[Handoff](../docs/arcana/R6_P1R2_G48_S0S1_HISTORYSTORE_CLOSURE_20261129.md) · [Receipt e manifest](../experiments/p1r2_g48_history_v1/fair_delivery_receipt.json)
+
+---
+
+## Registro storico
+
 <!-- P1B_CURRENT_START -->
 # CURRENT — P1-B / G48, 29 novembre 2026
 
