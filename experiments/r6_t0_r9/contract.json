@@ -1,0 +1,12 @@
+{
+ "baseline": "80d542f8bdaf03f5081deaa5cd57e64cf98d6d02",
+ "scope":"synthetic numerical qualification and candidate analogues only",
+ "serial_oracle": "R8 and S5 exact manifests",
+ "tolerances":{"G49_velocity_relative":1e-10,"Fe_relative":0.02,"mass_relative":1e-10,"radial_manufactured":1e-8},
+ "budgets":{"G49_export_cases":5,"G49_reference_reductions":12,"ranks":[1,2,4,8],"seconds_per_rank_case":420,"max_case_virtual_memory_GiB":12,"max_compilation_seconds":720,"radial_fixtures_max":8,"EOS_calls_per_fixture":70000,"trace_fixtures_max":8,"planetary_cases":0,"atomistic_cases":0,"ASPECT_cases":0,"restart_cases":0,"evidence_bytes":1000000000},
+ "G49":"same canonical numbering R8; export four raw matrices; compare floating point assembly separately from direct solver; fifth case reserved for deterministic accumulation if supported",
+ "radial":"mass-coordinate shooting, compressible linear EOS manufactured, free interface radii, finite thermal resistance and manufactured outer boundary shell",
+ "authority":"frozen SOURCE; no geographic mass outside resolved PRE and masks; preserve T0-R-D ratification",
+ "source_ids":["10.1029/2017GC006997","10.1029/2003GC000597","10.1029/2005JB003732","10.1016/j.dsr.2007.10.001","arXiv:2503.21493","10.31223/X5K23H"],
+ "hard_stop":["M01","physical spin-up","assignment","WORLD_HISTORY","global physical solve","regional trajectories"]
+}
