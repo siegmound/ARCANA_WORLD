@@ -10,6 +10,11 @@ G=6.67430e-11;R=6371000.;GS=9.82;MT=GS*R**2/G;PSCALE=1e11
 class Budget:
  def __init__(self,path):
   self.path=path;self.state={'cases':0,'ODE_integrations':0,'rhs':0,'events':[]};assert not path.exists()
+  if path.parent.name.startswith('radial_'):
+   for prior in ROOT.glob('radial_*/BUDGET.json'):
+    d=json.loads(prior.read_text())
+    for k in ['cases','ODE_integrations','rhs']:self.state[k]=max(self.state[k],d[k])
+   self.state['prior_totals_carried']=dict((k,self.state[k]) for k in ['cases','ODE_integrations','rhs'])
  def reserve(self,kind,detail=None):
   caps={'cases':64,'ODE_integrations':1024,'rhs':2000000}
   if self.state[kind]>=caps[kind]:raise RuntimeError('BUDGET_EXHAUSTED_'+kind)

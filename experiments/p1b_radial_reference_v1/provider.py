@@ -15,7 +15,7 @@ class Provider:
  def __init__(self,T,mgsi=1.2):
   if T not in ADD['cases']['temperature_sensitivities_K'] or not .9<=mgsi<=1.5:raise DomainError('UNFROZEN_T_OR_X')
   self.T=T;self.mgsi=mgsi;self.groups={};self.rejections=[];self.holdouts=[];self.constructed_states=0
-  for group,names,module,pmax in [('mantle',ADD['mantle']['endmembers'],SLB_2011,150e9),('core',['bcc_iron','fcc_iron','hcp_iron','liquid_iron'],SE_2015,365e9)]:
+  for group,names,module,pmax in [('mantle',getattr(self,'phase_names',ADD['mantle']['endmembers']),SLB_2011,150e9),('core',['bcc_iron','fcc_iron','hcp_iron','liquid_iron'],SE_2015,365e9)]:
    minerals=[getattr(module,n)() for n in names];rows=[]
    for mineral,name in zip(minerals,names):
     success=False
