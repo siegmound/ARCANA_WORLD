@@ -1,0 +1,14 @@
+{
+  "schema": "P1B_PRESSURE_COORDINATE_IMPLEMENTATION_V1",
+  "frozen_before_first_planet_integration": true,
+  "physical_equations_unchanged": ["dm/dr=4*pi*r^2*rho", "dP/dr=-G*m*rho/r^2"],
+  "coordinate": "P decreases from Pc to Psurface; u=(r/R)^2 and v=m/r^3 regularize the center; du/dP=-2/(G*v*rho*R^2), dv/dP=(4*pi*rho-3*v)/(2*u)*du/dP",
+  "shooting": "Pc and P_CMB parameterize the same interface radius unknown; Pc200..365GPa,P_CMB20..150GPa,P_CMB<Pc; require final Rc within original2..4.8Mm bounds",
+  "center": "analytic100m sphere, A=2*pi*G*rho_c^2/3, Pstart=Pc-A*r0^2,vstart=4*pi*rho_c/3-4*pi*rho_c*A*r0^2/(5*K_c); include central mass and pressure in diagnostics; sensitivity r0=50m if nominal closes",
+  "ODE": "DOP853, fixed relative tolerances from main contract; scaled-u absolute tolerance1e-14,v1e-8kg/m^3; retain rejected phase-crossing attempts; no EOS evaluated below surfaceP or above declared cap",
+  "budget_accounting": "journal reserve each planet case and ODE integration before execution; RHS counted continuously,1024integrations/2e6RHS/64cases enforced; independent EOS tests across all retained attempts<=4096",
+  "EOS_gate": "corrected private Brosh must pass original1e-4 differential tests plus1e-6 interpolation holdouts before planet calculations; no change to original potential or physical parameters",
+  "independent_conservation": "Gauss integration of4*pi*r^2*rho(P(r)) and rho*G*m(r)/r^2 on dense-output inverse mapping, independently of integrated v derivative; interface and center explicit; original1e-6/1e-5 tolerances",
+  "full_T0_admission": false,
+  "thermal_P2_selection": false
+}

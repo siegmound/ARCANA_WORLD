@@ -2,7 +2,7 @@ import json,time,sys
 from pathlib import Path
 import numpy as np
 from provider import Provider,ROOT,CON,DomainError
-out=ROOT/'qualification_attempt02';out.mkdir(exist_ok=False);start=time.time();result={'status':'FAILED','tests':[],'qualification_points':0}
+out=ROOT/'qualification_attempt03';out.mkdir(exist_ok=False);start=time.time();result={'status':'FAILED','tests':[],'qualification_points':0}
 try:
  for T in [300,1000,1500]:
   p=Provider(T);p.save(out/('tables_T'+str(T)));result['qualification_points']+=len(p.holdouts)
