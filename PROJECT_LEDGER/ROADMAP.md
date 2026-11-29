@@ -1,3 +1,20 @@
+<!-- P1B_CURRENT_START -->
+# CURRENT — P1-B / G48, 29 novembre 2026
+
+P1-B SOURCE_CALIBRATED_ORIGINAL_ARCANA confermato dall’autore. Prototipo radiale statico implementato; **12 tentativi di chiusura R/g falliti** nelle famiglie ridotte, nessun interno completo ammesso. **18 test PASS**; controlli EOS indipendenti, conservazione e raffinamento nei domini dichiarati. V1 non qualificata per la radice1e-10; variante privata SLB precision v2 PASS nei punti verificati, senza promuovere i profili v1. Budget EOS4024/4096. Tre alternative composizionali e nove inventari elementali chiusi sono prior da valutare, non materiali assegnati.
+
+G48: formulazione concreta con geometria sferica annidata, arricchimento rigido e moltiplicatore normale; confronto Nitsche/near-null e prerequisiti nel progetto. DESIGN_ONLY, zero ASPECT. G15-R162anni/198solve resta PASS e sigillato; parent integralmente riverificati. P2/P3 aperti; A_FULL_MANTLE_ADAPTIVE e D024/D025 invariati. Nessun M01, nuova traiettoria, solve fisico globale, materiale canonico o avanzamento WORLD_HISTORY. Nessun solve in corso; verifiche scientifiche chiuse; confezionamento/pubblicazione delle evidenze in corso.
+
+[Handoff completo](../docs/arcana/R6_P1B_RADIAL_REFERENCE_G48_CLOSURE_20261129.md) · [Codice/contratti](../experiments/p1b_radial_reference_v1/README.md) · [G48 formulazione](../experiments/g48_amr_formulation_v1/FORMULATION.md).
+
+P1-B: passare dal dimostratore ridotto respinto a un provider composizionale/termodinamico completo e verificato, senza copiare PREM/REM1D. P2 termica e P3 reologia restano alternative condizionate. G48 indipendente: formulazione ora concreta, implementazione/stabilità/MPI ancora da qualificare. Physical T1 richiede un fenomeno chiuso con autorità T0 e interfacce/reazioni reali.
+
+Obiettivo ultimo WORLD_HISTORY210Ma→0ka: geologia/topografia/batimetria, risorse anche marine/acquatiche, Deep con leggi/budget propri, clima/acqua/suoli, flora/fauna, popolazioni e civiltà; query regione/epoca/processo e raffinamento derivato con lineage/incertezza/anchor consistency. Conservare12anchor[200,125,120,20,15,14,13,12,11,10,5,0]ka,CHA-1a66Ma,H0sigillato e500000000000byte provvisori; stored_exact/derived_refinement/missing_resolution espliciti. Nessun avanzamento autorizzato.
+
+<!-- P1B_CURRENT_END -->
+
+## Registro storico — non stato corrente
+
 # CURRENT — Roadmap after G47/G15-R/T0,2026-11-29
 
 1. Transport closed: full GitHub LFS payload, fresh remote download,18file checksums and275422extracted inventory members verified; final receipt published with evidence commitd87e06f041e47441779678bf668c9a87f82a01cd. Scientific verdicts remain independent; delivery is not physical promotion.

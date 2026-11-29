@@ -1,3 +1,18 @@
+<!-- P1B_CURRENT_START -->
+# CURRENT — P1-B / G48, 29 novembre 2026
+
+P1-B SOURCE_CALIBRATED_ORIGINAL_ARCANA confermato dall’autore. Prototipo radiale statico implementato; **12 tentativi di chiusura R/g falliti** nelle famiglie ridotte, nessun interno completo ammesso. **18 test PASS**; controlli EOS indipendenti, conservazione e raffinamento nei domini dichiarati. V1 non qualificata per la radice1e-10; variante privata SLB precision v2 PASS nei punti verificati, senza promuovere i profili v1. Budget EOS4024/4096. Tre alternative composizionali e nove inventari elementali chiusi sono prior da valutare, non materiali assegnati.
+
+G48: formulazione concreta con geometria sferica annidata, arricchimento rigido e moltiplicatore normale; confronto Nitsche/near-null e prerequisiti nel progetto. DESIGN_ONLY, zero ASPECT. G15-R162anni/198solve resta PASS e sigillato; parent integralmente riverificati. P2/P3 aperti; A_FULL_MANTLE_ADAPTIVE e D024/D025 invariati. Nessun M01, nuova traiettoria, solve fisico globale, materiale canonico o avanzamento WORLD_HISTORY. Nessun solve in corso; verifiche scientifiche chiuse; confezionamento/pubblicazione delle evidenze in corso.
+
+[Handoff completo](../docs/arcana/R6_P1B_RADIAL_REFERENCE_G48_CLOSURE_20261129.md) · [Codice/contratti](../experiments/p1b_radial_reference_v1/README.md) · [G48 formulazione](../experiments/g48_amr_formulation_v1/FORMULATION.md).
+
+Leggere prima questo CURRENT e i cinque documenti operativi del ledger, poi l’handoff P1-B/G48 e la receipt. Non riavviare vecchi runner: i root sono write-once/sigillati e le tabelle v1 non superano il gate radice1e-10. Verificare branch/HEAD/status, ricevuta e manifest prima di qualsiasi nuova attività. Il corpus autore v0.3.73 è ora presente su FAIR, ZIP58ce3cc…;303documenti numerati verificati. Non inferire autorizzazioni fisiche da una selezione di famiglia o da prove sintetiche.
+
+<!-- P1B_CURRENT_END -->
+
+## Registro storico — non stato corrente
+
 # CURRENT — bootstrap after scientific G47/G15-R/T0 closure,2026-11-29
 
 Read README/STATUS/NEXT_ACTION/ROADMAP/PROCEDURE/EVIDENCE_INDEX and D024/D025. Verify actual branch/HEAD/worktree; never reset newer changes. Branch r6/g36r2-fair-repair-20261127, baseline20e8dd90, scientific code12827b21, frozen SOURCE901cbb4a unchanged. All scientific jobs complete; do not relaunch controllers or sealed write-once drivers.

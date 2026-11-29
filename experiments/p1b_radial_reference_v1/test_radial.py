@@ -52,3 +52,11 @@ def test_loaded_tables_keep_composition_domain(variant):
   else:
    from fe_provider import FeProvider
    FeProvider.load(.4)
+
+def test_strict_volume_root_gate_preserves_v1_diagnostics(tmp_path):
+ report=json.loads((ROOT/'SLB_PRECISION_V2_QUALIFICATION.json').read_text())
+ assert report['status']=='PASS' and report['qualification_points_total_upper_bound']<=4096
+ assert report['max_v2_inverse_residual_relative']<=1e-10 and report['max_v1_inverse_residual_relative']>1e-10
+ p=Planet(Provider.load(1000),Budget(tmp_path/'strict.json'))
+ with pytest.raises(DomainError,match='V1_VOLUME_ROOT_GATE_FAILED'):p.close()
+ assert p.budget.state['ODE_integrations']==0 and p.budget.state['rhs']==0

@@ -20,7 +20,7 @@ class DomainError(ValueError):pass
 class Provider:
  def __init__(self,T,mgsi=1.2):
   if T not in ADD['cases']['temperature_sensitivities_K'] or not .9<=mgsi<=1.5:raise DomainError('UNFROZEN_T_OR_X')
-  self.T=T;self.mgsi=mgsi;self.groups={};self.rejections=[];self.holdouts=[];self.constructed_states=0
+  self.volume_root_qualified=False;self.T=T;self.mgsi=mgsi;self.groups={};self.rejections=[];self.holdouts=[];self.constructed_states=0
   for group,names,module,pmax in [('mantle',getattr(self,'phase_names',ADD['mantle']['endmembers']),SLB_2011,150e9),('core',['bcc_iron','fcc_iron','hcp_iron','liquid_iron'],SE_2015,365e9)]:
    minerals=[getattr(module,n)() for n in names];rows=[]
    for mineral,name in zip(minerals,names):
@@ -79,7 +79,7 @@ class Provider:
   source=ROOT/'qualification_attempt03'
   for gate in ['INDEPENDENT_EOS.json','BOUNDARY_SAFE_DERIVATIVES.json','GIBBS_HOLDOUTS.json']:assert json.loads((ROOT/gate).read_text())['status']=='PASS','PROVIDER_QUALIFICATION_GATE'
   report=json.loads((source/'RESULT.json').read_text());assert report['status']=='PASS'
-  obj=Provider.__new__(Provider);obj.T=T;obj.mgsi=mgsi;obj.groups={};obj.rejections=[];obj.holdouts=[];obj.constructed_states=0
+  obj=Provider.__new__(Provider);obj.volume_root_qualified=False;obj.T=T;obj.mgsi=mgsi;obj.groups={};obj.rejections=[];obj.holdouts=[];obj.constructed_states=0
   for group,names,module in [('mantle',ADD['mantle']['endmembers'],SLB_2011),('core',['bcc_iron','fcc_iron','hcp_iron','liquid_iron'],SE_2015)]:
    rows=[]
    for name in names:

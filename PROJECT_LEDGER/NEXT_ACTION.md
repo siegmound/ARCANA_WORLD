@@ -1,3 +1,21 @@
+<!-- P1B_CURRENT_START -->
+# CURRENT — P1-B / G48, 29 novembre 2026
+
+P1-B SOURCE_CALIBRATED_ORIGINAL_ARCANA confermato dall’autore. Prototipo radiale statico implementato; **12 tentativi di chiusura R/g falliti** nelle famiglie ridotte, nessun interno completo ammesso. **18 test PASS**; controlli EOS indipendenti, conservazione e raffinamento nei domini dichiarati. V1 non qualificata per la radice1e-10; variante privata SLB precision v2 PASS nei punti verificati, senza promuovere i profili v1. Budget EOS4024/4096. Tre alternative composizionali e nove inventari elementali chiusi sono prior da valutare, non materiali assegnati.
+
+G48: formulazione concreta con geometria sferica annidata, arricchimento rigido e moltiplicatore normale; confronto Nitsche/near-null e prerequisiti nel progetto. DESIGN_ONLY, zero ASPECT. G15-R162anni/198solve resta PASS e sigillato; parent integralmente riverificati. P2/P3 aperti; A_FULL_MANTLE_ADAPTIVE e D024/D025 invariati. Nessun M01, nuova traiettoria, solve fisico globale, materiale canonico o avanzamento WORLD_HISTORY. Nessun solve in corso; verifiche scientifiche chiuse; confezionamento/pubblicazione delle evidenze in corso.
+
+[Handoff completo](../docs/arcana/R6_P1B_RADIAL_REFERENCE_G48_CLOSURE_20261129.md) · [Codice/contratti](../experiments/p1b_radial_reference_v1/README.md) · [G48 formulazione](../experiments/g48_amr_formulation_v1/FORMULATION.md).
+
+1. Completare fonti/domini/licenze per leghe Fe-Ni-leggeri e soluzioni mantellari a sei componenti; chiudere redox/partizionamento. Congelare il prossimo esperimento prima delle prove, ricostruendo tabelle coerenti con precision v2. Non ripetere i vecchi casi ridotti falliti né usare i valori limite come nominali fisici.
+2. Portare all’autore alternative composizionali e termiche/rheologiche condizionate, distinguendo prior progettuali e dati calibrati. P2/P3 e valori materiali non selezionati; nessuna promozione fisica.
+3. G48: implementazione futura privata e piccoli operatori soltanto sotto nuovo contratto/ambito autorizzato; prima stabilità, geometria/C/lift/kernel/datum e residuo originale. Questa richiesta autorizza progettazione, non nuovi solve nativi.
+4. Preservare G15-R e tutti i parent. Proseguire verso il primo sottosistema fisico chiuso (D024), poi Physical T1 e WORLD_HISTORY completo; non usare il prototipo radiale come storia planetaria.
+
+<!-- P1B_CURRENT_END -->
+
+## Registro storico — non stato corrente
+
 # CURRENT — 2026-11-29 — P1-B author selection CONFIRMED
 
 Author selects SOURCE_CALIBRATED_ORIGINAL_ARCANA as the interior/EOS/composition/pressure family, using PREM/REM1D only as independent Earth controls. A_FULL_MANTLE_ADAPTIVE remains the computational architecture. P1 family selection is not numerical/material authority. P2/P3 selections and all new physical values remain open. Next: source data/validity and candidate static 1D coupled reference contract, then isolated candidate calculations only under explicit separate authorization. See [author selection and T0 handoff](../docs/arcana/R6_P1B_AUTHOR_SELECTION_AND_T0_REFERENCE_HANDOFF_20261129.md). Independent G48 geometrical/mechanical formulation design; no solve or rank expansion before prerequisites and separate authority. G15-R 162yr remains PASS and sealed. All physical/global/history gates closed; D024/D025 active.

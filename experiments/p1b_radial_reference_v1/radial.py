@@ -43,6 +43,7 @@ class Planet:
   self.last={'core':c,'mantle':m,'Pc':pc,'Pi':pi,'Rc':rc,'rho_c':rho,'r0':r0,'v0':v0,'radius':radius,'mass':mass,'g':G*mass/radius**2}
   residual=[radius/R-1,mass/MT-1];row={'Pc_Pa':pc,'P_CMB_Pa':pi,'Rc_m':rc,'R_m':radius,'mass_kg':mass,'g_m_s2':self.last['g'],'residual':residual};self.trials.append(row);return residual
  def close(self,start=(3.4,1.3)):
+  if not getattr(self.eos,'volume_root_qualified',True):raise DomainError('V1_VOLUME_ROOT_GATE_FAILED_REQUIRES_QUALIFIED_V2_TABLES')
   solution=least_squares(self.integrate,start,bounds=([2.,.2],[3.65,1.5]),xtol=1e-11,ftol=1e-11,gtol=1e-11,diff_step=1e-4,max_nfev=80)
   residual=self.integrate(solution.x);d=self.last
   passed=max(abs(np.array(residual)))<=1e-6 and abs(d['g']/GS-1)<=1e-6 and 2e6<=d['Rc']<=4.8e6

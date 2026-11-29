@@ -1,3 +1,18 @@
+<!-- P1B_CURRENT_START -->
+# CURRENT — P1-B / G48, 29 novembre 2026
+
+P1-B SOURCE_CALIBRATED_ORIGINAL_ARCANA confermato dall’autore. Prototipo radiale statico implementato; **12 tentativi di chiusura R/g falliti** nelle famiglie ridotte, nessun interno completo ammesso. **18 test PASS**; controlli EOS indipendenti, conservazione e raffinamento nei domini dichiarati. V1 non qualificata per la radice1e-10; variante privata SLB precision v2 PASS nei punti verificati, senza promuovere i profili v1. Budget EOS4024/4096. Tre alternative composizionali e nove inventari elementali chiusi sono prior da valutare, non materiali assegnati.
+
+G48: formulazione concreta con geometria sferica annidata, arricchimento rigido e moltiplicatore normale; confronto Nitsche/near-null e prerequisiti nel progetto. DESIGN_ONLY, zero ASPECT. G15-R162anni/198solve resta PASS e sigillato; parent integralmente riverificati. P2/P3 aperti; A_FULL_MANTLE_ADAPTIVE e D024/D025 invariati. Nessun M01, nuova traiettoria, solve fisico globale, materiale canonico o avanzamento WORLD_HISTORY. Nessun solve in corso; verifiche scientifiche chiuse; confezionamento/pubblicazione delle evidenze in corso.
+
+[Handoff completo](../docs/arcana/R6_P1B_RADIAL_REFERENCE_G48_CLOSURE_20261129.md) · [Codice/contratti](../experiments/p1b_radial_reference_v1/README.md) · [G48 formulazione](../experiments/g48_amr_formulation_v1/FORMULATION.md).
+
+Nuovi root FAIR: `ARCANA_WORLD_EVIDENCE/R6/R6_T0_P1B_RADIAL_REFERENCE_20261129_NEW01` e `R6_G48_AMR_DESIGN_20261129_NEW01`. Contratti iniziali b22e9e08/f447f8eb; differenziazione e804aa54; coordinata2f47ad69; Fe0fb127d8; precisionv2 620af75a. Source/canon/parent audit,18test,EOS,12fallimenti,CSV annotati,stock,figure e controlli indipendenti conservati integralmente. I manifest finali e la receipt collegano codice, archivio e nuova verifica remota. I precedenti bundle G47/G15-R/G43 e relativa receipt restano immutabili.
+
+<!-- P1B_CURRENT_END -->
+
+## Registro storico — non stato corrente
+
 # CURRENT — G47/G15-R/T0 sealed evidence,2026-11-29
 
 [Complete handoff](../docs/arcana/R6_G47_GEOMETRY_G15R_T0_CLOSURE_20261128.md). Direct FAIR results; previous G44/G45/G46 bundles and verdicts unchanged.

@@ -15,13 +15,13 @@ budget=json.loads((ROOT/'radial_verification02/BUDGET.json').read_text());assert
 # Complete final manufactured-test counters; prior successful fixtures use these same
 # two deterministic inputs/ODE implementation. Record journal totals separately.
 fixture=[]
-for p in sorted((ROOT/'test_temp04').glob('test_analytic*/budget.json')):
+for p in sorted((ROOT/'test_temp05').glob('test_analytic*/budget.json')):
  if not p.parent.is_symlink():fixture.append(json.loads(p.read_text()))
 assert len(fixture)==2;aux_rhs=sum(x['rhs'] for x in fixture);aux_ode=sum(x['ODE_integrations'] for x in fixture)
 # Three earlier successful piecewise cases and two earlier uniform cases plus final pair:
-# upper bound four complete two-case fixture batches; actual accepted fixtures=7.
-assert budget['rhs']+4*aux_rhs<=2000000 and budget['ODE_integrations']+4*aux_ode<=1024
-result={'all_parent_inventories_and_every_SHA256_unchanged':True,'parents':parents,'protected_authority_file_hashes_unchanged':True,'frozen_SOURCE_clean':True,'source_commit':pre['source_commit'],'canon_original_archive_unchanged':True,'canon_numbered_303_identity_pass':True,'recorded_radial_case_reservations':budget['cases'],'recorded_radial_ODE_integrations':budget['ODE_integrations'],'recorded_radial_rhs':budget['rhs'],'manufactured_fixture_last_full_counts':{'ODE_integrations':aux_ode,'rhs':aux_rhs},'total_including_conservative_four_fixture_batches':{'ODE_integrations_upper_bound':budget['ODE_integrations']+4*aux_ode,'rhs_upper_bound':budget['rhs']+4*aux_rhs},'qualification_points_upper_bound':3094,'all_budgets_within_frozen_caps':True,'native_ASPECT_calls':0,'regional_calls':0,'M01_calls':0,'WORLD_HISTORY_advance_years':0,'canonical_material_assignments':0}
+# upper bound five complete two-case fixture batches; actual accepted fixtures=9.
+assert budget['rhs']+5*aux_rhs<=2000000 and budget['ODE_integrations']+5*aux_ode<=1024
+result={'all_parent_inventories_and_every_SHA256_unchanged':True,'parents':parents,'protected_authority_file_hashes_unchanged':True,'frozen_SOURCE_clean':True,'source_commit':pre['source_commit'],'canon_original_archive_unchanged':True,'canon_numbered_303_identity_pass':True,'recorded_radial_case_reservations':budget['cases'],'recorded_radial_ODE_integrations':budget['ODE_integrations'],'recorded_radial_rhs':budget['rhs'],'manufactured_fixture_last_full_counts':{'ODE_integrations':aux_ode,'rhs':aux_rhs},'total_including_conservative_five_fixture_batches':{'ODE_integrations_upper_bound':budget['ODE_integrations']+5*aux_ode,'rhs_upper_bound':budget['rhs']+5*aux_rhs},'qualification_points_upper_bound':4024,'all_budgets_within_frozen_caps':True,'native_ASPECT_calls':0,'regional_calls':0,'M01_calls':0,'WORLD_HISTORY_advance_years':0,'canonical_material_assignments':0}
 for root in [ROOT,ROOT.parent/'R6_G48_AMR_DESIGN_20261129_NEW01']:
- with (root/'POSTFLIGHT.json').open('x') as f:json.dump(result,f,indent=2)
+ with (root/'POSTFLIGHT_FINAL.json').open('x') as f:json.dump(result,f,indent=2)
 print('POSTFLIGHT_PASS',flush=True)
