@@ -1,3 +1,15 @@
+# Stato corrente — P1-R12, CANON_R_G_SCOPE, T0-R-D e G49-R5 — 2026-11-29
+
+CANON_R_G_SCOPE passa con raggio 6371000 m, gravità newtoniana 9,82 m/s², massa totale derivata 5,9720161608×10²⁴ kg e rotazione separata. È l'unico requisito scientifico completamente chiuso.
+
+P1-R12 ottiene sei allocazioni condizionali Earth-like con nucleo 31,72–32,10%, senza usare il limite idrico R8. Carica molare TEOS verificata, stato delle riserve ignoto, ripristino esatto del dossier. SLB2011 ridotto passa i controlli locali. L'EOS comune del nucleo e il raccordo idrato multicomponente restano aperti.
+
+G49 completa gli otto solve root-free. Bilanci meccanici passati. L'alta accuratezza separa l'errore storico S5 di 4,39×10⁻¹² dallo scarto fra operatori di 1,218×10⁻¹⁰. Il precondizionatore di traccia naturale funziona offline e GAMG distribuito resta negativo. Restano chiusi ASPECT, restart e preflight planetario.
+
+[Handoff](../docs/arcana/R6_T0_P1R12_G49R5_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r12/receipt.json) · [Certificato](../experiments/r6_t0_r12/certificate_CANON_R_G_SCOPE.json) · [Ripristino](../experiments/r6_t0_r12/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/52eb8503bd98382067eb68f36fbe2fbb807c61bd/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — Ratifica gravitazionale e inizializzazione Earth-like — 2026-11-29
 
 L'autore seleziona A: riferimento radiale sferico newtoniano R=6371000 m, g=9.82 m/s², massa derivata gR²/G, rotazione separata. CANON_R_G_SCOPE: scelta autoriale acquisita, attestazione scientifica da completare; non dichiarare PASS senza verifica. ARCANA parte da condizioni simili alla Terra (quasi twin planet già differenziato), con geografia originale e storia indipendente generata da WorldSim, non una ricostruzione della storia terrestre. P1-B, P2, P3, A_FULL_MANTLE_ADAPTIVE e ratifica originale T0-R-D invariati. Nessun valore addizionale o stato fisico ammesso.

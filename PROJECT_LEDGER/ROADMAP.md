@@ -1,3 +1,13 @@
+# Stato corrente — P1-R12, CANON_R_G_SCOPE, T0-R-D e G49-R5 — 2026-11-29
+
+Per T0-R-D, chiudere lo stato fisico delle riserve, i confini di superficie e CMB, i riferimenti Gibbs comuni, fusione idrata e reologia di assemblaggio. Il contratto ridotto alternativo è una proposta separata per valutazione autoriale. La ratifica originale e CANON_R_G_SCOPE restano acquisiti.
+
+Per G49, isolare la differenza di assembly dominante, mantenendo soglia e oracle originali, e qualificare una strategia distribuita SPD basata sulla traccia naturale già costruita. P3 identifica geometria, radionuclidi e colonne termiche come sottosistemi candidate indipendenti. Deep resta separato.
+
+[Handoff](../docs/arcana/R6_T0_P1R12_G49R5_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r12/receipt.json) · [Certificato](../experiments/r6_t0_r12/certificate_CANON_R_G_SCOPE.json) · [Ripristino](../experiments/r6_t0_r12/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/52eb8503bd98382067eb68f36fbe2fbb807c61bd/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R11, T0-R-D e G49-R4 — 2026-11-29
 
 Per T0-R-D, vincolare la convenzione gravitazionale e le autorità per livello marino, struttura atmosferica, composizione delle riserve e domini termici. Il prior idrico R8 resta un comparatore. Servono endpoint Fe/Ni e Gibbs solidi e liquidi confrontabili, oltre alla copertura multi-ossido del mantello.

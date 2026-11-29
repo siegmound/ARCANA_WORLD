@@ -1,3 +1,13 @@
+# Stato corrente — P1-R12, CANON_R_G_SCOPE, T0-R-D e G49-R5 — 2026-11-29
+
+Per T0-R-D, chiudere lo stato fisico delle riserve, i confini di superficie e CMB, i riferimenti Gibbs comuni, fusione idrata e reologia di assemblaggio. Il contratto ridotto alternativo è una proposta separata per valutazione autoriale. La ratifica originale e CANON_R_G_SCOPE restano acquisiti.
+
+Per G49, isolare la differenza di assembly dominante, mantenendo soglia e oracle originali, e qualificare una strategia distribuita SPD basata sulla traccia naturale già costruita. P3 identifica geometria, radionuclidi e colonne termiche come sottosistemi candidate indipendenti. Deep resta separato.
+
+[Handoff](../docs/arcana/R6_T0_P1R12_G49R5_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r12/receipt.json) · [Certificato](../experiments/r6_t0_r12/certificate_CANON_R_G_SCOPE.json) · [Ripristino](../experiments/r6_t0_r12/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/52eb8503bd98382067eb68f36fbe2fbb807c61bd/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — Ratifica gravitazionale e inizializzazione Earth-like — 2026-11-29
 
 L'autore seleziona A: riferimento radiale sferico newtoniano R=6371000 m, g=9.82 m/s², massa derivata gR²/G, rotazione separata. CANON_R_G_SCOPE: scelta autoriale acquisita, attestazione scientifica da completare; non dichiarare PASS senza verifica. ARCANA parte da condizioni simili alla Terra (quasi twin planet già differenziato), con geografia originale e storia indipendente generata da WorldSim, non una ricostruzione della storia terrestre. P1-B, P2, P3, A_FULL_MANTLE_ADAPTIVE e ratifica originale T0-R-D invariati. Nessun valore addizionale o stato fisico ammesso.

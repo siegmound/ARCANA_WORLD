@@ -1,0 +1,852 @@
+{
+  "baseline": "3787f55df310d9792fd6fc76ff974e9e87fb3c55",
+  "date_Europe_Rome": "2026-11-29",
+  "code_snapshot": "923f64d2ac4ce941975b451283de6e1daff68eee",
+  "contract_sha256": {
+    "experiments/r6_t0_r12/alternative_gate_proposed.json": "315651d1d77e838d3ef846a2de868ceb32dc73d1b2a70227939a7697074df52d",
+    "experiments/r6_t0_r12/contract.json": "da98395b1293c4561814685875a1a8de43dcb78fc161076a6cad4a266577fa9f",
+    "experiments/r6_t0_r12/independent_subsystems.json": "7d82ef19865ba67b39a2ff15c3841db347902e5b0026d391e151994f940f2810",
+    "experiments/r6_t0_r12/mpi_pc_retry_pin.json": "27eae9d8749dc0095039e2408b4a3300805d61c3e987cffd6abc45cce9513b74",
+    "experiments/r6_t0_r12/mpi_preconditioner_pin.json": "1be1c9afcb527f0f920dc292db8077b44798519926b4085274f3f3588bdd1637",
+    "experiments/r6_t0_r12/physics_pin.json": "03e987e595b40c876c891cc9c5dcb0d04e7f2557694ca1ec5b04a2b514edd755",
+    "experiments/r6_t0_r12/physics_retry_pin.json": "981a410540425ba853e1b910de3a93e0dc104bc95d476ca24d5e2c843ffc0845",
+    "experiments/r6_t0_r12/preconditioner_pin.json": "72ee90c7dec5b376c0a75d053689771e62628b8d4f7568441109f32da7c37d1f",
+    "experiments/r6_t0_r12/priors.json": "f1ea36e7abb7952ca8c1b544fc4e92b83ef68ab680e377f0e90717d441784120",
+    "experiments/r6_t0_r12/recovery_pin.json": "36bfc01353f1e8dfdbab7b0e648763ad338a7e94adc0ffa998ba1778f1c8a04f",
+    "experiments/r6_t0_r12/trace_pin.json": "0833562371cfa218d2da50b5d4babf1a3742e2bb5acdc913c0c2b2537eb75a25"
+  },
+  "evidence": {
+    "root": "R6_T0_P1R12_G49R5_20261129_NEW01",
+    "manifest_sha256": "f33ab30ea7acf2d5eed811f7858e994f535a0609580195665fd21c568d4dd243",
+    "files": 511,
+    "bytes": 323419067,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r12-g49r5-20261129-new01",
+    "commit": "52eb8503bd98382067eb68f36fbe2fbb807c61bd",
+    "archive_sha256": "1b4638a2d7ca873b73b410f58dcb2048575fe587d1c2b778649d46441a6c0294",
+    "archive_bytes": 100072985,
+    "archive": "r12.tar.zst",
+    "restored_from_fresh_github_LFS": true,
+    "restore_tests": 59,
+    "restore_warnings": 21,
+    "restore_test_log_sha256": "c5029645f8453c88e0667d69c1303cc5e4df578073571a8aefab3c6b6b3eacaf"
+  },
+  "original_inputs": [
+    {
+      "root": "R6_T0_P1R11_G49R4_20261129_NEW01",
+      "manifest_sha256": "58b3ad08d1e741b84fbfedd6943f4849862cc8d2d9fec064baf7509e784dcd82",
+      "files": 445,
+      "bytes": 106519881,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R10_G49R3_20261129_NEW01",
+      "manifest_sha256": "7d033ba70fdf039f4f351ca0e848390e52b03058456ca99999f7629406495d87",
+      "files": 376,
+      "bytes": 212773937,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R9_G49R2_20261129_NEW01",
+      "manifest_sha256": "3d376ff53549202be485935f23f269703f42e9464c29002228dc04b767e63512",
+      "files": 387,
+      "bytes": 211334893,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R8_RADIAL_G49_20261129_NEW01",
+      "manifest_sha256": "64bffa0b9e071258834c72687be24e14e536b12ee9998bc87afc75bbeba54b55",
+      "files": 524,
+      "bytes": 90800202,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_T0_P1R6_P2R1_G48S5_P3R1_20261129_NEW01",
+      "manifest_sha256": "3875a7ed6d69e8af3df8f58263ced432faad703c7c81eea74031aa5c54f5aea3",
+      "files": 247,
+      "bytes": 7610690,
+      "exact_inventory_and_every_sha256": true
+    },
+    {
+      "root": "R6_G43_T0_MANTLE_HANDOFF_NEW01",
+      "manifest_sha256": "44bac8b010a6fbdcf31ba1bcb1ab4dd7cada7148d0f7960b4a8135a561d43a62",
+      "files": 6,
+      "bytes": 9703467,
+      "exact_inventory_and_every_sha256": true
+    }
+  ],
+  "G15R_preserved": [
+    {
+      "root": "R6_G15R_CORRECTED_REGIONAL_20261128_NEW01",
+      "manifest_sha256": "826e6874f444c2b21c6633ea3a816acc1f20dec412e629ce7b5232a919b4add4",
+      "files": 273852,
+      "bytes": 20463841029,
+      "exact_inventory_and_every_sha256": true
+    }
+  ],
+  "canon_sha256": "58ce3ccdef7a1e395877446948b5e4a06c1316bc1b5a79e9af679b66448778fd",
+  "source_head": "901cbb4a38916190df6a881bb561b6558dd997dd",
+  "source_worktree_clean": true,
+  "historical_ASPECT_sha256": "4068070e47ac1a10b17ebd476d5286d7f22bdf1060f12d8c388b99cf69b263cb",
+  "CANON_R_G_SCOPE": {
+    "schema": "arcana-executable-scientific-attestation-v1",
+    "gate": "CANON_R_G_SCOPE",
+    "verdict": "PASS",
+    "authority_hashes": {
+      "author": "96f3ff6012a6ca10331be52f808c9d806dbb10427e041b25f197d336fea72f84",
+      "original_gate": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+      "original_ratification": "dcf6226141b9113c3ce5bbc919014ebcb45ba7fd92fef7cc3e9b8abe729d4fa7",
+      "canon": "58ce3ccdef7a1e395877446948b5e4a06c1316bc1b5a79e9af679b66448778fd",
+      "source_members": {
+        "R6_PRE_ORBDATA_MATERIAL_REFERENCE_COLUMN_V1.json": "5bca81121e296c38e1f7dab9957df7107bac8a91456c53bcc6a99409cb302aa3",
+        "R6_INITIAL_WORLD_MATERIALIZATION_MANIFEST.json": "6aaf918775514eb86362133526a08af295f5df7caf74773da9262076288e830f",
+        "R6_PRE_ORBDATA_HEAT_FLOW_MISSING_AUTHORITY_CLOSURE.json": "ee8d4f2cba01803ff011f36a18e5c48fdd53a93506a100380266db50b751b90e",
+        "R6_PRE_ORBDATA_MATERIAL_REFERENCE_COLUMN_AUTHORITY.json": "1cc6ad7492a0f70f2cec8bb4f46b6b61f7b1ba2c4118f4446197a918b1f3be8e",
+        "R6_PRE_ORBDATA_TRANSIENT_THERMAL_COUPLING.json": "9b35d54d0fb40ad19217edb5d58a1187b956e98319d73ff680ed78f32212d60b",
+        "geography_payload": "a6edad24f639bd6283dc3dbd2a16306af5cda8e01152df2512231c9d5462506c"
+      }
+    },
+    "source_commit": "901cbb4a38916190df6a881bb561b6558dd997dd",
+    "derived_mass_total_kg": 5.972016160795889e+24,
+    "derived_mass_decimal_kg": "5972016160795888707429992.65840612498689001094",
+    "GM_m3_s2": 398590274620000.0,
+    "g_Newtonian_m_s2": 9.82,
+    "R_reference_m": 6371000,
+    "G_PIN": {
+      "value": 6.6743e-11,
+      "sigma": 1.5e-15,
+      "source": "https://physics.nist.gov/cgi-bin/cuu/Value?bg"
+    },
+    "mass_sigma_from_G_alone_kg": 1.3421668551299511e+20,
+    "independent_Gaussian_surface_flux_mass_kg": 5.972016160795888e+24,
+    "independent_inversion_g_m_s2": 9.82,
+    "rotation": {
+      "period_s": 86164.1,
+      "angular_speed_rad_s": 7.29211505392569e-05,
+      "equatorial_centrifugal_m_s2": 0.03387775552251828,
+      "polar_centrifugal_m_s2": 0,
+      "equatorial_effective_spherical_diagnostic_m_s2": 9.786122244477482,
+      "applied_to_gravitating_mass": false,
+      "oblateness_admitted": false
+    },
+    "reservoir_scope": {
+      "total": "mantle + core + crust/reserves + ocean + atmosphere",
+      "rock_and_metal_mass_including_unqualified_liquid_fraction_kg": [
+        5.970129372584345e+24,
+        5.970695923881966e+24
+      ],
+      "atmospheric_and_ocean_mass_kg": [
+        1.3202369139234437e+21,
+        1.8867882115433654e+21
+      ],
+      "strictly_solid_phase_mass_kg": null,
+      "source": "R11 conditional scenarios only"
+    },
+    "scientific_scope": "spherical Newtonian monopole anchored at SOURCE mean radius; derived closure mass, not an independent observation",
+    "other_gate_admissions": false,
+    "planetary_integration_authorized": false
+  },
+  "ensemble": {
+    "rows": [
+      {
+        "family": "nominal",
+        "variant": "balanced",
+        "core_mass_fraction": 0.3209912443141435,
+        "core_major_wt": {
+          "Fe": 0.8482100326812507,
+          "Ni": 0.052,
+          "Si": 0.0662496290649759,
+          "O": 0.0,
+          "S": 0.019,
+          "Cr": 0.009
+        },
+        "max_weighted_deviation": 1.3362518952854439
+      },
+      {
+        "family": "nominal",
+        "variant": "mantle_sensitive",
+        "core_mass_fraction": 0.31718117741361673,
+        "core_major_wt": {
+          "Fe": 0.8554351731631216,
+          "Ni": 0.050494799630289876,
+          "Si": 0.07024491801160446,
+          "O": 0.0,
+          "S": 0.014014072449840062,
+          "Cr": 0.0067578919214296325
+        },
+        "max_weighted_deviation": 2.606274195461109
+      },
+      {
+        "family": "refractory_high",
+        "variant": "balanced",
+        "core_mass_fraction": 0.3209097008785482,
+        "core_major_wt": {
+          "Fe": 0.8497838013839101,
+          "Ni": 0.05199999999999999,
+          "Si": 0.06981033599195922,
+          "O": 0.0,
+          "S": 0.013851248459710036,
+          "Cr": 0.009
+        },
+        "max_weighted_deviation": 1.363433040483957
+      },
+      {
+        "family": "refractory_high",
+        "variant": "mantle_sensitive",
+        "core_mass_fraction": 0.31745975024972256,
+        "core_major_wt": {
+          "Fe": 0.8500148214462846,
+          "Ni": 0.05045049014056546,
+          "Si": 0.0741956082619586,
+          "O": 0.0,
+          "S": 0.01400177501715868,
+          "Cr": 0.0052348005851061774
+        },
+        "max_weighted_deviation": 2.6668963116013282
+      },
+      {
+        "family": "volatile_low_diluted",
+        "variant": "balanced",
+        "core_mass_fraction": 0.3209912443141436,
+        "core_major_wt": {
+          "Fe": 0.8549628558955137,
+          "Ni": 0.05200000000000001,
+          "Si": 0.06690376939268909,
+          "O": 0.0,
+          "S": 0.011869056447881403,
+          "Cr": 0.009000000000000003
+        },
+        "max_weighted_deviation": 1.336251895285445
+      },
+      {
+        "family": "volatile_low_diluted",
+        "variant": "mantle_sensitive",
+        "core_mass_fraction": 0.3172488496375704,
+        "core_major_wt": {
+          "Fe": 0.8632384159556865,
+          "Ni": 0.050484028604979685,
+          "Si": 0.07121833660157434,
+          "O": 0.0,
+          "S": 0.008406649868224324,
+          "Cr": 0.0008407273439266814
+        },
+        "max_weighted_deviation": 2.607450527559641
+      }
+    ],
+    "prior_not_distribution": true,
+    "teos_molar": {
+      "mol_charge_per_kg_dry_salts": 4.809147008344585e-06,
+      "abs_charged_mol_per_kg_dry_salts": 34.4407223141796,
+      "normalized_residual": 1.3963548628492643e-07,
+      "exact_weighted_TEOS_mole_equivalents": 0,
+      "mole_fraction_count": 10000000,
+      "rounded_input_species_mass_roundoff": 2.297333826431428e-05,
+      "correction_applied": false
+    },
+    "nominal_R11_compatibility": [
+      {
+        "variant": "balanced",
+        "R11_nominal_compatible": true,
+        "core_mass_fraction": 0.3209912443141435
+      },
+      {
+        "variant": "mantle_sensitive",
+        "R11_nominal_compatible": true,
+        "core_mass_fraction": 0.31718117741361673
+      }
+    ],
+    "HistoryStore": {
+      "state": "6a9744db7e3e3202c23510b58ca737758b6b0741ceefa924712e21cd9a8940f0",
+      "exact_restore": true,
+      "files": {
+        "ensemble.json": {
+          "sha": "030fa32420d0b6150074267459fcd720e6f12d597179909b945a502e887937f4"
+        },
+        "triangle_ledger.npz": {
+          "sha": "087ac93475900cd6656f94c7ea784f4d6e47b945f0b28da59be684542e707c22"
+        }
+      }
+    },
+    "admitted": false
+  },
+  "SLB": {
+    "qualified_local": 8,
+    "differential": {
+      "Cp_J_kg_K": 1245.5486348841928,
+      "alpha_K_inverse": 2.1591632580691364e-05,
+      "KT_Pa": 341369873209.71136,
+      "Maxwell_relative": 6.7357721972195e-07,
+      "envelope_V_relative": 6.959004057570277e-08,
+      "envelope_S_relative": 9.185187928445846e-08,
+      "independent_seed_relative_G": 2.69513208697162e-16,
+      "single_stencil_pass": true
+    },
+    "full_path": false
+  },
+  "P2": {
+    "shallow_hydrous_screen": [
+      {
+        "local_water_ppm": 50,
+        "bounded_below_hydrous_analogue": 264725,
+        "above_hydrous_analogue_with_margin": 1888,
+        "ambiguous": 9187,
+        "points": 275800
+      },
+      {
+        "local_water_ppm": 200,
+        "bounded_below_hydrous_analogue": 261555,
+        "above_hydrous_analogue_with_margin": 4137,
+        "ambiguous": 10108,
+        "points": 275800
+      }
+    ],
+    "rheology": {
+      "olivine_only_Pa_s": [
+        869202050085680.6,
+        3688817760878.7725
+      ],
+      "conditions": {
+        "pressure_Pa": 2000000000.0,
+        "T_K": 1573,
+        "strain_law_water_H_per_millionSi": [
+          0,
+          1000
+        ],
+        "note": "local laboratory stress/grain proxy, distinct from H2O ppm melting screen"
+      },
+      "assemblage_viscosity": null,
+      "missing": "phase laws and fractions on a common compositional/support domain"
+    },
+    "G43_profile_ids": {
+      "oceanic": 38687,
+      "continental": 41955
+    },
+    "continuous_planetary_thermal_profile": false
+  },
+  "G49": {
+    "crossover": {
+      "onorm_condition_estimates_lower_bounds": {
+        "S5": 104265048.7211014,
+        "G49": 104265048.70228979
+      },
+      "residual_relative_2_wide": {
+        "S5_S5": [
+          1.1759136908920142e-13,
+          2.523167881936087e-18,
+          1.3965797827626077e-18,
+          3.4357619752463748e-18,
+          2.6075646091792278e-18,
+          3.3079750686827397e-18,
+          5.427149658268641e-18
+        ],
+        "S5_G49": [
+          1.1907284724960313e-13,
+          1.5092892616993074e-18,
+          1.7561392410640698e-18,
+          1.6545220739100667e-18,
+          2.9842773607524788e-18,
+          1.9310431420993678e-18,
+          2.2011747271316888e-18
+        ],
+        "G49_S5": [
+          7.969194039078755e-14,
+          1.5987818805573206e-18,
+          2.3944426461518533e-18,
+          2.2155002225013236e-18,
+          1.5043733454208154e-18,
+          2.3271453957260497e-18,
+          1.606347500742486e-18
+        ],
+        "G49_G49": [
+          7.094437307002213e-14,
+          3.2010228161644776e-18,
+          1.6680471722341054e-18,
+          1.5050329414076474e-18,
+          1.4164833268763532e-18,
+          6.325390977609883e-18,
+          8.389947025839857e-18
+        ]
+      },
+      "alternate_order_S5_refinement": [
+        5.766715274808312e-14,
+        1.5685989384136307e-18,
+        1.7233265352918466e-18,
+        2.9478633911485315e-18,
+        2.603402768282708e-18,
+        1.530560455051784e-18,
+        2.090247672894474e-18
+      ],
+      "alternate_order_S5_coefficients": 4.984322732263038e-16,
+      "approximate_historical_oracle_forward_error": 4.385627022125352e-12,
+      "historical_R11_immutable": true,
+      "refined_operator_difference": 1.2184397690740096e-10,
+      "coefficient_difference_pass": false,
+      "crossover": {
+        "rhs_only": 1.0297488644489469e-11,
+        "matrix_only": 1.1199602310184787e-10,
+        "other_rhs_path": 1.0298900661026564e-11
+      },
+      "assembly_perturbation_on_S5": 5.373307978494814e-14,
+      "refined_physical_velocity_L2": 2.332969129754154e-13,
+      "alternate_physical_L2": 1.0665643265923737e-18,
+      "historical_S5_physical_error": 1.1284617101405819e-13,
+      "sampled_decimal_residual": {
+        "digits": 60,
+        "rows": [
+          5425,
+          2017,
+          3826,
+          9265,
+          3154,
+          9,
+          9642,
+          7767,
+          9198,
+          1504,
+          13462,
+          13461
+        ],
+        "max_abs": 1.0819947514317935e-18
+      },
+      "extended_mantissa_bits": 64,
+      "tolerance": 1e-10,
+      "oracle_replaced": false
+    },
+    "mpi": [
+      {
+        "cells": 62,
+        "bitwise_all_rank_operators": true,
+        "operator_sha256_by_rank": [
+          "620fac751fd77c623cf60866e9e9a342dc5a75d0c8624d16033785c129f422a8",
+          "620fac751fd77c623cf60866e9e9a342dc5a75d0c8624d16033785c129f422a8",
+          "620fac751fd77c623cf60866e9e9a342dc5a75d0c8624d16033785c129f422a8",
+          "620fac751fd77c623cf60866e9e9a342dc5a75d0c8624d16033785c129f422a8"
+        ],
+        "rows": [
+          {
+            "rank": 1,
+            "coefficients": {
+              "original_velocity": 3.816145636654376e-12,
+              "Q2": 3.8142472776282625e-12,
+              "rotation": 2.748480105115795e-12,
+              "absolute_rotation": 2.748480105115795e-12,
+              "pressure_reaction_gauge": 5.160445074777702e-13
+            },
+            "physical_L2_relative": 5.2911932779464005e-14,
+            "equation_residual": 3.90677e-15,
+            "iterations": 1,
+            "PSS_aggregate_KiB": 171384.0,
+            "assembly_s": 1.98612,
+            "solve_s": 0.151618,
+            "total_assembly_solve_s": 2.137738,
+            "audit_original": 1.5594960077400526e-14,
+            "force": 1.8655030749514762e-14,
+            "moment": 0.0,
+            "work": 1.1639768355144284e-15,
+            "net_force": 7.444577645639654e-15,
+            "DG_relative_to_frozen": 1.2708150504137095e-14,
+            "velocity_rigid_kernel": 0.0,
+            "gauge": 5.470088941712103e-16,
+            "volume": 29.3215314335036,
+            "inner": 12.566370614359132,
+            "outer": 50.265482457436526,
+            "historical_velocity_pass": true,
+            "mechanical_invariants_pass": true
+          },
+          {
+            "rank": 2,
+            "coefficients": {
+              "original_velocity": 5.641556024271804e-12,
+              "Q2": 5.638530316614593e-12,
+              "rotation": 4.2038120974532765e-12,
+              "absolute_rotation": 4.2038120974532765e-12,
+              "pressure_reaction_gauge": 4.913627887251469e-13
+            },
+            "physical_L2_relative": 8.62817160696249e-14,
+            "equation_residual": 3.92933e-14,
+            "iterations": 1,
+            "PSS_aggregate_KiB": 208560.0,
+            "assembly_s": 1.07074,
+            "solve_s": 0.182601,
+            "total_assembly_solve_s": 1.253341,
+            "audit_original": 4.197958788226488e-14,
+            "force": 1.711389056652192e-14,
+            "moment": 0.0,
+            "work": 1.6812998735208506e-15,
+            "net_force": 2.5516982730393027e-14,
+            "DG_relative_to_frozen": 1.3333951998095728e-14,
+            "velocity_rigid_kernel": 0.0,
+            "gauge": 9.653068632321788e-16,
+            "volume": 29.3215314335036,
+            "inner": 12.566370614359132,
+            "outer": 50.265482457436526,
+            "historical_velocity_pass": true,
+            "mechanical_invariants_pass": true
+          },
+          {
+            "rank": 4,
+            "coefficients": {
+              "original_velocity": 1.0350136656548533e-11,
+              "Q2": 1.034488201958044e-11,
+              "rotation": 7.523198375620087e-12,
+              "absolute_rotation": 7.523198375620087e-12,
+              "pressure_reaction_gauge": 5.329187553133337e-13
+            },
+            "physical_L2_relative": 1.4124738013538736e-13,
+            "equation_residual": 4.78709e-14,
+            "iterations": 1,
+            "PSS_aggregate_KiB": 276213.0,
+            "assembly_s": 0.642069,
+            "solve_s": 0.172709,
+            "total_assembly_solve_s": 0.814778,
+            "audit_original": 5.00842608682204e-14,
+            "force": 1.7088331660690894e-14,
+            "moment": 0.0,
+            "work": 1.5519691140192733e-15,
+            "net_force": 3.901920811781456e-14,
+            "DG_relative_to_frozen": 1.2177108280053695e-14,
+            "velocity_rigid_kernel": 0.0,
+            "gauge": 9.101169279071615e-16,
+            "volume": 29.3215314335036,
+            "inner": 12.566370614359132,
+            "outer": 50.265482457436526,
+            "historical_velocity_pass": true,
+            "mechanical_invariants_pass": true
+          },
+          {
+            "rank": 8,
+            "coefficients": {
+              "original_velocity": 9.885026185736151e-12,
+              "Q2": 9.879960421534759e-12,
+              "rotation": 7.215607819382153e-12,
+              "absolute_rotation": 7.215607819382153e-12,
+              "pressure_reaction_gauge": 5.505094720343641e-13
+            },
+            "physical_L2_relative": 1.358703990018783e-13,
+            "equation_residual": 4.63474e-14,
+            "iterations": 1,
+            "PSS_aggregate_KiB": 394245.0,
+            "assembly_s": 0.330079,
+            "solve_s": 0.158571,
+            "total_assembly_solve_s": 0.48865000000000003,
+            "audit_original": 4.707093183680305e-14,
+            "force": 1.5568764378255862e-14,
+            "moment": 0.0,
+            "work": 7.759845570096248e-16,
+            "net_force": 2.784707310727135e-14,
+            "DG_relative_to_frozen": 1.1682495248965807e-14,
+            "velocity_rigid_kernel": 0.0,
+            "gauge": 2.3413298240013516e-15,
+            "volume": 29.3215314335036,
+            "inner": 12.566370614359132,
+            "outer": 50.265482457436526,
+            "historical_velocity_pass": true,
+            "mechanical_invariants_pass": true
+          }
+        ]
+      },
+      {
+        "cells": 496,
+        "bitwise_all_rank_operators": true,
+        "operator_sha256_by_rank": [
+          "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7",
+          "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7",
+          "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7",
+          "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7"
+        ],
+        "rows": [
+          {
+            "rank": 1,
+            "coefficients": {
+              "original_velocity": 1.2315131287081756e-10,
+              "Q2": 1.2314326261762765e-10,
+              "rotation": 8.48486781431362e-11,
+              "absolute_rotation": 8.48486781431362e-11,
+              "pressure_reaction_gauge": 5.338733580273836e-12
+            },
+            "physical_L2_relative": 2.6214990483408216e-13,
+            "equation_residual": 1.24583e-14,
+            "iterations": 1,
+            "PSS_aggregate_KiB": 480608.0,
+            "assembly_s": 15.6469,
+            "solve_s": 3.34082,
+            "total_assembly_solve_s": 18.98772,
+            "audit_original": 4.36061337349012e-14,
+            "force": 1.888800176641889e-14,
+            "moment": 0.0,
+            "work": 2.4696283802815537e-15,
+            "net_force": 4.983445156013402e-15,
+            "DG_relative_to_frozen": 2.2349242140111414e-14,
+            "velocity_rigid_kernel": 0.0,
+            "gauge": 7.674264036883204e-15,
+            "volume": 29.321531433507733,
+            "inner": 12.566370614359261,
+            "outer": 50.265482457437045,
+            "historical_velocity_pass": false,
+            "mechanical_invariants_pass": true
+          },
+          {
+            "rank": 2,
+            "coefficients": {
+              "original_velocity": 1.2155267130844684e-10,
+              "Q2": 1.215447725347663e-10,
+              "rotation": 8.352307595145904e-11,
+              "absolute_rotation": 8.352307595145904e-11,
+              "pressure_reaction_gauge": 5.336243818577036e-12
+            },
+            "physical_L2_relative": 2.5890258941762606e-13,
+            "equation_residual": 1.42852e-14,
+            "iterations": 1,
+            "PSS_aggregate_KiB": 530344.0,
+            "assembly_s": 8.34167,
+            "solve_s": 2.51696,
+            "total_assembly_solve_s": 10.858630000000002,
+            "audit_original": 4.336024350334281e-14,
+            "force": 2.5210076479528914e-14,
+            "moment": 0.0,
+            "work": 1.7287398661970867e-15,
+            "net_force": 5.036531616942831e-15,
+            "DG_relative_to_frozen": 2.2391051686387886e-14,
+            "velocity_rigid_kernel": 0.0,
+            "gauge": 9.672176684279256e-15,
+            "volume": 29.321531433507733,
+            "inner": 12.566370614359261,
+            "outer": 50.265482457437045,
+            "historical_velocity_pass": false,
+            "mechanical_invariants_pass": true
+          },
+          {
+            "rank": 4,
+            "coefficients": {
+              "original_velocity": 1.1891161240081355e-10,
+              "Q2": 1.1890390932833655e-10,
+              "rotation": 8.15931759639189e-11,
+              "absolute_rotation": 8.15931759639189e-11,
+              "pressure_reaction_gauge": 5.3318041700870564e-12
+            },
+            "physical_L2_relative": 2.541943239840073e-13,
+            "equation_residual": 1.76964e-14,
+            "iterations": 1,
+            "PSS_aggregate_KiB": 581658.0,
+            "assembly_s": 4.99306,
+            "solve_s": 1.59766,
+            "total_assembly_solve_s": 6.59072,
+            "audit_original": 4.3865967578499476e-14,
+            "force": 1.3492962834012851e-14,
+            "moment": 0.0,
+            "work": 3.704442570422329e-16,
+            "net_force": 6.250275717568522e-15,
+            "DG_relative_to_frozen": 2.2450211855555915e-14,
+            "velocity_rigid_kernel": 0.0,
+            "gauge": 7.922732519412374e-15,
+            "volume": 29.321531433507733,
+            "inner": 12.566370614359261,
+            "outer": 50.265482457437045,
+            "historical_velocity_pass": false,
+            "mechanical_invariants_pass": true
+          },
+          {
+            "rank": 8,
+            "coefficients": {
+              "original_velocity": 1.192993308569327e-10,
+              "Q2": 1.1929156182954224e-10,
+              "rotation": 8.205439395133957e-11,
+              "absolute_rotation": 8.205439395133957e-11,
+              "pressure_reaction_gauge": 5.338182162242511e-12
+            },
+            "physical_L2_relative": 2.5526731795994417e-13,
+            "equation_residual": 1.8049e-14,
+            "iterations": 1,
+            "PSS_aggregate_KiB": 742161.0,
+            "assembly_s": 2.54749,
+            "solve_s": 1.3946,
+            "total_assembly_solve_s": 3.94209,
+            "audit_original": 4.4207258315003106e-14,
+            "force": 1.9283372366037666e-14,
+            "moment": 0.0,
+            "work": 2.099184123239319e-15,
+            "net_force": 4.948023787176557e-15,
+            "DG_relative_to_frozen": 2.2431560190057376e-14,
+            "velocity_rigid_kernel": 0.0,
+            "gauge": 1.0179011054133598e-14,
+            "volume": 29.321531433507733,
+            "inner": 12.566370614359261,
+            "outer": 50.265482457437045,
+            "historical_velocity_pass": false,
+            "mechanical_invariants_pass": true
+          }
+        ]
+      }
+    ],
+    "offline_blocks": {
+      "seconds": 14.937907688319683,
+      "rows": {
+        "factored": {
+          "minres_seconds": 4.315728276968002,
+          "symmetry_probe": 2.378358721972106e-16,
+          "rounds": [
+            {
+              "cumulative_iterations": 203,
+              "residual": 1.7028977186909003e-11,
+              "info": 0
+            }
+          ],
+          "residual_pass": true,
+          "reference_coefficients": {
+            "original_velocity": 3.895353784892681e-12,
+            "Q2": 3.895068791168923e-12,
+            "rotation": 2.8247886855321605e-12,
+            "absolute_rotation": 2.8247886855321605e-12,
+            "pressure_reaction_gauge": 1.9406805700177476e-10
+          },
+          "natural_trace_norm_qualified": false,
+          "scalable_MPI": false
+        },
+        "incomplete_with_coarse": {
+          "minres_seconds": 7.592579357326031,
+          "symmetry_probe": 3.3464937369291894e-18,
+          "rounds": [
+            {
+              "cumulative_iterations": 518,
+              "residual": 6.306975334822138e-11,
+              "info": 0
+            }
+          ],
+          "residual_pass": true,
+          "reference_coefficients": {
+            "original_velocity": 6.207343959492797e-12,
+            "Q2": 6.206199551373569e-12,
+            "rotation": 6.956747808237821e-12,
+            "absolute_rotation": 6.956747808237821e-12,
+            "pressure_reaction_gauge": 1.918652741412359e-10
+          },
+          "natural_trace_norm_qualified": false,
+          "scalable_MPI": false
+        }
+      }
+    },
+    "natural_trace": {
+      "seconds": 10.164501767605543,
+      "rows": {
+        "factored_exact_trace": {
+          "minres_seconds": 2.271519348025322,
+          "symmetry_probe": 2.4001513273103783e-16,
+          "rounds": [
+            {
+              "cumulative_iterations": 104,
+              "residual": 5.576646696234974e-12,
+              "info": 0
+            }
+          ],
+          "residual_pass": true,
+          "reference_coefficients": {
+            "original_velocity": 4.357561823979123e-12,
+            "Q2": 4.357388250240831e-12,
+            "rotation": 2.4144433000405664e-12,
+            "absolute_rotation": 2.4144433000405664e-12,
+            "pressure_reaction_gauge": 2.4353934247976907e-11
+          },
+          "natural_trace_offline_control": true,
+          "scalable_MPI": false
+        },
+        "incomplete_coarse_rational_trace": {
+          "minres_seconds": 4.6243680119514465,
+          "symmetry_probe": 9.250409864150093e-17,
+          "rounds": [
+            {
+              "cumulative_iterations": 301,
+              "residual": 1.4149701525384483e-11,
+              "info": 0
+            }
+          ],
+          "residual_pass": true,
+          "reference_coefficients": {
+            "original_velocity": 2.4516676085175305e-12,
+            "Q2": 2.4514901844888273e-12,
+            "rotation": 1.7690398454843025e-12,
+            "absolute_rotation": 1.7690398454843025e-12,
+            "pressure_reaction_gauge": 1.2589110381566185e-11
+          },
+          "natural_trace_offline_control": true,
+          "scalable_MPI": false
+        }
+      },
+      "trace": {
+        "spectrum": [
+          0.9999999999999772,
+          636.8101675171473
+        ],
+        "dimension": 212,
+        "trace_mass_frobenius_relative": 1.1186667836450442e-16,
+        "relative_spectral_error": 6.166899645965174e-05,
+        "approximation_poles": 24,
+        "SPD_factors": true,
+        "exact_value": "inverse discrete H^-1/2 trace mass",
+        "local_number_of_surface_faces": 216
+      }
+    },
+    "mpi_GAMG_coarse": {
+      "assembly_s": 2.55422,
+      "solve_s": 1.52151,
+      "true_residual": 1.02822,
+      "iterations": 344,
+      "PETSc_reason": -10,
+      "aggregate_PSS_KiB": 1326410.0,
+      "operator_same_as_R12_direct": true,
+      "qualified": false
+    }
+  },
+  "T0_R_D": {
+    "authorial_scope": "option A, spherical Newtonian; Earth-like near-twin independently evolving from already differentiated 210 Ma candidate",
+    "original_T0_R_D_sha256": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+    "original_gate_ratification_preserved": true,
+    "scientific_prerequisites": {
+      "CANON_R_G_SCOPE": {
+        "status": "PASS",
+        "evidence": "Executable R12 scoped certificate. R=6371000 m, Newtonian g=9.82 m/s², derived total mass 5.972016160795889e24 kg. Rotation treated separately."
+      },
+      "CONSERVATIVE_COMPLETE_ELEMENT_ISOTOPE_VOLATILE_STOCK": {
+        "status": "PARTIAL",
+        "evidence": "Six correlated closest-prior LP candidates conserve elements, geography, isotope parent accounting and TEOS charge. Physical species, isotopes, redox and properties remain conditional."
+      },
+      "ALL_PATH_MANTLE_LOCAL_PHASE_AND_MELT": {
+        "status": "BLOCKED",
+        "evidence": "Reduced SLB2011 local solids and hydrous sensitivity qualified only within stated scopes. Hydrous multiphase melting and all-path Gibbs/phase uncertainty remain open."
+      },
+      "ALL_PATH_HOT_CORE_COMPOSITION_EOS": {
+        "status": "BLOCKED",
+        "evidence": "No reproducible common-Gibbs alloy EOS spanning the path; R10/R11 negatives retained and ECAM assessed as source candidate."
+      },
+      "ABSOLUTE_PRESSURE_AND_CMB_GEOMETRY_AUTHORITY": {
+        "status": "PARTIAL",
+        "evidence": "Reference gravity and conditional surface pressures available, while physical atmosphere, sea level and CMB geometry require distinct authority."
+      },
+      "THERMAL_PROFILE_AND_BOUNDARY_SOURCE_AUTHORITY": {
+        "status": "PARTIAL",
+        "evidence": "Two G43 profiles and radiogenic parent power independently accounted, distinct CMB endmember sensitivity. No continuous planetary T profile, phase/latent heat closure, or flux authority."
+      },
+      "INTERFACE_LAWS_OR_JUSTIFIED_BOUNDED_CLOSURE": {
+        "status": "PARTIAL",
+        "evidence": "Thermal sources/loads carried with ownership. Still no validated deep exchange, absolute interface temperatures or chemical transport law for ARCANA."
+      },
+      "PRE_D12_NO_DOUBLE_COUNT": {
+        "status": "PARTIAL",
+        "evidence": "Candidate allocations obey sealed geography and positive reserves. Properties of UNKNOWN/transitional materials still unqualified."
+      }
+    },
+    "preflight_planetary": "CLOSED",
+    "planetary_cases": 0
+  },
+  "prohibited_or_gated_executions": {
+    "planetary_radial": 0,
+    "M01": 0,
+    "physical_spin_up": 0,
+    "canonical_assignment": 0,
+    "global_physical_solve": 0,
+    "new_regional_trajectory": 0,
+    "WORLD_HISTORY_advance": 0,
+    "native_ASPECT": 0,
+    "restart": 0,
+    "atomistic": 0
+  }
+}

@@ -1,3 +1,11 @@
+# Stato corrente — P1-R12, CANON_R_G_SCOPE, T0-R-D e G49-R5 — 2026-11-29
+
+Bundle Git LFS di 511 file verificato da clone fresco, manifest SHA256 `f33ab30ea7acf2d5eed811f7858e994f535a0609580195665fd21c568d4dd243`. Comprende otto solve root-free, tentativi GAMG, quattro incroci A/RHS, scenari, certificato, termochimica e restore. 59 test ripetuti sullo snapshot.
+
+[Handoff](../docs/arcana/R6_T0_P1R12_G49R5_CLOSURE_20261129.md) · [Receipt](../experiments/r6_t0_r12/receipt.json) · [Certificato](../experiments/r6_t0_r12/certificate_CANON_R_G_SCOPE.json) · [Ripristino](../experiments/r6_t0_r12/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/52eb8503bd98382067eb68f36fbe2fbb807c61bd/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — P1-R11, T0-R-D e G49-R4 — 2026-11-29
 
 Bundle Git LFS di 445 file verificato da clone fresco, manifest SHA256 `58b3ad08d1e741b84fbfedd6943f4849862cc8d2d9fec064baf7509e784dcd82`. Comprende geografia e LP, esiti negativi, operatori e mappe MPI, audit della base, controllo SPD e dati ATI derivati. 56 test ripetuti sullo snapshot.
