@@ -1,3 +1,13 @@
+# Stato corrente — Orchestrator-first e proposta R15 — 2026-11-30
+
+L'autore ribadisce che ARCANA è principalmente orchestratore di tool scientifici: riuso di autorità e specialisti validati, adapter e minimo completamento delle lacune, secondo SCIENTIFIC_ENGINE_SUITABILITY_GATE.md già attivo. La risposta affermativa è interpretata come accordo allo sviluppo/qualificazione di G49-E, non alla sua attivazione. S5 FAIL storico, gate alternativo inattivo, ASPECT e restart chiusi.
+
+R15 proposto: riconciliare provider/adapter effettivi, collegare i 13 contratti R14 al core R6, qualificare una slice statica/manufactured end-to-end, valutare solver e provider termodinamici esistenti prima di nuovo codice scientifico, completare replica G49-E e coarse space entro budget. CANON_R_G_SCOPE PASS, T0-R-D 1/8 e preflight chiuso, nessuna nuova ammissione fisica o avanzamento WORLD_HISTORY.
+
+[Decisione e handoff R15](../docs/arcana/R6_ORCHESTRATOR_FIRST_AUTHOR_REAFFIRMATION_R15_HANDOFF_20261130.md)
+
+---
+
 # Stato corrente — chiusura P1-R14, G49-R7, P2-R5 e P3-R4 — 2026-11-30
 
 Le sei suddivisioni elementali-isotopiche dirette a T0 passano come candidati. L'inversione di stock successivi e gli stock dei figli restano aperti. G49 GAMG supera le sonde grazie ai bound per livello, ma MINRES raggiunge il limite di 650 iterazioni con residuo 5,753×10⁻⁶. Il criterio S5 e la proposta inattiva sono conservati. Il modello HWR2 non chiude l'accumulo per strato al nodo 38687. Il nodo 41955 mantiene il bilancio PRE. Tredici contratti WorldSim sono verificati su fixture. CANON_R_G_SCOPE PASS, preflight T0-R-D, ASPECT nativo e restart chiusi. Zero avanzamento fisico.
