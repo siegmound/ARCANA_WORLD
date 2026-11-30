@@ -1,3 +1,11 @@
+# Stato corrente — R15 orchestrator-first — 2026-11-30
+
+La slice può essere riusata dove supporto e lineage sono gli stessi. La portata fisica richiede input climatici, storage, connettività e confini governati. La qualificazione G49-E resta separata dalla review di attivazione. Per la termodinamica restano aperti il Gibbs multicomponente del nucleo e il comparatore di fusione idrata sul bulk ARCANA. ASPECT nativo e restart chiusi.
+
+[Chiusura](../docs/arcana/R6_ORCHESTRATOR_FIRST_R15_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r15/receipt.json) · [Ripristino](../experiments/r6_t0_r15/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/cb9859a01d41766f1dd23a5382115c7c60bbcc3b/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — chiusura P1-R14, G49-R7, P2-R5 e P3-R4 — 2026-11-30
 
 R14 archiviato. Restano da autorizzare le prove su efficacia del coarse space e dei modi quasi nulli, la replica indipendente completa di quadratura e la chiusura fisica di inventari, fasi, EOS, confini e storage oceanico. I contratti WorldSim richiedono provider fisici e domini governati per qualunque scambio reale.

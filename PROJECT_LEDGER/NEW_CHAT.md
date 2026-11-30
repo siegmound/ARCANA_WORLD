@@ -1,3 +1,15 @@
+# Stato corrente — R15 orchestrator-first — 2026-11-30
+
+R15 riusa l’adapter geologico SOURCE nella slice passata da scambio R14, ProviderRegistry, DomainStateEnvelope e provenienza a HistoryStore sperimentale. Tre celle interrogabili, una UNKNOWN. GSW 3.6.23 passa la verifica TEOS-10 su coupon statico. Le masse superano il confronto uniforme di 0,89–4,97% a volume fisso.
+
+G49-E completa quadratura indipendente e postflight di 62 e 496 celle a 1/2/4/8 rank. S5 rimane FAIL sulla mesh grande. La variante GAMG a tre modi supera le sonde e fallisce il residuo a 650 iterazioni. Il gate alternativo è inattivo. T0-R-D resta 1/8 con preflight chiuso e CANON_R_G_SCOPE PASS.
+
+La slice può essere riusata dove supporto e lineage sono gli stessi. La portata fisica richiede input climatici, storage, connettività e confini governati. La qualificazione G49-E resta separata dalla review di attivazione. Per la termodinamica restano aperti il Gibbs multicomponente del nucleo e il comparatore di fusione idrata sul bulk ARCANA. ASPECT nativo e restart chiusi.
+
+[Chiusura](../docs/arcana/R6_ORCHESTRATOR_FIRST_R15_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r15/receipt.json) · [Ripristino](../experiments/r6_t0_r15/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/cb9859a01d41766f1dd23a5382115c7c60bbcc3b/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — chiusura P1-R14, G49-R7, P2-R5 e P3-R4 — 2026-11-30
 
 Le sei suddivisioni elementali-isotopiche dirette a T0 passano come candidati. L'inversione di stock successivi e gli stock dei figli restano aperti. G49 GAMG supera le sonde grazie ai bound per livello, ma MINRES raggiunge il limite di 650 iterazioni con residuo 5,753×10⁻⁶. Il criterio S5 e la proposta inattiva sono conservati. Il modello HWR2 non chiude l'accumulo per strato al nodo 38687. Il nodo 41955 mantiene il bilancio PRE. Tredici contratti WorldSim sono verificati su fixture. CANON_R_G_SCOPE PASS, preflight T0-R-D, ASPECT nativo e restart chiusi. Zero avanzamento fisico.

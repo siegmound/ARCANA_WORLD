@@ -1,3 +1,13 @@
+# Stato corrente — R15 orchestrator-first — 2026-11-30
+
+R15 riusa l’adapter geologico SOURCE nella slice passata da scambio R14, ProviderRegistry, DomainStateEnvelope e provenienza a HistoryStore sperimentale. Tre celle interrogabili, una UNKNOWN. GSW 3.6.23 passa la verifica TEOS-10 su coupon statico. Le masse superano il confronto uniforme di 0,89–4,97% a volume fisso.
+
+G49-E completa quadratura indipendente e postflight di 62 e 496 celle a 1/2/4/8 rank. S5 rimane FAIL sulla mesh grande. La variante GAMG a tre modi supera le sonde e fallisce il residuo a 650 iterazioni. Il gate alternativo è inattivo. T0-R-D resta 1/8 con preflight chiuso e CANON_R_G_SCOPE PASS.
+
+[Chiusura](../docs/arcana/R6_ORCHESTRATOR_FIRST_R15_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r15/receipt.json) · [Ripristino](../experiments/r6_t0_r15/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/cb9859a01d41766f1dd23a5382115c7c60bbcc3b/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — Orchestrator-first e proposta R15 — 2026-11-30
 
 L'autore ribadisce che ARCANA è principalmente orchestratore di tool scientifici: riuso di autorità e specialisti validati, adapter e minimo completamento delle lacune, secondo SCIENTIFIC_ENGINE_SUITABILITY_GATE.md già attivo. La risposta affermativa è interpretata come accordo allo sviluppo/qualificazione di G49-E, non alla sua attivazione. S5 FAIL storico, gate alternativo inattivo, ASPECT e restart chiusi.

@@ -1,3 +1,11 @@
+# Stato corrente — R15 orchestrator-first — 2026-11-30
+
+Bundle Git LFS ripristinato da un nuovo download, 123 file, manifest SHA256 `010f688011bc29c6e38e2d1dcc7668dc39aecf02b98c9df9ba8daa127c275086`. 73 test passati. Riprodotti byte per byte slice, GSW e postflight MPI.
+
+[Chiusura](../docs/arcana/R6_ORCHESTRATOR_FIRST_R15_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r15/receipt.json) · [Ripristino](../experiments/r6_t0_r15/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/cb9859a01d41766f1dd23a5382115c7c60bbcc3b/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — chiusura P1-R14, G49-R7, P2-R5 e P3-R4 — 2026-11-30
 
 Bundle Git LFS, 90 file verificati da clone fresco, manifest SHA256 `aadf3bb797d4ef9af72685f0bbbdcffd8fada4e737e6c68db11362c36bd3b8a8`. Riprodotti byte per byte inventario, postflight G49 e audit termico. 69 test passati, incluso timeout e cleanup.
