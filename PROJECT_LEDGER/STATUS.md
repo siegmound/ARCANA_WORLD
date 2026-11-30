@@ -1,3 +1,11 @@
+# Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
+
+G49-E resta attivo nello scope certificato. Sei nuove configurazioni FGMRES passano e 496 celle/1 rank fallisce due soglie sui coefficienti. Il bilancio T0 dimostra un minimo isotopico superiore alla disponibilità globale di U e Th in tutti i sei dossier congelati. I candidati prioritari sono ExoPlaSim e NEMO Ocean. Beyer v3 passa su 12 mesi in una cella. Fastscapelib verifica un nuovo raffinamento manufactured con UNKNOWN conservato. CANON_R_G_SCOPE PASS, T0-R-D chiuso a 1/8 e WORLD_HISTORY a T0.
+
+[Chiusura](../docs/arcana/R6_INITIAL_WORLD_R19_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r19/receipt.json) · [Ripristino](../experiments/r6_t0_r19/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e94e99ff3b05424e0313b5e515b359d1e6395498/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
 
 G49-E è attivo tramite binding eseguibile nello scope R14/R16 ratificato. S5 conserva FAIL a 10⁻¹⁰. FGMRES/BoomerAMG passa sul singolo sistema manufactured a 496 celle e 4 rank. SPD e scalabilità restano non qualificate. Il checkpoint del coupon Fastscapelib è recuperabile e riproducibile, con piano a fattore 2 che produce solo geometria. BIOME4 è ricostruito su FAIR dal sorgente fissato e resta a 0/12. CANON_R_G_SCOPE PASS, T0-R-D chiuso a 1/8 e WORLD_HISTORY a T0.

@@ -1,3 +1,11 @@
+# Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
+
+Bundle R19 con inventario SHA-256 esatto, postflight MPI e telemetria, closure T0, preflight dei provider, coupon Beyer, conversioni GSW e archivio HistoryStore raffinato. Conservati tentativi negativi e verifica di restore su download Git LFS.
+
+[Chiusura](../docs/arcana/R6_INITIAL_WORLD_R19_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r19/receipt.json) · [Ripristino](../experiments/r6_t0_r19/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e94e99ff3b05424e0313b5e515b359d1e6395498/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
 
 Bundle R18 con 224 file e inventario SHA‑256 esatto. Contiene binding G49-E, certificato padre, log MPI e postflight FGMRES, checkpoint e recipe, tentativi negativi, evidenza di compilazione BIOME4, schema Beyer e prerequisiti NEMO. Nuovo download e restore verificati.

@@ -14,8 +14,8 @@ from g48_sparse import basis,quadrature
 PIN=json.loads((HERE/"trace_pin.json").read_text())
 
 
-def make_trace(source, export=None):
-    mesh=amr(4)
+def make_trace(source, export=None, *, base=4):
+    mesh=amr(base)
     Lift=sp.load_npz(source/"trace_lift.npz").tocsr()
     M=sp.load_npz(source/"trace_L2_mass.npz").tocsc()
     nx=M.shape[0]

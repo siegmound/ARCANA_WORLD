@@ -1,3 +1,11 @@
+# Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
+
+R19 circoscrive il difetto degli inventari U/Th, mappa il percorso fisico indipendente e chiude le prove dei provider negli scope numerici descritti. Restano aperti qualifica nativa e scalabile, ammissione T0, clima fisico, produzione BIOME4 e avanzamento WorldHistory. Deep conserva la sua autorità.
+
+[Chiusura](../docs/arcana/R6_INITIAL_WORLD_R19_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r19/receipt.json) · [Ripristino](../experiments/r6_t0_r19/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e94e99ff3b05424e0313b5e515b359d1e6395498/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
 
 Chiusura R18 per G49-E nello scope ratificato, FGMRES sul sistema manufactured e recupero sperimentale a fattore 2. Restano aperti qualifica scalabile, ammissione fisica, checkpoint fisico, produzione BIOME4, termica oceanica e comparatori di fusione. Il nucleo efficace resta inattivo.

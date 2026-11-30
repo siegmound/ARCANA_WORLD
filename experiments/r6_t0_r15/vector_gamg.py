@@ -12,8 +12,8 @@ from quadrature import amr
 from g48_sparse import restrictions
 
 
-def constrained_modes(path, count=6):
-    cells=amr(4)
+def constrained_modes(path, count=6, *, base=4):
+    cells=amr(base)
     C,maps,_=restrictions(cells,2)
     coordinates=np.empty((C.shape[0],3))
     ref=np.array(list(product((-1.,0.,1.),repeat=3)))
@@ -27,7 +27,7 @@ def constrained_modes(path, count=6):
     rigid=np.concatenate((np.broadcast_to(np.eye(3),(len(points),3,3)),
                           np.cross(np.eye(3)[None,:,:],points[:,None,:]).transpose((0,2,1))),axis=2)
     Q,R=np.linalg.qr(rigid.reshape(-1,6))
-    assert Q.shape==(12678,6) and abs(np.diag(R)).min()>1.
+    assert Q.shape==(3*C.shape[1],6) and abs(np.diag(R)).min()>1.
     np.savetxt(path,Q[:,:count],fmt="%.17g")
 
 

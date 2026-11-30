@@ -5,6 +5,7 @@ import sys
 
 import numpy as np
 from scipy import sparse
+from scipy.sparse.linalg import splu
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE.parent/x) for x in ("r6_t0_r13","r6_t0_r12","r6_t0_r16")]
@@ -26,8 +27,9 @@ def weighted(x, ref, metric):
     return float(np.sqrt(max(0., err)) / max(1., np.sqrt(max(0., norm))))
 
 
-def postflight(folder, r11, r12, r13, r15, oracle, phase):
-    source = sealed(r12, "mpi/state_4_4.petsc", PIN["R12_manifest"])
+def postflight(folder, r11, r12, r13, r15, oracle, phase, *, base=4, rank=4):
+    cells, oracle_folder = {2:(62,"oracle"),4:(496,"oracle_full")}[base]
+    source = sealed(r12, f"mpi/state_{base}_{rank}.petsc", PIN["R12_manifest"])
     A, b = petsc(source)
     raw = read_state(folder/"fgmres.state", A.shape[0])
     residual = A.astype(np.longdouble) @ raw.astype(np.longdouble) - b
@@ -36,14 +38,18 @@ def postflight(folder, r11, r12, r13, r15, oracle, phase):
         with dump.open("x") as stream:
             np.savetxt(stream, np.column_stack((np.zeros_like(b), b, raw, residual)), fmt="%.17g")
         return
-    ref = np.load(sealed(r12, "G49_G49_refined.npy", PIN["R12_manifest"])).astype(float)
-    hist = np.load(sealed(oracle, "oracle_full/4_state.npy", S5))
-    dg = load(sealed(oracle, "oracle_full/4.json", S5))["DG_residual"]
-    layout = load(sealed(r11, "s5_496/layout.json", R11))
+    if base == 4:
+        ref = np.load(sealed(r12,"G49_G49_refined.npy",PIN["R12_manifest"])).astype(float)
+    else:
+        from accuracy import refine
+        ref = refine(A.astype(np.longdouble),b,splu(A.tocsc(),permc_spec="MMD_AT_PLUS_A"))[0].astype(float)
+    hist = np.load(sealed(oracle, f"{oracle_folder}/{base}_state.npy", S5))
+    dg = load(sealed(oracle, f"{oracle_folder}/{base}.json", S5))["DG_residual"]
+    layout = load(sealed(r11, f"s5_{cells}/layout.json", R11))
     nv, p, g = layout["nv"], layout["nv"] + layout["npres"], len(b)-4
-    M, P, T = [sparse.load_npz(sealed(r11,f"s5_496/{name}.npz",R11))
+    M, P, T = [sparse.load_npz(sealed(r11,f"s5_{cells}/{name}.npz",R11))
                for name in ("velocity_mass","pressure_mass","trace_L2_mass")]
-    K = sparse.load_npz(sealed(r15,"quadrature/A496_q24.npz",PIN["R15_manifest"]))[:nv,:nv]
+    K = sparse.load_npz(sealed(r15,f"quadrature/A{cells}_q24.npz",PIN["R15_manifest"]))[:nv,:nv]
     native = dict(zip(AUDIT, map(float,np.loadtxt(dump.with_suffix(".txt.audit"))), strict=True))
     limits = load(HERE.parent/"r6_t0_r14/g49_equivalence_proposed.json")
     indices = {"Q2":slice(0,nv-3),"rotation":slice(nv-3,nv),"pressure":slice(nv,p),

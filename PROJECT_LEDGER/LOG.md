@@ -1,3 +1,11 @@
+# Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
+
+R19 verifica sette nuovi slot FGMRES, due budget isotopici globali, il coupon Beyer v3 a 12 mesi, 18 conversioni GSW e il ciclo refined Fastscapelib. Nessuna nuova integrazione fisica. Il download LFS verifica 309 file e 147 test FAIR con un warning BurnMan di deprecazione.
+
+[Chiusura](../docs/arcana/R6_INITIAL_WORLD_R19_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r19/receipt.json) · [Ripristino](../experiments/r6_t0_r19/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e94e99ff3b05424e0313b5e515b359d1e6395498/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
 
 R18 ha vincolato gli hash della ratifica e del certificato, aggiunto la prova FGMRES con postflight, verificato replay e piano sperimentale a fattore 2 e ricompilato BIOME4 senza lanciarlo. Il controllo Beyer ha usato intervalli HTTP. Il download LFS ha ripristinato 224 file e i 145 test FAIR passano con un warning BurnMan di deprecazione.

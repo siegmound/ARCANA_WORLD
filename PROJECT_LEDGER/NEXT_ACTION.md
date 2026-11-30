@@ -1,3 +1,11 @@
+# Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
+
+Il join tra stock elementale e isotopico richiede un riferimento alla stessa epoca e una nuova evidenza per qualunque modifica degli stock. T0-M può qualificare input 3D con autorità propria nei limiti del supporto. Per il solver rimane il difetto sui coefficienti a 496 celle/1 rank. Per ASPECT servono lʼadapter e una qualifica nativa distinta. Non risultano in FAIR gli array P7S. Gli input termici e idrologici per ExoPlaSim e NEMO restano da governare.
+
+[Chiusura](../docs/arcana/R6_INITIAL_WORLD_R19_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r19/receipt.json) · [Ripristino](../experiments/r6_t0_r19/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e94e99ff3b05424e0313b5e515b359d1e6395498/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
 
 Il candidato FGMRES dispone di un postflight su un singolo sistema e non estende lo scope G49-E. Per un raffinamento fisico servono checkpoint, confini e provider compatibili. Il nuovo schema Beyer consente una futura verifica puntuale di cloud e sole dopo il join di coordinate e maschere. Restano scoperte le matrici P7S e i dati Krapp storici nella custodia FAIR. Per lʼoceano servono geometria, inizializzazione T/S e forcing termico NEMO governati. Song e Chen restano UNBOUNDED sulle proprietà non coperte.

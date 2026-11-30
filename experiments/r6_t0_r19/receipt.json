@@ -1,0 +1,329 @@
+{
+  "status": "CAMPAIGN_DOCUMENTED_AND_RESTORED",
+  "date_Europe_Rome": "2026-11-30",
+  "baseline": "4eaa299cbbb108b76132f7da7139c5455b0930ab",
+  "evidence": {
+    "root": "R6_T0_P1R19_20261130_NEW01",
+    "manifest_sha256": "5c8a0b805d523430bc96e381f5e55d549a98cf81f60713fba4cd9509ac61b297",
+    "files": 309,
+    "bytes": 8494370,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r19-20261130-new01",
+    "commit": "e94e99ff3b05424e0313b5e515b359d1e6395498",
+    "archive": "r19.tar.zst",
+    "archive_sha256": "6a761464ad0d1e70cae689007bcad845991ac1381e0ab158d36e1271ead93df4",
+    "archive_bytes": 2407869,
+    "from_fresh_GitHub_LFS": true,
+    "tests": 147,
+    "warnings": 1,
+    "fresh_tests_log_sha256": "62f0d34ffcd93644c06e23142877ebb9c8d98c5ebe05116ccac17b172161b43c",
+    "process_and_semaphore_check": {
+      "MPI_processes": 0,
+      "POSIX_semaphores": 0,
+      "SysV_semaphores": 0
+    }
+  },
+  "G49_E": {
+    "activation": "ACTIVE_CERTIFIED_SCOPE",
+    "historical_S5": "FAIL",
+    "historical_threshold": 1e-10,
+    "recertified": 0
+  },
+  "FGMRES": {
+    "new_pass": 6,
+    "new_fail": 1,
+    "R18_reused": 1,
+    "measurements": [
+      {
+        "cells": 62,
+        "rank": 1,
+        "reused_R18": false,
+        "verdict": "PASS_BOUNDED_FGMRES",
+        "residual": 9.535676933314322e-15,
+        "failed_clauses": {},
+        "iterations": 356,
+        "setup_s": 0.08411302600000001,
+        "probe_and_solve_s": 1.038108748,
+        "PETSc_KSPSolve_event_max_s": 1.0154,
+        "supervised_wall_s": 1.7783441618084908,
+        "peak_pss_bytes": 80830464,
+        "total_messages": 0,
+        "total_MPI_message_bytes": 0,
+        "MPI_reductions_rank_max": 0,
+        "live_processes": [],
+        "sampled_cpu_affinity": [
+          "0,64",
+          "0-127",
+          "4"
+        ]
+      },
+      {
+        "cells": 62,
+        "rank": 2,
+        "reused_R18": false,
+        "verdict": "PASS_BOUNDED_FGMRES",
+        "residual": 9.900268836428915e-15,
+        "failed_clauses": {},
+        "iterations": 400,
+        "setup_s": 0.141030822,
+        "probe_and_solve_s": 0.804605853,
+        "PETSc_KSPSolve_event_max_s": 0.77993,
+        "supervised_wall_s": 1.5912097580730915,
+        "peak_pss_bytes": 92338176,
+        "total_messages": 1317,
+        "total_MPI_message_bytes": 9576000,
+        "MPI_reductions_rank_max": 9563,
+        "live_processes": [],
+        "sampled_cpu_affinity": [
+          "0,64",
+          "0-127",
+          "1,65",
+          "4,8"
+        ]
+      },
+      {
+        "cells": 62,
+        "rank": 4,
+        "reused_R18": false,
+        "verdict": "PASS_BOUNDED_FGMRES",
+        "residual": 8.657222620044971e-15,
+        "failed_clauses": {},
+        "iterations": 452,
+        "setup_s": 0.124469707,
+        "probe_and_solve_s": 0.664445096,
+        "PETSc_KSPSolve_event_max_s": 0.64373,
+        "supervised_wall_s": 1.364921946078539,
+        "peak_pss_bytes": 119382016,
+        "total_messages": 7245,
+        "total_MPI_message_bytes": 19780000,
+        "MPI_reductions_rank_max": 10710,
+        "live_processes": [],
+        "sampled_cpu_affinity": [
+          "0,64",
+          "0-127",
+          "1,65",
+          "2,66",
+          "3,67",
+          "4,8,12,16"
+        ]
+      },
+      {
+        "cells": 62,
+        "rank": 8,
+        "reused_R18": false,
+        "verdict": "PASS_BOUNDED_FGMRES",
+        "residual": 9.562778917606977e-15,
+        "failed_clauses": {},
+        "iterations": 440,
+        "setup_s": 0.15734526599999998,
+        "probe_and_solve_s": 0.612383864,
+        "PETSc_KSPSolve_event_max_s": 0.58854,
+        "supervised_wall_s": 1.7993911392986774,
+        "peak_pss_bytes": 179690496,
+        "total_messages": 26130,
+        "total_MPI_message_bytes": 31060000,
+        "MPI_reductions_rank_max": 10440,
+        "live_processes": [],
+        "sampled_cpu_affinity": [
+          "0,64",
+          "0-127",
+          "1,65",
+          "2,66",
+          "3,67",
+          "4,68",
+          "4,8,12,16,20,24,28,32",
+          "5,69",
+          "6,70",
+          "7,71"
+        ]
+      },
+      {
+        "cells": 496,
+        "rank": 1,
+        "reused_R18": false,
+        "verdict": "FAIL_POSTFLIGHT",
+        "residual": 1.0976955283994542e-14,
+        "failed_clauses": {
+          "same_operator_Q2": 1.0113786085446947e-10,
+          "same_operator_velocity_joint": 1.0114423755984878e-10
+        },
+        "iterations": 390,
+        "setup_s": 1.510937666,
+        "probe_and_solve_s": 47.369833184,
+        "PETSc_KSPSolve_event_max_s": 47.209,
+        "supervised_wall_s": 49.49334156513214,
+        "peak_pss_bytes": 388214784,
+        "total_messages": 0,
+        "total_MPI_message_bytes": 0,
+        "MPI_reductions_rank_max": 0,
+        "live_processes": [],
+        "sampled_cpu_affinity": [
+          "0,64",
+          "0-127",
+          "4"
+        ]
+      },
+      {
+        "cells": 496,
+        "rank": 2,
+        "reused_R18": false,
+        "verdict": "PASS_BOUNDED_FGMRES",
+        "residual": 1.0055984582861068e-14,
+        "failed_clauses": {},
+        "iterations": 448,
+        "setup_s": 2.166064808,
+        "probe_and_solve_s": 27.528828481,
+        "PETSc_KSPSolve_event_max_s": 27.381,
+        "supervised_wall_s": 30.37067310884595,
+        "peak_pss_bytes": 451480576,
+        "total_messages": 1463,
+        "total_MPI_message_bytes": 70680000,
+        "MPI_reductions_rank_max": 10620,
+        "live_processes": [],
+        "sampled_cpu_affinity": [
+          "0,64",
+          "0-127",
+          "1,65",
+          "4,8"
+        ]
+      },
+      {
+        "cells": 496,
+        "rank": 4,
+        "reused_R18": true,
+        "verdict": "PASS_BOUNDED_FGMRES",
+        "residual": 9.608266845809965e-15,
+        "failed_clauses": {},
+        "iterations": 548,
+        "setup_s": 2.256733813,
+        "probe_and_solve_s": 15.111508225,
+        "PETSc_KSPSolve_event_max_s": 14.967,
+        "supervised_wall_s": 18.04223833605647,
+        "peak_pss_bytes": 710359040,
+        "total_messages": 8697,
+        "total_MPI_message_bytes": 132600000,
+        "MPI_reductions_rank_max": 12820,
+        "live_processes": [],
+        "sampled_cpu_affinity": [
+          "0-127",
+          "4,20,36,52"
+        ]
+      },
+      {
+        "cells": 496,
+        "rank": 8,
+        "reused_R18": false,
+        "verdict": "PASS_BOUNDED_FGMRES",
+        "residual": 1.3430538255686152e-14,
+        "failed_clauses": {},
+        "iterations": 472,
+        "setup_s": 1.429996659,
+        "probe_and_solve_s": 9.769427702,
+        "PETSc_KSPSolve_event_max_s": 9.6496,
+        "supervised_wall_s": 11.9950165823102,
+        "peak_pss_bytes": 1164611584,
+        "total_messages": 27450,
+        "total_MPI_message_bytes": 160400000,
+        "MPI_reductions_rank_max": 11150,
+        "live_processes": [],
+        "sampled_cpu_affinity": [
+          "0,64",
+          "0-127",
+          "1,65",
+          "2,66",
+          "3,67",
+          "4,68",
+          "4,8,12,16,20,24,28,32",
+          "5,69",
+          "6,70",
+          "7,71"
+        ]
+      }
+    ]
+  },
+  "ASPECT": "NATIVE_GATE_CLOSED",
+  "MINRES_BoomerAMG": "UNQUALIFIED",
+  "T0": {
+    "report": "T0_final.json",
+    "frozen_candidates": 6,
+    "infeasible_joint_stock": 6,
+    "nominal_global_stock_budget": {
+      "K": {
+        "parent_minimum_kg": 1.2841809478178147e+17,
+        "entire_element_stock_kg": 9.555225857273423e+20,
+        "signed_gap_kg": -9.553941676325605e+20,
+        "relative_gap": -0.999865604333482
+      },
+      "U": {
+        "parent_minimum_kg": 9.266726946257282e+16,
+        "entire_element_stock_kg": 8.958024241193834e+16,
+        "signed_gap_kg": 3087027050634480.0,
+        "relative_gap": 0.034461025863701755
+      },
+      "Th": {
+        "parent_minimum_kg": 3.318937802465195e+17,
+        "entire_element_stock_kg": 3.284608888437739e+17,
+        "signed_gap_kg": 3432891402745600.0,
+        "relative_gap": 0.010451446486763874
+      }
+    }
+  },
+  "climate": {
+    "selected_candidates": [
+      "ExoPlaSim 3.4.2 atmospheric envelope and intermediate-complexity forcing candidate",
+      "NEMO Ocean 4.2.0 regional/vertical thermal refinement candidate"
+    ],
+    "candidate_installations": 0,
+    "candidate_model_executions": 0,
+    "Beyer_figshare": "10.6084/m9.figshare.12293345.v3",
+    "Beyer_months": 12,
+    "Beyer_bytes": 27628444,
+    "p7s_profile_arrays_recovered": 0,
+    "BIOME4_eligible_anchors": 0
+  },
+  "ocean": {
+    "GSW_temperature_roundtrips": 18,
+    "frozen_inventories": 6,
+    "new_GSW_solves": 0,
+    "physical_admission": false
+  },
+  "refinement": {
+    "checkpoint_id": "r6checkpoint_95e031d9ce253db14d17a588929e233f563f46abb5a3e142c00a121d1e702813",
+    "previous_state_id": "r6state_6bca559cb5050910885f4a1e6758c9ade0f5acbf3e638d0b22d7947cafb86ed0",
+    "new_state_id": "r6state_698d57481f663ada3f3012a35ea90c6336f79b5dfef6f0c1e8adf993b47060a4",
+    "children": 12,
+    "unknown_children": 4,
+    "verdict": "PASS_NEW_REFINED_MANUFACTURED_EXECUTION",
+    "physical_trajectory": false
+  },
+  "thermodynamics": {
+    "new_Song_Chen_searches": 0,
+    "evidence": "R16\u2013R18 retained",
+    "comparisons": "UNBOUNDED",
+    "core_effective": "PROPOSED_INACTIVE",
+    "model": "Existing BurnMan scope, MAGEMin/Perple_X accepted only for demonstrably matched cases",
+    "M01": 0
+  },
+  "matrix": {
+    "assessment_baseline_providers": 20,
+    "sha256": "259bfa5a27228389301f878f0bac638bce3c72a63396b9b5dfca6c8e5daf5946"
+  },
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": {
+    "preflight": "CLOSED",
+    "verified": 1,
+    "required": 8
+  },
+  "zero_activity": {
+    "M01": 0,
+    "planetary_integrations": 0,
+    "spin_up": 0,
+    "global_physical_solve": 0,
+    "ASPECT_native": 0,
+    "physical_restart": 0,
+    "canonical_assignments": 0,
+    "regional_trajectories": 0,
+    "BIOME4_production": 0,
+    "WORLD_HISTORY_progress": 0
+  }
+}
