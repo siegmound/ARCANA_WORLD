@@ -1,3 +1,11 @@
+# Stato corrente — chiusura P1-R14, G49-R7, P2-R5 e P3-R4 — 2026-11-30
+
+Bundle Git LFS, 90 file verificati da clone fresco, manifest SHA256 `aadf3bb797d4ef9af72685f0bbbdcffd8fada4e737e6c68db11362c36bd3b8a8`. Riprodotti byte per byte inventario, postflight G49 e audit termico. 69 test passati, incluso timeout e cleanup.
+
+[Chiusura](../docs/arcana/R6_T0_P1R14_G49R7_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r14/receipt.json) · [Ripristino](../experiments/r6_t0_r14/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/9c2619809da8cf8dd10c2378bde32deeb31ee5a1/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — chiusura P1-R13, P2, P3 e G49-R6 — 2026-11-30
 
 Bundle Git LFS verificato da clone fresco con 242 file indicizzati, manifest SHA256 `470d3aadad2d7d3282dbdce28978885b243bb6963074d2dff23960ac44f73f8d`. Postflight e audit statico riprodotti dal download. 64 test superati, con il timeout dei worker verificato e nessun processo o semaforo residuo.

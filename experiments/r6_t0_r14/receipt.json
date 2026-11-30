@@ -1,0 +1,200 @@
+{
+  "status": "CAMPAIGN_DOCUMENTED_AND_RESTORED",
+  "date_Europe_Rome": "2026-11-30",
+  "baseline": "d184aeb7e7928d275f5cbc244f5d84cec3ea04b3",
+  "code": "84d4725fa66d327d58cfd8392d117aaeb4ffaa0e",
+  "evidence": {
+    "root": "R6_T0_P1R14_G49R7_20261130_NEW01",
+    "manifest_sha256": "aadf3bb797d4ef9af72685f0bbbdcffd8fada4e737e6c68db11362c36bd3b8a8",
+    "files": 90,
+    "bytes": 29771891,
+    "exact_inventory_and_every_sha256": true,
+    "commit": "9c2619809da8cf8dd10c2378bde32deeb31ee5a1",
+    "branch": "evidence/r6-t0-p1r14-g49r7-20261130-new01",
+    "archive": "r14.tar.zst",
+    "archive_sha256": "3cedc872f8a3a75d7cf815ea70e874c76483c17c1b63e6745432668640114459",
+    "archive_bytes": 9768629,
+    "from_new_GitHub_LFS_download": true,
+    "byte_exact_recomputed": {
+      "isotope.json": "5b5d3ad5b8c4d65debbcfde6eed2b0b68da6b4b86ad28d278e6273c3c3e02dd0",
+      "thermal.json": "ca17e80e6f542cd772befbc31b66b87a7ca104281497f10c0d92dec80302c881",
+      "g49_audit_final.json": "01cf3fd41614014d34356106237654c2a0d9836766617e91ffff1cb6ed0be12a"
+    },
+    "restore_tests": 69,
+    "restore_warnings": 1,
+    "restore_test_log_sha256": "71dbf89005d60afbd513b4ceaa1bdd1874dbedde9bf18eb50b3b1a7db1fa8648",
+    "residual_run_processes": 0,
+    "residual_SysV_semaphores": 0,
+    "residual_user_POSIX_semaphores": 0
+  },
+  "G49": {
+    "probe": {
+      "linearity": 5.793640879817551e-16,
+      "symmetry": 3.9115626612571214e-17,
+      "positivity_min_sample": 78630.13714169693,
+      "setup_s": 0.296238534,
+      "probe_and_solve_s": 0.10274684899999997,
+      "aggregate_PSS_KiB": 197593,
+      "reason": 0,
+      "iterations": 0,
+      "relative_original_residual": -1
+    },
+    "solve": {
+      "linearity": 5.781044350451817e-16,
+      "symmetry": 3.9115626612571214e-17,
+      "positivity_min_sample": 78630.13714169693,
+      "setup_s": 0.5039321,
+      "probe_and_solve_s": 3.26295645,
+      "aggregate_PSS_KiB": 197770,
+      "reason": -3,
+      "iterations": 650,
+      "relative_original_residual": 5.753073362331815e-06
+    },
+    "independent_original_residual": 5.75307336187649e-06,
+    "comparison_same_frozen": {
+      "original_velocity": 0.21619789617178645,
+      "Q2": 0.21618371036893405,
+      "rotation": 0.14920916354518188,
+      "absolute_rotation": 0.14920916354518188,
+      "pressure_reaction_gauge": 0.00045954664231302945
+    },
+    "spectrum_bounds": {
+      "1": [
+        3.693448622768714,
+        0.36934523162173366,
+        3.6934523162173365
+      ],
+      "2": [
+        9.184868611817427,
+        0.9184877796686038,
+        9.184877796686038
+      ]
+    },
+    "independent_fine_row_bound": 9.184868611817159,
+    "MPI_message_count_PETSc": 112400.0,
+    "MPI_reductions_PETSc": 15340.0,
+    "smoother_residual_formula": "r3(lambda)=T3((h+l-2 lambda)/(h-l))/T3((h+l)/(h-l)); |r3|<1 for 0<lambda<=row_bound",
+    "multigrid_energy_formula": "2B-BAB plus (I-BA) P C P^T (I-AB); coarse Jacobi is positive",
+    "proof_scope": "SPD Galerkin levels when interpolation has full column rank; empirical action verified on the frozen hierarchy",
+    "staged_pressure_and_rational": "NOT_RUN_RESIDUAL_GATE",
+    "historical_gate": "FAIL",
+    "full_independent_replica_complete": false,
+    "alternative_active": false,
+    "smoother_hierarchy": [
+      {
+        "level": 0,
+        "dofs": 4,
+        "symmetric_defect": 2.4997813786751275e-16,
+        "minimum_diagonal": 0.01654608763891473,
+        "row_bound_recorded": 1.8721110030722592,
+        "row_bound_independent": 1.872111003072258,
+        "minimum_coarse_eigenvalue": 0.006471576425816859
+      },
+      {
+        "level": 1,
+        "dofs": 304,
+        "symmetric_defect": 1.8856410290078426e-16,
+        "minimum_diagonal": 0.08214176778315524,
+        "row_bound_recorded": 3.693448622768714,
+        "row_bound_independent": 3.6934486227686096,
+        "galerkin_relative": 4.763994560471151e-16,
+        "sigma_min_interpolation": 0.3843994224701934,
+        "sigma_max_interpolation": 0.9839611838640131
+      },
+      {
+        "level": 2,
+        "dofs": 12678,
+        "symmetric_defect": 0.0,
+        "minimum_diagonal": 0.09467860020397526,
+        "row_bound_recorded": 9.184868611817427,
+        "row_bound_independent": 9.184868611817159,
+        "galerkin_relative": 3.628316812433812e-16,
+        "sigma_min_interpolation": 0.564322467539138,
+        "sigma_max_interpolation": 1.0064568553469628
+      }
+    ]
+  },
+  "P1": {
+    "direct_T0_candidate_fit_count": 6,
+    "independent_full_chemistry_error": "UNBOUNDED",
+    "later_epoch_inverse": "BLOCKED",
+    "admitted": false
+  },
+  "P2": {
+    "node_38687_candidate": "FAIL_LAYER_STORAGE_CLOSURE",
+    "node_41955": "PRE_SCOPE_PASS",
+    "elapsed_physical_s": 0
+  },
+  "P3": {
+    "contracts_verified": 13,
+    "scope": "manufactured and static authorities",
+    "legacy_history_promotion": false,
+    "deep_separate": true
+  },
+  "T0_R_D": {
+    "authorial_scope": "option A, spherical Newtonian; Earth-like near-twin independently evolving from already differentiated 210 Ma candidate",
+    "original_T0_R_D_sha256": "f45f0a86803c9b15cb1ebfd2867af7794979f9add57988c2ffd3cdde42d88657",
+    "original_gate_ratification_preserved": true,
+    "scientific_prerequisites": {
+      "CANON_R_G_SCOPE": {
+        "status": "PASS",
+        "evidence": "Executable R12 scoped certificate. R=6371000 m, Newtonian g=9.82 m/s², derived total mass 5.972016160795889e24 kg. Rotation treated separately."
+      },
+      "CONSERVATIVE_COMPLETE_ELEMENT_ISOTOPE_VOLATILE_STOCK": {
+        "status": "PARTIAL",
+        "evidence": "Six correlated closest-prior LP candidates conserve elements, geography, isotope parent accounting and TEOS charge. Physical species, isotopes, redox and properties remain conditional.",
+        "R13_finding": "R13 conserved each family element inventory; joint T0 element/isotope balance fails on U/Th parent back-extrapolation; daughter stocks unknown.",
+        "R14_finding": "Six direct T0 candidate mass fits pass. Missing physical isotope, daughter and reservoir speciation authority. Later-epoch inversion blocked."
+      },
+      "ALL_PATH_MANTLE_LOCAL_PHASE_AND_MELT": {
+        "status": "BLOCKED",
+        "evidence": "Reduced SLB2011 local solids and hydrous sensitivity qualified only within stated scopes. Hydrous multiphase melting and all-path Gibbs/phase uncertainty remain open.",
+        "R13_finding": "30 same-reduction SLB2011 tests characterize phase freezing. Full-system omission and fusion errors remain unbounded.",
+        "R14_finding": "KLB-1 and 13 GPa hydrous compositions are comparator candidates; no full-path matched ARCANA chemistry."
+      },
+      "ALL_PATH_HOT_CORE_COMPOSITION_EOS": {
+        "status": "BLOCKED",
+        "evidence": "No reproducible common-Gibbs alloy EOS spanning the path; R10/R11 negatives retained and ECAM assessed as source candidate.",
+        "R13_finding": "R12 common-phase hot alloy EOS prerequisite remains blocked.",
+        "R14_finding": "Fe–C is a targeted binary comparison; multicomponent common Gibbs remains open."
+      },
+      "ABSOLUTE_PRESSURE_AND_CMB_GEOMETRY_AUTHORITY": {
+        "status": "PARTIAL",
+        "evidence": "Reference gravity and conditional surface pressures available, while physical atmosphere, sea level and CMB geometry require distinct authority.",
+        "R13_finding": "Ocean/air and two PRE lithostatic-plus-load profiles are conditional. CMB authority absent.",
+        "R14_finding": "R13 static conditional loads retained; no CMB geometry or pressure authority."
+      },
+      "THERMAL_PROFILE_AND_BOUNDARY_SOURCE_AUTHORITY": {
+        "status": "PARTIAL",
+        "evidence": "Two G43 profiles and radiogenic parent power independently accounted, distinct CMB endmember sensitivity. No continuous planetary T profile, phase/latent heat closure, or flux authority.",
+        "R13_finding": "PRE ocean column static only; owner-specific continental storage closes. Physical basal conditions and continuous thermal profile absent.",
+        "R14_finding": "Oceanic candidate fails layer storage closure. Continental 41955 retains PRE declared storage qualification."
+      },
+      "INTERFACE_LAWS_OR_JUSTIFIED_BOUNDED_CLOSURE": {
+        "status": "PARTIAL",
+        "evidence": "Thermal sources/loads carried with ownership. Still no validated deep exchange, absolute interface temperatures or chemical transport law for ARCANA.",
+        "R13_finding": "Static temperature and flux boundary parity verified. Deep exchange, chemical transport and material join laws require authority.",
+        "R14_finding": "13 verification contracts and synthetic remapping pass. No physical interface admission."
+      },
+      "PRE_D12_NO_DOUBLE_COUNT": {
+        "status": "PARTIAL",
+        "evidence": "Candidate allocations obey sealed geography and positive reserves. Properties of UNKNOWN/transitional materials still unqualified.",
+        "R13_finding": "G43 and triangle joins verified for both column owners; unknown material properties not assigned.",
+        "R14_finding": "No geography or reservoir reassignment. Reserve properties and local isotope-source overlap remain unknown."
+      }
+    },
+    "preflight_planetary": "CLOSED",
+    "planetary_cases": 0
+  },
+  "executed": {
+    "M01": 0,
+    "planetary_global_physical": 0,
+    "spin_up": 0,
+    "WORLD_HISTORY_writes": 0,
+    "native_ASPECT": 0,
+    "restart": 0,
+    "canonical_assignments": 0,
+    "regional_trajectory": 0,
+    "BIOME4_production": 0
+  }
+}

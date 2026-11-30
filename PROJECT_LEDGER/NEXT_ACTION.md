@@ -1,3 +1,11 @@
+# Stato corrente — chiusura P1-R14, G49-R7, P2-R5 e P3-R4 — 2026-11-30
+
+R14 archiviato. Restano da autorizzare le prove su efficacia del coarse space e dei modi quasi nulli, la replica indipendente completa di quadratura e la chiusura fisica di inventari, fasi, EOS, confini e storage oceanico. I contratti WorldSim richiedono provider fisici e domini governati per qualunque scambio reale.
+
+[Chiusura](../docs/arcana/R6_T0_P1R14_G49R7_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r14/receipt.json) · [Ripristino](../experiments/r6_t0_r14/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/9c2619809da8cf8dd10c2378bde32deeb31ee5a1/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — chiusura P1-R13, P2, P3 e G49-R6 — 2026-11-30
 
 R13 è archiviato. Restano aperti lo stock congiunto elementale-isotopico a T0, i comparatori multicomponente e di fusione, le condizioni fisiche di superficie e CMB e le leggi di scambio. G49 conserva la soglia S5 e il fallimento GAMG. La proposta alternativa e la matrice WorldSim sono registrate per una futura valutazione autorizzata.

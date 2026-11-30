@@ -1,3 +1,13 @@
+# Stato corrente — chiusura P1-R14, G49-R7, P2-R5 e P3-R4 — 2026-11-30
+
+Le sei suddivisioni elementali-isotopiche dirette a T0 passano come candidati. L'inversione di stock successivi e gli stock dei figli restano aperti. G49 GAMG supera le sonde grazie ai bound per livello, ma MINRES raggiunge il limite di 650 iterazioni con residuo 5,753×10⁻⁶. Il criterio S5 e la proposta inattiva sono conservati. Il modello HWR2 non chiude l'accumulo per strato al nodo 38687. Il nodo 41955 mantiene il bilancio PRE. Tredici contratti WorldSim sono verificati su fixture. CANON_R_G_SCOPE PASS, preflight T0-R-D, ASPECT nativo e restart chiusi. Zero avanzamento fisico.
+
+R14 archiviato. Restano da autorizzare le prove su efficacia del coarse space e dei modi quasi nulli, la replica indipendente completa di quadratura e la chiusura fisica di inventari, fasi, EOS, confini e storage oceanico. I contratti WorldSim richiedono provider fisici e domini governati per qualunque scambio reale.
+
+[Chiusura](../docs/arcana/R6_T0_P1R14_G49R7_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r14/receipt.json) · [Ripristino](../experiments/r6_t0_r14/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/9c2619809da8cf8dd10c2378bde32deeb31ee5a1/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — chiusura P1-R13, P2, P3 e G49-R6 — 2026-11-30
 
 Ripresa dal WIP `691d8ac6`. I 30 confronti SLB2011 qualificano il congelamento locale sul modello ridotto. Il controllo radiogenico trova incompatibilità fra U/Th a T0 e stock elementali congelati in 6/6 candidati. Le due colonne PRE confermano il profilo statico. Il nodo 41955 chiude il bilancio con storage PRE dichiarato. Il nodo 38687 richiede storage senza tasso PRE qualificato. HistoryStore ripristina 41 chunk e due payload byte per byte.
