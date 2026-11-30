@@ -357,5 +357,143 @@
         "production_admitted": false
       }
     ]
+  },
+  "r16_provider_assessment": {
+    "campaign": "R6_T0_P1R16_20261130_NEW01",
+    "restored_scope": "FAIR evidence only",
+    "biome4": {
+      "frozen_contract": "R6_BIOME4_PRODUCTION_INPUT_CONTRACT.json",
+      "missing": [
+        "Krapp 200/125 ka monthly temperature and sunshine_percent_possible",
+        "Beyer 120–0 ka cloud dimension, monthly meaning and percent units or native sunshine",
+        "SOURCE/full-grid checkpoint topography with shoreline and missing masks",
+        "Historical and full-grid soil six WHC and Ksat layers, dz_cm [5,10,15,30,40,100]",
+        "Exact full-grid climate-soil dimension, coordinate, order and mask join"
+      ],
+      "available": "Governed Krapp precipitation, Beyer monthly temperature and precipitation, and P7C CO2 anchors with frozen interpolation.",
+      "production_runs": 0
+    },
+    "providers": [
+      {
+        "provider": "R6 SOURCE",
+        "verdict": "BOUND_EXPERIMENTAL",
+        "evidence": "R15 sealed SOURCE terrain and conditional stock joined as two R16 products with D12 mask and owners.",
+        "production_admitted": false
+      },
+      {
+        "provider": "R6 Climate and hydrology",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "pyGPlates",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "SHELLS/ShellSet",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "ASPECT/deal.II",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "PETSc/GAMG",
+        "verdict": "FAIL_RESIDUAL",
+        "evidence": "Exact MUMPS coarse solve, four ranks, 650 iterations, residual 5.933121108171335e-6. R13 Exact/Pressure/Rational retained.",
+        "production_admitted": false
+      },
+      {
+        "provider": "Fastscapelib",
+        "verdict": "RUNTIME_RESTORED_TOPOLOGY",
+        "evidence": "0.3.0, digest verified, routing topology on manufactured raster with two known elevations. Discharge, storage and precipitation UNKNOWN.",
+        "production_admitted": false
+      },
+      {
+        "provider": "gFlex",
+        "verdict": "BOUND_EXPERIMENTAL",
+        "evidence": "1.3.0, static F1D on paired opposite mass perturbations. D12 UNKNOWN preserved.",
+        "production_admitted": false
+      },
+      {
+        "provider": "BurnMan SLB2011",
+        "verdict": "R13_EVIDENCE_REUSED",
+        "evidence": "2.1.0 and 30 reduced dry-solid points. Hydrous melting, hot multicomponent core and full-bulk errors UNBOUNDED.",
+        "production_admitted": false
+      },
+      {
+        "provider": "MAGEMin",
+        "verdict": "COMPARATOR_BLOCKED",
+        "evidence": "2.4.5 binding with JLL 2.1.0+0, ig hydrous phase inventory present, exact KLB-1 P-T-X calibration or charge/redox join unresolved.",
+        "production_admitted": false
+      },
+      {
+        "provider": "Perple_X",
+        "verdict": "COMPARATOR_BLOCKED",
+        "evidence": "7.3.3 hp62ver + solution_model inventories. Hydrous metabasite fixture is low pressure; high-pressure Melt(JH) is dry.",
+        "production_admitted": false
+      },
+      {
+        "provider": "GSW TEOS-10",
+        "verdict": "BOUND_EXPERIMENTAL",
+        "evidence": "3.6.23, six fixed-inventory inverses at 280 K, spherical gravity plus constant-g sensitivity.",
+        "production_admitted": false
+      },
+      {
+        "provider": "BIOME4",
+        "verdict": "INPUT_GAPS",
+        "evidence": "No production run. Exact unresolved providers and support recorded below.",
+        "production_admitted": false
+      },
+      {
+        "provider": "Madingley",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "NEMO",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "Geonomics",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "SLiM/tskit/msprime",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "CDMetaPOP",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "RangeShifter",
+        "verdict": "R15_STATUS_RETAINED",
+        "evidence": "No additional R16 execution.",
+        "production_admitted": false
+      },
+      {
+        "provider": "Aquatic ecology and Deep",
+        "verdict": "SEPARATE_AUTHORITY",
+        "evidence": "Deep retains canonical separation. No aquatic ecology production.",
+        "production_admitted": false
+      }
+    ]
   }
 }

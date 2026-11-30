@@ -1,3 +1,11 @@
+# Stato corrente — R16 integrazione provider e chiusura scientifica — 2026-11-30
+
+R16 chiude la produzione di evidenze candidate per G49-E, lʼinverso oceanico a temperatura manufactured e il riuso dei provider in HistoryStore sperimentale. Lʼattivazione G49-E resta in review autoriale. La scalabilità del solver, lʼammissione fisica oceanica, la fusione idrata e la termodinamica multicomponente del nucleo restano aperte.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_INTEGRATION_R16_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r16/receipt.json) · [Ripristino](../experiments/r6_t0_r16/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/d5d274c3a9728f7d7178cf168d705ffa12982756/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R15 orchestrator-first — 2026-11-30
 
 La slice può essere riusata dove supporto e lineage sono gli stessi. La portata fisica richiede input climatici, storage, connettività e confini governati. La qualificazione G49-E resta separata dalla review di attivazione. Per la termodinamica restano aperti il Gibbs multicomponente del nucleo e il comparatore di fusione idrata sul bulk ARCANA. ASPECT nativo e restart chiusi.

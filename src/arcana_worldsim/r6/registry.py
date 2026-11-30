@@ -66,19 +66,27 @@ class ProviderDescriptor:
 
 
 class ProviderRegistry:
-    """Version-aware registry; identical IDs cannot be silently rebound."""
+    """Version-aware product bindings, with legacy lookup for a sole product."""
 
     def __init__(self) -> None:
-        self._providers: dict[str, ProviderDescriptor] = {}
+        self._providers: dict[tuple[str, str], ProviderDescriptor] = {}
 
     def register(self, provider: ProviderDescriptor) -> None:
-        prior = self._providers.get(provider.provider_id)
+        key = (provider.provider_id, provider.product_id)
+        prior = self._providers.get(key)
         if prior is not None and prior != provider:
-            raise ValueError(f"provider ID is already bound differently: {provider.provider_id}")
-        self._providers[provider.provider_id] = provider
+            raise ValueError(f"provider product is already bound differently: {key}")
+        self._providers[key] = provider
 
-    def get(self, provider_id: str) -> ProviderDescriptor:
-        return self._providers[provider_id]
+    def get(self, provider_id: str, product_id: str | None = None) -> ProviderDescriptor:
+        if product_id is not None:
+            return self._providers[provider_id, product_id]
+        matches = [row for (owner, _), row in self._providers.items() if owner == provider_id]
+        if not matches:
+            raise KeyError(provider_id)
+        if len(matches) != 1:
+            raise ValueError(f"product ID required for provider: {provider_id}")
+        return matches[0]
 
     def all(self) -> tuple[ProviderDescriptor, ...]:
         return tuple(self._providers[key] for key in sorted(self._providers))

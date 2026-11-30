@@ -1,3 +1,11 @@
+# Stato corrente — R16 integrazione provider e chiusura scientifica — 2026-11-30
+
+Per la review autoriale di G49-E, usare il certificato R16 e mantenere distinta la qualifica di scalabilità. Per il solver, la proiezione energetica identifica le rotazioni come limite del coarse a tre modi. Le prove R16 non hanno qualificato un nuovo precondizionatore. Per il confronto idrato servono carica esatta, redox e calibrazione sullo stesso P–T–X. Lʼoceano fisico richiede profili termici e condizioni al contorno governate. BIOME4 richiede i provider indicati nella matrice e Deep conserva autorità separata.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_INTEGRATION_R16_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r16/receipt.json) · [Ripristino](../experiments/r6_t0_r16/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/d5d274c3a9728f7d7178cf168d705ffa12982756/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R15 orchestrator-first — 2026-11-30
 
 La slice può essere riusata dove supporto e lineage sono gli stessi. La portata fisica richiede input climatici, storage, connettività e confini governati. La qualificazione G49-E resta separata dalla review di attivazione. Per la termodinamica restano aperti il Gibbs multicomponente del nucleo e il comparatore di fusione idrata sul bulk ARCANA. ASPECT nativo e restart chiusi.

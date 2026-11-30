@@ -1,3 +1,11 @@
+# Stato corrente — R16 integrazione provider e chiusura scientifica — 2026-11-30
+
+Bundle evidenze R16 con inventario SHA-256 esatto di 135 file. Include certificato per clausola, matrici e log GAMG, gli inversi oceanici, i due runtime di superficie identificati per wheel, gli stati HistoryStore e gli esiti negativi. Il ripristino remoto verifica lʼinventario, le identità e la rilettura degli stati.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_INTEGRATION_R16_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r16/receipt.json) · [Ripristino](../experiments/r6_t0_r16/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/d5d274c3a9728f7d7178cf168d705ffa12982756/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R15 orchestrator-first — 2026-11-30
 
 Bundle Git LFS ripristinato da un nuovo download, 123 file, manifest SHA256 `010f688011bc29c6e38e2d1dcc7668dc39aecf02b98c9df9ba8daa127c275086`. 73 test passati. Riprodotti byte per byte slice, GSW e postflight MPI.

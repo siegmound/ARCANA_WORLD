@@ -1,0 +1,16 @@
+{
+  "status": "PROPOSED_INACTIVE",
+  "verdict": "INSUFFICIENT_HOT_MULTICOMPONENT_GIBBS",
+  "scope": "Local CMB liquid property sensitivity for an Earth-like analogue on one separately verified composition and phase branch",
+  "candidate_pressure_GPa": 135,
+  "candidate_temperature_K": [3600,3900,4200],
+  "interpolate_only_after_qualification": true,
+  "proposed_max_relative_holdout_error": {"density":0.02,"isothermal_bulk_modulus":0.05,"thermal_expansivity":0.1,"isobaric_heat_capacity":0.1},
+  "minimum_holdouts": "Independent same-composition measurements or calculations at all three temperatures, plus interior holdouts between any two interpolated samples. Reference, method discrepancy and site applicability must satisfy the bounds.",
+  "identities_and_constraints": ["freeze Fe-Ni-light-element mass fractions before fitting", "positive volume and compressibility", "positive heat capacity", "exclude any intersecting phase boundary or composition change", "derive coupled responses from a common local thermodynamic reference"],
+  "current_error_bounds": "UNBOUNDED",
+  "permitted_after_separate_review": ["offline uncertainty sensitivity at candidate CMB pressure", "static sanity check of independently sourced liquid property values"],
+  "excluded": ["phase selection","partitioning","latent heat","absolute Gibbs comparison","CMB coupling","planetary radial integration","M01","T0-R-D activation","canonical assignment"],
+  "reference": "https://doi.org/10.1029/2024JB029641",
+  "reference_scope": "Fe–C binary. Common Gibbs join for Ni, C, O, S, Si and H with compatible solid and liquid references absent."
+}

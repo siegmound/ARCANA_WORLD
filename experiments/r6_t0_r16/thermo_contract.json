@@ -1,0 +1,22 @@
+{
+  "experiment": "Chen et al. 2026, Table 1",
+  "source": "https://doi.org/10.1029/2025GL121527",
+  "dataset": "https://doi.org/10.5281/zenodo.21808928",
+  "data_license": "CC-BY-4.0",
+  "workbook_sha256": "b3ad112a7bc51ca12b84e651d9744ac807f2826414226b10b975e2ce0e439aa6",
+  "composition": "Takahashi (1986) KLB-1 oxide mixture plus 1 wt.% H2O added as Mg(OH)2, study §2.1",
+  "pressure_GPa": 13,
+  "oxide_molar_masses_g_mol": {"SiO2":60.0843,"FeO":71.844,"MgO":40.3044},
+  "points": [
+    {"run":"PG0010","T_K":1800,"duration_min":360,"sheet":2,"solid_wt_pct":[37.9,15.4,33.8],"melt_wt_pct":[12.8,13.4]},
+    {"run":"PG0029","T_K":1900,"duration_min":20,"sheet":8,"solid_wt_pct":[39.5,23.1,13.9],"melt_wt_pct":[23.5,19.8]},
+    {"run":"PG0016","T_K":2000,"duration_min":20,"sheet":4,"solid_wt_pct":[29.9,21.9,13.9],"melt_wt_pct":[34.3,30.2],"blowout":true},
+    {"run":"PG0026","T_K":2100,"duration_min":10,"sheet":6,"solid_wt_pct":[57.4,0,0],"melt_wt_pct":[42.6,41.7]}
+  ],
+  "phase_sum_rounding_wt_pct": 0.2,
+  "allow_prediction_only_if": ["exact bulk vector and redox/volatile convention bound","compatible hydrous liquid and solid solution models at target P-T-X","documented calibration coverage","independent observations on compatible reference"],
+  "Song_reference": "https://doi.org/10.1016/j.epsl.2025.119574",
+  "Green_reference": "https://doi.org/10.1093/petrology/egae079",
+  "Tomlinson_Holland_reference": "https://doi.org/10.1093/petrology/egab012",
+  "M01_runs": 0
+}
