@@ -1,3 +1,13 @@
+# Stato corrente — Orchestrator-first e proposta R15 — 2026-11-30
+
+L'autore ribadisce che ARCANA è principalmente orchestratore di tool scientifici: riuso di autorità e specialisti validati, adapter e minimo completamento delle lacune, secondo SCIENTIFIC_ENGINE_SUITABILITY_GATE.md già attivo. La risposta affermativa è interpretata come accordo allo sviluppo/qualificazione di G49-E, non alla sua attivazione. S5 FAIL storico, gate alternativo inattivo, ASPECT e restart chiusi.
+
+R15 proposto: riconciliare provider/adapter effettivi, collegare i 13 contratti R14 al core R6, qualificare una slice statica/manufactured end-to-end, valutare solver e provider termodinamici esistenti prima di nuovo codice scientifico, completare replica G49-E e coarse space entro budget. CANON_R_G_SCOPE PASS, T0-R-D 1/8 e preflight chiuso, nessuna nuova ammissione fisica o avanzamento WORLD_HISTORY.
+
+[Decisione e handoff R15](../docs/arcana/R6_ORCHESTRATOR_FIRST_AUTHOR_REAFFIRMATION_R15_HANDOFF_20261130.md)
+
+---
+
 # Stato corrente — chiusura P1-R14, G49-R7, P2-R5 e P3-R4 — 2026-11-30
 
 R14 archiviato. Restano da autorizzare le prove su efficacia del coarse space e dei modi quasi nulli, la replica indipendente completa di quadratura e la chiusura fisica di inventari, fasi, EOS, confini e storage oceanico. I contratti WorldSim richiedono provider fisici e domini governati per qualunque scambio reale.
