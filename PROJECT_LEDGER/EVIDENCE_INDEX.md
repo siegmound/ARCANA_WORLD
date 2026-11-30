@@ -1,3 +1,11 @@
+# Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
+
+Bundle R18 con 224 file e inventario SHA‑256 esatto. Contiene binding G49-E, certificato padre, log MPI e postflight FGMRES, checkpoint e recipe, tentativi negativi, evidenza di compilazione BIOME4, schema Beyer e prerequisiti NEMO. Nuovo download e restore verificati.
+
+[Chiusura](../docs/arcana/R6_G49_E_CHECKPOINT_R18_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r18/receipt.json) · [Ripristino](../experiments/r6_t0_r18/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/65974e098ad72787f3da9cc0a44998d1dfc990c1/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
 
 Bundle R17 con inventario SHA-256 esatto, sorgenti, log MPI, verifica PSS e processi, HistoryStore sperimentale, controlli di cache e concorrenza, matrice BIOME4, preflight Song, plan di raffinamento e tentativi negativi. Download remoto e ripristino verificati.

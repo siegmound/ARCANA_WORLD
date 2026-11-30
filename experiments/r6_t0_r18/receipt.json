@@ -1,0 +1,238 @@
+{
+  "status": "CAMPAIGN_DOCUMENTED_AND_RESTORED",
+  "date_Europe_Rome": "2026-11-30",
+  "baseline": "f949ad234615c2a264ca715b1f8dad9ed8fc7cec",
+  "R17_science": "1c2682a3344ca33565f4dafa5c51d5b4224e9107",
+  "evidence": {
+    "root": "R6_T0_P1R18_20261130_NEW01",
+    "manifest_sha256": "c9458a47a8a9e54c1b81b48eb5f5c57604bd18e886f7ed05befde3005aaae18c",
+    "files": 224,
+    "bytes": 1699408,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r18-20261130-new01",
+    "commit": "65974e098ad72787f3da9cc0a44998d1dfc990c1",
+    "archive": "r18.tar.zst",
+    "archive_sha256": "10f0e2dd39d8e95d8d4a7cd6f768fe5ff6bcaf2b45d174ffeb378829d55f0eb6",
+    "archive_bytes": 586178,
+    "from_fresh_GitHub_LFS": true,
+    "tests": 145,
+    "warnings": 1,
+    "fresh_tests_log_sha256": "e6c906cc8d4f9e5437bbad986ed4e63062007314f732d7c3c0a6b6f87676e05d",
+    "process_and_semaphore_check": {
+      "MPI_processes": 0,
+      "POSIX_semaphores": 0,
+      "SysV_semaphores": 0
+    }
+  },
+  "G49_E": {
+    "authority": "RATIFIED_ACTIVE_FOR_CERTIFIED_SCOPE",
+    "ratification_sha256": "e5902c68a6053f941cf7dfaf76e3e915275407f5d16dc772022d6321d0a5f03c",
+    "baseline": "f949ad234615c2a264ca715b1f8dad9ed8fc7cec",
+    "proposal_sha256": "5bc0914d82580a4121a93c88ec8f9a43fe558266f3e2bc1ddb818ddda254133c",
+    "R16_manifest": "649fb382d8d37f60a156091a1da2b5a055241e2c6a5fd0881c1c7ae7c68fe235",
+    "certificate_sha256": "6feade81410555348b57a0a02313c7255ea026ba87a65619f1b3253e6468e35b",
+    "scope": {
+      "solver": "associated G49 manufactured systems only",
+      "cells": [
+        62,
+        496
+      ],
+      "MPI_ranks": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "quadrature_orders": [
+        16,
+        20,
+        24
+      ],
+      "thresholds": "unchanged frozen R14 proposal",
+      "shared_discretization_components": [
+        "AMR atlas and DOF ordering",
+        "Q2/Q1 basis evaluator",
+        "hanging restrictions and trace lift",
+        "sparse scatter"
+      ],
+      "extension_requires_new_evidence": true
+    },
+    "operators": {
+      "62": {
+        "1": "620fac751fd77c623cf60866e9e9a342dc5a75d0c8624d16033785c129f422a8",
+        "2": "620fac751fd77c623cf60866e9e9a342dc5a75d0c8624d16033785c129f422a8",
+        "4": "620fac751fd77c623cf60866e9e9a342dc5a75d0c8624d16033785c129f422a8",
+        "8": "620fac751fd77c623cf60866e9e9a342dc5a75d0c8624d16033785c129f422a8"
+      },
+      "496": {
+        "1": "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7",
+        "2": "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7",
+        "4": "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7",
+        "8": "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7"
+      }
+    },
+    "historical_S5": {
+      "verdict": "FAIL",
+      "threshold": 1e-10,
+      "preserved": true
+    },
+    "separate_gates": {
+      "scalable_backend": "UNQUALIFIED",
+      "BoomerAMG": "PASS_SAMPLED_ACTION_ONLY",
+      "MINRES_with_BoomerAMG": "NOT_AUTHORIZED_WITHOUT_SPD_JUSTIFICATION",
+      "ASPECT_native": "CLOSED",
+      "restart": "CLOSED",
+      "physical_admission": "CLOSED",
+      "CANON_R_G_SCOPE": "PASS",
+      "T0_R_D_verified": 1,
+      "T0_R_D_required": 8,
+      "T0_R_D_preflight": "CLOSED",
+      "core_effective": "PROPOSED_INACTIVE",
+      "BIOME4_production": "CLOSED",
+      "WORLD_HISTORY_progress": 0
+    },
+    "archived_verdict": "PASS_EVIDENCE_ONLY",
+    "quadrature_or_repeat_solves": 0
+  },
+  "FGMRES": {
+    "verdict": "PASS_BOUNDED_FGMRES",
+    "solver": {
+      "linearity": 5.78296487091654e-16,
+      "symmetry": 3.422035791817076e-17,
+      "positivity_min_sample": 80788.41103966587,
+      "setup_s": 2.256733813,
+      "probe_and_solve_s": 15.111508225,
+      "aggregate_PSS_KiB": 676099,
+      "reason": 2,
+      "iterations": 548,
+      "relative_original_residual": 9.826296795457966e-15
+    },
+    "peak_PSS_bytes": 710359040,
+    "wall_s": 18.04223833605647,
+    "operator_sha256": "d4dbe99fdc93e9cb42b7c82c04dff05cdab3fb5951e3f5473bb9ea7edfadfbc7",
+    "MINRES_SPD": "UNPROVEN",
+    "exact_pressure_rational": {
+      "exact": {
+        "residual": 4.046294915582782e-13,
+        "mechanical_pass": true
+      },
+      "pressure": {
+        "residual": 3.132160333052876e-13,
+        "mechanical_pass": true
+      },
+      "rational": {
+        "residual": 4.013347770595242e-14,
+        "mechanical_pass": true
+      }
+    }
+  },
+  "independently_recomputed_residual": 9.608266845809965e-15,
+  "checkpoint": {
+    "id": "r6checkpoint_95e031d9ce253db14d17a588929e233f563f46abb5a3e142c00a121d1e702813",
+    "replay_status": "VERIFIED",
+    "replay_recipe_id": "r6recipe_779c7f7c53795339a7430ee4a1f8c4885d6a067a536565dcee70750c8d63e488",
+    "raw_output_sha256": "6e01eae764a50e4e29ea03f82cecad1f067ee41474e1a14c07b6381685216741",
+    "factor_2_verdict": "PASS_GEOMETRY_PLAN_ONLY",
+    "children_grid_only": 8
+  },
+  "BIOME4": {
+    "runtime": {
+      "status": "REBUILT_PINNED_SOURCE_DISTINCT_FAIR_BINARY",
+      "version": "BIOME4 v4.2b2; equilibrium vegetation core; numerical-core baseline 3c03014223a2dff3deb264e908e3fe44a3232541",
+      "source_commit": "4ad9dff37eed339fce88c0fa5802757f86a3ef44",
+      "historical_sha256": "2d55d3e381cb22ea0b6734cde88e1c97669ffcdc3c3eacb4332cd140dc53b9cd",
+      "FAIR_sha256": "7568c9f93dd47a63b8d8e460b9158329f5be5386bd0663272e85d085a5ed959f",
+      "historical_binary_recovered": false,
+      "bytes": 269560,
+      "linker": [
+        "libnetcdff.so.7",
+        "libgfortran.so.5",
+        "libm.so.6",
+        "libmvec.so.1",
+        "libgomp.so.1",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "libnetcdf.so.19",
+        "libhdf5_serial_hl.so.100",
+        "libhdf5_serial.so.103",
+        "libcurl-gnutls.so.4",
+        "libxml2.so.2",
+        "libcrypto.so.3",
+        "libcurl.so.4",
+        "libsz.so.2",
+        "libz.so.1",
+        "libnghttp2.so.14",
+        "libidn2.so.0",
+        "librtmp.so.1",
+        "libssh.so.4",
+        "libpsl.so.5",
+        "libnettle.so.8",
+        "libgnutls.so.30",
+        "libgssapi_krb5.so.2",
+        "libldap.so.2",
+        "liblber.so.2",
+        "libzstd.so.1",
+        "libbrotlidec.so.1",
+        "libicuuc.so.74",
+        "liblzma.so.5",
+        "libssl.so.3",
+        "libaec.so.0",
+        "libunistring.so.5",
+        "libhogweed.so.6",
+        "libgmp.so.10",
+        "libp11-kit.so.0",
+        "libtasn1.so.6",
+        "libkrb5.so.3",
+        "libk5crypto.so.3",
+        "libcom_err.so.2",
+        "libkrb5support.so.0",
+        "libsasl2.so.2",
+        "libbrotlicommon.so.1",
+        "libicudata.so.74",
+        "libstdc++.so.6",
+        "libffi.so.8",
+        "libkeyutils.so.1",
+        "libresolv.so.2"
+      ],
+      "production_authorized": false,
+      "test_execution_count": 0
+    },
+    "eligible_anchors": 0,
+    "anchors": 12,
+    "Beyer_cloud_schema": "VERIFIED_NATIVE_METADATA",
+    "Beyer_metadata_bytes": 1151900,
+    "P7S_endpoint_profiles": 65
+  },
+  "ocean": {
+    "candidate": "Marine NEMO v4.2.0",
+    "status": "EXISTING_ENGINE_INPUT_AUTHORITIES_UNBOUND",
+    "frozen_inventories": 6,
+    "new_GSW_solves": 0
+  },
+  "thermodynamics": {
+    "status": "UNBOUNDED",
+    "core": "PROPOSED_INACTIVE"
+  },
+  "matrix": {
+    "providers": 20,
+    "sha256": "db0c871494a69876f0cae5a99696ec3626c490416e31a7b7582b7c014f910e44"
+  },
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": {
+    "preflight": "CLOSED",
+    "verified": 1,
+    "required": 8
+  },
+  "zero_activity": {
+    "M01": 0,
+    "planetary_integrations": 0,
+    "spin_up": 0,
+    "global_physical_solve": 0,
+    "ASPECT_native": 0,
+    "physical_restart": 0,
+    "canonical_assignments": 0,
+    "regional_trajectories": 0,
+    "BIOME4_production": 0,
+    "WORLD_HISTORY_progress": 0
+  }
+}

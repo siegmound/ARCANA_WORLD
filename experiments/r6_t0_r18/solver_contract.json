@@ -1,0 +1,23 @@
+{
+  "scope": "One 496-cell manufactured frozen system and four FAIR MPI ranks",
+  "R13_manifest": "470d3aadad2d7d3282dbdce28978885b243bb6963074d2dff23960ac44f73f8d",
+  "R17_manifest": "09477d2f948da03083306686f5422a0ec572886399444274116f67aca86a13f6",
+  "R15_manifest": "010f688011bc29c6e38e2d1dcc7668dc39aecf02b98c9df9ba8daa127c275086",
+  "R12_manifest": "f33ab30ea7acf2d5eed811f7858e994f535a0609580195665fd21c568d4dd243",
+  "ranks": 4,
+  "ksp": "FGMRES with right preconditioning",
+  "krylov_restart": 100,
+  "iterations": 1500,
+  "internal_rtol": 1e-14,
+  "internal_atol": 1e-16,
+  "true_residual_max": 1e-10,
+  "frozen_R14_same_operator_and_field_threshold": 1e-10,
+  "wall_s": 120,
+  "aggregate_pss_bytes": 2147483648,
+  "minimum_host_available_bytes": 2147483648,
+  "memory_note": "Aggregate sampled PSS includes launcher and ranks. At most 100 basis vectors before restarted Krylov cycle.",
+  "configure_wall_s": 120,
+  "build_wall_s": 600,
+  "numerical_policy": "Independent track. No inference of SPD or scaling. Krylov restart only.",
+  "references": ["R13 Exact", "R13 Pressure", "R13 Rational"]
+}

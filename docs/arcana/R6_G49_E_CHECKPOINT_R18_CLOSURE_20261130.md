@@ -1,0 +1,27 @@
+# ARCANA R18 — G49-E e checkpoint sperimentale
+
+R18 parte dal commit autoriale f949ad234615c2a264ca715b1f8dad9ed8fc7cec. G49-E ha ora un binding eseguibile. Sono verificati SHA‑256 della ratifica, del contratto R14, del manifest R16 e del certificato. Il controllo richiede lʼidentità di matrice e RHS associata alla mesh e al rank. Lo scope resta di 62 e 496 celle, 1, 2, 4 e 8 rank, ordini 16, 20 e 24 e soglie R14. La quadratura e gli otto solve precedenti sono riusati dallʼarchivio. S5 conserva il FAIL storico alla soglia 10⁻¹⁰.
+
+## Backend numerico
+
+Il wrapper PETSc usa BoomerAMG 2.22.1 con il ciclo V R17, HMIS, interpolazione ext+i, coarsening nodale e sei vettori. È indicato uno sweep symmetric-SOR/Jacobi per ramo con rilassamento CF, Gaussian elimination coarse e una sola applicazione di ciclo. Le sonde non documentano lʼadjoint dei due ordini effettivi di rilassamento né il rango, la restrizione e la positività degli operatori coarse su tutti i livelli. SPD resta non dimostrata e MINRES resta fermo.
+
+**FGMRES passa su un solo operatore manufactured a 496 celle e quattro rank.** Precondizionamento destro, finestra Krylov 100, budget 1500 iterazioni, 120 s e 2 GiB PSS. Convergenza in 548 iterazioni, residuo originale indipendente 9,61×10⁻¹⁵, picco PSS campionato 677,5 MiB e 18,04 s sorvegliati. I coefficienti sullo stesso operatore, le norme fisiche e gli invarianti del nuovo vettore passano. Lo scarto più alto tra le clausole è 5,84×10⁻¹¹. Lʼaudit meccanico rilegge soltanto il nuovo vettore. Exact, Pressure e Rational R13 restano riferimenti. Scalabilità, ASPECT nativo e restart fisico conservano i rispettivi gate.
+
+## Checkpoint e raffinamento
+
+Il checkpoint conserva il dataset esplicito del coupon D12, le quote e le aree su supporto noto, la maschera UNKNOWN, gli owner, il padre SOURCE, configurazione, digest e versioni dei provider, contratto del supervisore e condizioni di recupero. Il pipeline è deterministico e privo di RNG. HistoryStore recupera esattamente checkpoint e dipendenze. Lʼadapter Fastscapelib rieseguito sotto supervisione ricrea byte per byte lʼoutput grezzo R17 e la ricostruzione verificata ricrea lo stesso ID di stato. I controlli respingono runtime, seed e dipendenze incoerenti.
+
+Il piano spaziale a fattore 2 crea la geometria di otto celle figlie sulle due celle SOURCE note, con controllo di chiusura del solido angolo. Il report include il cono di dipendenze, lʼancora sperimentale e lʼassenza di confini fisici qualificati. Campi figli, interpolazioni, restart fisico e traiettorie non vengono generati.
+
+## Clima, oceano e termodinamica
+
+Il sorgente storico BIOME4 al commit fissato e i due sorgenti Fortran principali coincidono con i digest governati. Il binario FAIR è ricompilato contro netCDF‑Fortran 4.5.4 e netCDF‑C 4.9.2, con un suo digest e collegamenti verificati. Lʼeseguibile storico originale resta non reperito e il binario FAIR non è stato lanciato. [Sorgente BIOME4](https://github.com/jedokaplan/BIOME4/tree/4ad9dff37eed339fce88c0fa5802757f86a3ef44)
+
+Una lettura a intervalli di circa 1,15 MB del file Beyer da 1,33 GB conferma le dimensioni tempo, mese, latitudine e longitudine, la temperatura mensile in °C, la precipitazione in mm/mese e cloudiness mensile in percentuale. Le dieci epoche Beyer richieste hanno una coordinata nativa esatta. La lettura separata di valori puntuali ha raggiunto il budget di 2 MiB. Il binding copre lo schema e consente di specificare la conversione 100 − cloud, con controllo di range e maschera prima dellʼuso. Gli attributi delle unità di latitudine e longitudine sono scambiati. Restano aperti il join full-grid, i cache Krapp, il minimo di temperatura, lʼelevazione e i sei strati pedologici WHC/Ksat. Si conserva lʼevidenza dei 65 profili P7S a 0 ka. Le matrici numeriche dei profili non risultano nelle custodie FAIR ispezionate. P7C a 120 ka conserva la semantica di analogo storico esterno. **BIOME4 resta a 0/12 ancoraggi eleggibili.** [Dataset Beyer](https://doi.org/10.6084/m9.figshare.12293345)
+
+NEMO marino 4.2.0 è il candidato termico condizionale. Il namelist upstream documenta dominio, inizializzazione T/S, flussi in superficie, mescolamento e condizioni al fondo. Servono ancora batimetria e maschere SOURCE compatibili, stato iniziale e forcing qualificati. La temperatura in situ per GSW dovrà essere collegata con semantica esplicita, pressione e volume. I sei inventari R16 sono congelati. Nessuna inversione GSW, climatologia o salinità terrestre importata e nessun nuovo carico GDH1. [Namelist NEMO](https://forge.nemo-ocean.eu/nemo/nemo/-/blob/4.2.0/cfgs/SHARED/namelist_ref)
+
+La ricerca mirata sui supplementi Song e Chen non ha recuperato dati nuovi qualificabili sulla carica, sul redox e sullʼacqua per run. Chen esclude lʼacqua dal bilancio pubblicato dei prodotti. Le quattro osservazioni Chen e i risultati BurnMan restano acquisiti, i confronti su Song e Chen restano UNBOUNDED e la proposta per il nucleo caldo resta inattiva. [Chen](https://doi.org/10.1029/2025GL121527) · [Song](https://doi.org/10.1016/j.epsl.2025.119574)
+
+CANON_R_G_SCOPE resta PASS, T0-R-D chiuso a 1/8 e WORLD_HISTORY a T0. Zero M01, integrazioni planetarie, spin-up, solve fisici globali, ASPECT nativo, restart fisico, assegnazioni canoniche, nuove traiettorie regionali e produzione BIOME4. [Receipt](../../experiments/r6_t0_r18/receipt.json) · [Ripristino](../../experiments/r6_t0_r18/RESTORE.md)

@@ -1,3 +1,11 @@
+# Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
+
+Chiusura R18 per G49-E nello scope ratificato, FGMRES sul sistema manufactured e recupero sperimentale a fattore 2. Restano aperti qualifica scalabile, ammissione fisica, checkpoint fisico, produzione BIOME4, termica oceanica e comparatori di fusione. Il nucleo efficace resta inattivo.
+
+[Chiusura](../docs/arcana/R6_G49_E_CHECKPOINT_R18_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r18/receipt.json) · [Ripristino](../experiments/r6_t0_r18/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/65974e098ad72787f3da9cc0a44998d1dfc990c1/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
 
 R17 integra i provider esistenti per CO₂ storica esterna e drenaggio topologico e usa le query reali del core R6 senza generare nuova storia. La qualifica del solver, il checkpoint per il raffinamento, il clima e suolo fisici, la chiusura termica oceanica e i comparatori di fusione restano aperti.

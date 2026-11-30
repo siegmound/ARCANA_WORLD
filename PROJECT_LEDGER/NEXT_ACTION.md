@@ -1,3 +1,11 @@
+# Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
+
+Il candidato FGMRES dispone di un postflight su un singolo sistema e non estende lo scope G49-E. Per un raffinamento fisico servono checkpoint, confini e provider compatibili. Il nuovo schema Beyer consente una futura verifica puntuale di cloud e sole dopo il join di coordinate e maschere. Restano scoperte le matrici P7S e i dati Krapp storici nella custodia FAIR. Per lʼoceano servono geometria, inizializzazione T/S e forcing termico NEMO governati. Song e Chen restano UNBOUNDED sulle proprietà non coperte.
+
+[Chiusura](../docs/arcana/R6_G49_E_CHECKPOINT_R18_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r18/receipt.json) · [Ripristino](../experiments/r6_t0_r18/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/65974e098ad72787f3da9cc0a44998d1dfc990c1/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — Ratifica G49-E dopo R17 — 2026-11-30
 
 L'autore ratifica esplicitamente G49-E per l'equivalenza numerica del solver associato, esclusivamente nello scope manufactured certificato R16: mesh 62/496, rank 1/2/4/8, quadrature 16/20/24 e soglie congelate R14. Decisione attiva a livello di autorità autoriale; il binding eseguibile deve verificare proposta, certificato, manifest e scope prima dell'ammissione. Il verdetto archiviato R16 PASS_EVIDENCE_ONLY e l'inattività storica R17 sono preservati. S5 conserva FAIL storico e soglia 1e-10. Nessuna estensione automatica a nuove mesh, operatori o stati fisici.

@@ -1,3 +1,11 @@
+# Stato corrente — R18 G49-E e checkpoint sperimentale — 2026-11-30
+
+R18 ha vincolato gli hash della ratifica e del certificato, aggiunto la prova FGMRES con postflight, verificato replay e piano sperimentale a fattore 2 e ricompilato BIOME4 senza lanciarlo. Il controllo Beyer ha usato intervalli HTTP. Il download LFS ha ripristinato 224 file e i 145 test FAIR passano con un warning BurnMan di deprecazione.
+
+[Chiusura](../docs/arcana/R6_G49_E_CHECKPOINT_R18_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r18/receipt.json) · [Ripristino](../experiments/r6_t0_r18/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/65974e098ad72787f3da9cc0a44998d1dfc990c1/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
 
 R17 aggiunge la sonda PETSc/hypre a sei modi, il binding del supervisore e la prova atomica concorrente, il replay P7C e il router topologico Fastscapelib. La query verifica conflitti, risoluzione e provenienza e pianifica un raffinamento senza avviarlo. I 544 file sono ripristinati da Git LFS. Passano 102 test, con un warning BurnMan di deprecazione.
