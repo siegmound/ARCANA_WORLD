@@ -1,0 +1,88 @@
+{
+  "schema": "ARCANA_G49_E_AUTHOR_RATIFICATION_V1",
+  "date_Europe_Rome": "2026-11-30",
+  "author_statement_verbatim": "si ratiica G49 E",
+  "decision": "RATIFY_AND_ACTIVATE_G49_E_SCOPED_NUMERICAL_EQUIVALENCE",
+  "authorial_status": "RATIFIED_ACTIVE_FOR_CERTIFIED_SCOPE",
+  "baseline_commit": "1c2682a3344ca33565f4dafa5c51d5b4224e9107",
+  "proposal": {
+    "commit": "6e574f9189748c26e216034687edf009143bf1a1",
+    "path": "experiments/r6_t0_r14/g49_equivalence_proposed.json",
+    "sha256": "5bc0914d82580a4121a93c88ec8f9a43fe558266f3e2bc1ddb818ddda254133c",
+    "git_blob": "ff3937513dea1f450cc4b2dd90c2deb81708c2b5"
+  },
+  "scientific_evidence": {
+    "verdict_as_archived": "PASS_EVIDENCE_ONLY",
+    "campaign": "R16",
+    "commit": "6e574f9189748c26e216034687edf009143bf1a1",
+    "evidence_commit": "d5d274c3a9728f7d7178cf168d705ffa12982756",
+    "manifest_sha256": "649fb382d8d37f60a156091a1da2b5a055241e2c6a5fd0881c1c7ae7c68fe235",
+    "certificate_path_in_bundle": "certificate.json",
+    "certificate_sha256": "6feade81410555348b57a0a02313c7255ea026ba87a65619f1b3253e6468e35b",
+    "certificate_code_git_blob": "46c589b482e19d97055941880b0182aaee347698",
+    "verification_basis": "R16 and R17 published receipts, source and manifest metadata; no independent FAIR rerun by recorder"
+  },
+  "scope": {
+    "solver": "associated G49 manufactured systems only",
+    "cells": [
+      62,
+      496
+    ],
+    "MPI_ranks": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "quadrature_orders": [
+      16,
+      20,
+      24
+    ],
+    "thresholds": "unchanged frozen R14 proposal",
+    "shared_discretization_components": [
+      "AMR atlas and DOF ordering",
+      "Q2/Q1 basis evaluator",
+      "hanging restrictions and trace lift",
+      "sparse scatter"
+    ],
+    "extension_requires_new_evidence": true
+  },
+  "historical_S5": {
+    "verdict": "FAIL",
+    "threshold": 1e-10,
+    "preserved": true
+  },
+  "separate_gates": {
+    "scalable_backend": "UNQUALIFIED",
+    "BoomerAMG": "PASS_SAMPLED_ACTION_ONLY",
+    "MINRES_with_BoomerAMG": "NOT_AUTHORIZED_WITHOUT_SPD_JUSTIFICATION",
+    "ASPECT_native": "CLOSED",
+    "restart": "CLOSED",
+    "physical_admission": "CLOSED",
+    "CANON_R_G_SCOPE": "PASS",
+    "T0_R_D_verified": 1,
+    "T0_R_D_required": 8,
+    "T0_R_D_preflight": "CLOSED",
+    "core_effective": "PROPOSED_INACTIVE",
+    "BIOME4_production": "CLOSED",
+    "WORLD_HISTORY_progress": 0
+  },
+  "runtime_enforcement": "Receipt records active authorial policy; next campaign must bind and verify actual certificate, proposal and scope before executable admission. No code change or run authorization here.",
+  "preserve": [
+    "all frozen historical receipts and verdicts",
+    "original T0-R-D ratification",
+    "A_FULL_MANTLE_ADAPTIVE",
+    "P1-B",
+    "initialization B differentiated",
+    "P2",
+    "P3",
+    "Newtonian reference",
+    "Earth-like independent evolution",
+    "Orchestrator-First",
+    "canon v0.3.73",
+    "SOURCE",
+    "G15-R",
+    "D024/D025"
+  ]
+}
