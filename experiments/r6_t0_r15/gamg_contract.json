@@ -1,0 +1,9 @@
+{
+  "scope":"One existing PETSc GAMG vector-block configuration on the sealed R13 associated 496-cell matrix, followed by the R14 staged pressure/trace substitutions only on residual success",
+  "variant":{"block_size":3,"near_null":"three translations and three rotations sampled at free Q2 nodes and orthonormalized, with constrained prolongation; rotations here are near modes of the nodal block, explicit saddle rotations remain a separate exact block","square_graph":0,"smoother":"reuse R14 SPD certificate method","coarse":"reuse R14 positive diagonal inverse"},
+  "limits":{"stages":["bounded_exact","bounded_pressure","bounded_rational"],"max_configurations":1,"ranks":4,"iterations":650,"seconds":150,"residual":1e-10,"action":1e-10,"address_space_KiB_per_rank":2621440},
+  "R13_references_preserved":true,
+  "R14_negative_preserved":true,
+  "ASPECT_native":false,
+  "gate_active":false
+}
