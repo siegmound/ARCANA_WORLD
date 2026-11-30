@@ -1,0 +1,6 @@
+{
+  "scope":"Recreate the corrected four-rank bounded_exact probe once to record its actual AMG level matrices and interpolation maps for independent certificate",
+  "runtime_method":"No MINRES. Same smoothing, coarse, matrix and sample settings. The previously attempted MINRES and both negative setup/solve logs remain evidence.",
+  "verification":{"max_normalized_galerkin_difference":1e-12,"require_full_column_rank":true,"require_positive_diagonal":true,"max_normalized_symmetry_defect":1e-12,"require_positive_coarse_eigenvalues":true},
+  "resource_limits":"Contract g49_contract.json limits for one probe"
+}

@@ -1,0 +1,28 @@
+{
+  "scope": "One static analytic age derivative at PRE node 38687; preserve R13 node 41955",
+  "authority": [
+    "R6_PRE_ORBDATA_HEAT_FLOW_CONFIG_V1.json",
+    "R6_PRE_ORBDATA_HEAT_FLOW_MISSING_AUTHORITY_CLOSURE.json",
+    "R6_PRE_ORBDATA_TRANSIENT_THERMAL_COUPLING.json",
+    "R6_INITIAL_WORLD_PHYSICAL_SPECIFICATION.json"
+  ],
+  "reference_analogue": "https://doi.org/10.1029/2024JB029890",
+  "inputs": {
+    "G43_manifest": "44bac8b010a6fbdcf31ba1bcb1ab4dd7cada7148d0f7960b4a8135a561d43a62",
+    "R13_manifest": "470d3aadad2d7d3282dbdce28978885b243bb6963074d2dff23960ac44f73f8d"
+  },
+  "boundary": "fixed Moho and LAB at the archived HWR2 cap; confirm snapshot boundary and source values from PRE",
+  "analytic_checks": {
+    "gauss_orders": [
+      8,
+      16
+    ],
+    "absolute_energy_closure_W_m2": 1e-10,
+    "temperature_endpoint_K": 2e-07,
+    "flux_endpoint_W_m2": 2e-12
+  },
+  "candidate": "Differentiate the same HWR2 boundary and Hermite coupling at the bound age; compare rho Cp age derivative to PRE source plus flux divergence",
+  "no_time_advance": true,
+  "no_combined_radiogenic_source": true,
+  "GDH1": "historically water-loaded SOURCE geometry, never altered by this coupon"
+}

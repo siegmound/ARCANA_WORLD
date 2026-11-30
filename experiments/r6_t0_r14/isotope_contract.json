@@ -1,0 +1,28 @@
+{
+  "scope": "Six R12 allocations as direct candidate T0 elemental priors; no new elemental transfer or mass",
+  "R12_manifest": "f33ab30ea7acf2d5eed811f7858e994f535a0609580195665fd21c568d4dd243",
+  "epoch": {"scenario": "T0_210_Ma_before_reference", "earth_analogue_measurement_epoch": "modern terrestrial samples", "future_target": null},
+  "authorities": {
+    "element": "R8 McDonough 2003 table 3 Earth bulk analogues, R9-R11 sealed geography and R12 LP owner allocations",
+    "old_isotope": "../r6_t0_r8/element_sources.json",
+    "old_age": "../r6_t0_r9/pin.json",
+    "old_heat": "../r6_t0_r6/thermal.py",
+    "isotope_atom_fraction": "https://www.ciaaw.org/isotopic-abundances.htm",
+    "neutral_atom_mass": "https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl",
+    "thermalized_energy_authority": "https://doi.org/10.1002/2017GC006997"
+  },
+  "atom_fraction_nominal_delta": {
+    "K": {"K39":[0.932581,0.000044],"K40":[0.000117,0.000001],"K41":[0.067302,0.000044]},
+    "Th": {"Th230":[0.0002,0.0002],"Th232":[0.9998,0.0002]},
+    "U": {"U234":[0.000054,0.000005],"U235":[0.007204,0.000006],"U238":[0.992742,0.000010]}
+  },
+  "atomic_mass_u": {
+    "K39":38.9637064864,"K40":39.963998166,"K41":40.9618252579,"Th230":230.0331341,"Th232":232.0380558,
+    "U234":234.0409523,"U235":235.0439299,"U238":238.0507884,
+    "Ca40":39.962590863,"Ar40":39.9623831237,"Pb206":205.9744657,"Pb207":206.9758969,"Pb208":207.9766525,"He4":4.00260325413
+  },
+  "objective":"L1 normalized deviation from T0 analogue isotope mass shares jointly subject to same-owner element totals, reservoir and total mass, and atom-fraction constraints. Use source intervals as priors, not ARCANA uncertainty bounds.",
+  "later_epoch_inversion":"BLOCKED without age-identified later ARCANA stocks, complete coupled decay chain, and owner transport/retention. No Earth-modern target.",
+  "daughter_initial_intervals":"No initial daughter isotope assignment; bounds [0, owner element mass] where a candidate element budget exists, no finite bound from chemistry where absent.",
+  "tolerance":1e-10,"max_optimizations":6,"timeout_seconds":120,"official_promotion":false
+}

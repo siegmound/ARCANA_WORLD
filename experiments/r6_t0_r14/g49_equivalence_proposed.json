@@ -1,0 +1,20 @@
+{
+  "status": "PROPOSED_INACTIVE",
+  "historical": {"oracle": "S5", "threshold": 1e-10, "prior_failures_preserved": true},
+  "coverage": {"manufactured_cells": [62,496], "ranks": [1,2,4,8], "required_independent_full_replica": true},
+  "operators": {
+    "norm": "Frobenius norm of delta divided by max(reference block Frobenius norm, 1), also record max entry and absolute Frobenius norm",
+    "blocks": {"velocity":1e-12,"divergence":1e-12,"normal_trace":1e-12,"rotation_gauge":1e-12,"pressure_gauge":1e-12,"RHS":1e-12},
+    "structural_zero": "Freeze atlas and support; report structural zero block separately with maximum absolute tolerance 1e-12"
+  },
+  "quadrature": {"independent_orders":[16,20,24],"maximum_normalized_order_20_to_24_change":1e-12,"coverage":"all volume cells and boundary faces; independently assembled load and operator"},
+  "same_operator":{"coefficient":1e-10,"residual":1e-10,"independent_refinement":"freeze orderings, matrix and RHS"},
+  "field":{
+    "velocity_L2":1e-10, "velocity_energy":1e-10,"pressure_L2":1e-10,"normal_trace_L2":1e-10,"gauge_coefficients":1e-10,
+    "normalization":"Independent common-atlas quadrature and mass/energy metric square roots. Divide by max(reference norm,1). Use unshifted primal viscous energy on the constrained space and report its kernel explicitly.",
+    "rotation_cancellation":"Report Q2 and rigid component L2 norms and their cross term independently, the recombined physical L2, the cancellation ratio and sensitivity along the three mass-orthogonalized near-null modes. No replacement of the historical raw-coefficient result."
+  },
+  "invariants":{"force":1e-10,"moment":1e-10,"work":1e-10,"net_force":1e-10,"DG":1e-10,"kernel":1e-10,"gauge_constraints":1e-10,
+    "normalization":"Use the original frozen S5 mechanical normalization per invariant; match atlas and gauge convention."},
+  "applied_to_gate":false,"ASPECT_native":false,"restart":false
+}

@@ -1,0 +1,9 @@
+{
+  "baseline": "d184aeb7e7928d275f5cbc244f5d84cec3ea04b3",
+  "scope": "Frozen 496-cell R13 PETSc system, four ranks, staged nodal GAMG / pressure Jacobi / rational trace. No production solve.",
+  "smoother": {"steps":3,"lower_fraction":0.1,"upper_margin":1.000001,"method":"Outward-rounded maximum absolute row sum of D^-1 A. Use fixed Chebyshev endpoints. One symmetric multiplicative V-cycle; coarse diagonal inverse."},
+  "limits": {"ranks":4,"seconds_per_stage":150,"iterations":650,"address_space_per_rank_KiB":2621440,"true_residual":1e-10,"symmetry":1e-10,"linearity":1e-10,"independent_probe_pairs":8},
+  "stage_order":["bounded_exact","bounded_pressure","bounded_rational"],
+  "qualify_next_if_previous_converged_and_residual_pass":true,
+  "prior_R13_fail_immutable":true
+}
