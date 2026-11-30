@@ -1,3 +1,13 @@
+# Stato corrente — Ratifica G49-E dopo R17 — 2026-11-30
+
+L'autore ratifica esplicitamente G49-E per l'equivalenza numerica del solver associato, esclusivamente nello scope manufactured certificato R16: mesh 62/496, rank 1/2/4/8, quadrature 16/20/24 e soglie congelate R14. Decisione attiva a livello di autorità autoriale; il binding eseguibile deve verificare proposta, certificato, manifest e scope prima dell'ammissione. Il verdetto archiviato R16 PASS_EVIDENCE_ONLY e l'inattività storica R17 sono preservati. S5 conserva FAIL storico e soglia 1e-10. Nessuna estensione automatica a nuove mesh, operatori o stati fisici.
+
+[Receipt della ratifica](../experiments/r6_t0_r17/g49_e_author_ratification.json).
+
+Per R18: verificare il binding della ratifica; qualificare BoomerAMG mediante garanzia SPD dell'azione completa oppure valutare un contratto Krylov separato per backend non SPD; non avviare MINRES senza preflight. Riutilizzare strumenti esistenti, evitare ripetizioni. Recuperare autorità climatiche/pedologiche e checkpoint, risolvere input oceanici e comparatori termodinamici soltanto con evidenze compatibili. G49-E non qualifica scalabilità, ASPECT nativo, restart o ammissione fisica. CANON_R_G_SCOPE PASS, T0-R-D chiuso a 1/8, BIOME4 produzione chiusa e WORLD_HISTORY invariata a T0. Tutte le ratifiche e i verdict storici restano validi.
+
+---
+
 # Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
 
 R17 e il ripristino Git LFS sono verificati. BoomerAMG passa la sonda campionaria a sei modi, con qualificazione SPD e solve MINRES ancora aperti. G49-E resta inattivo e S5 conserva FAIL. Il core R6 verifica identità e parent dei provider, esegue P7C a 120 ka e routing D12 Fastscapelib e dimostra query multidominio su archivio sperimentale. Mancano checkpoint per il raffinamento, provider termico oceanico, input BIOME4 e join esatto Song. CANON_R_G_SCOPE PASS, T0-R-D chiuso a 1/8 e WORLD_HISTORY a T0.
