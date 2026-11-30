@@ -1,0 +1,30 @@
+{
+  "parent": "6e574f9189748c26e216034687edf009143bf1a1",
+  "R16_manifest": "649fb382d8d37f60a156091a1da2b5a055241e2c6a5fd0881c1c7ae7c68fe235",
+  "R15_manifest": "010f688011bc29c6e38e2d1dcc7668dc39aecf02b98c9df9ba8daa127c275086",
+  "R13_manifest": "470d3aadad2d7d3282dbdce28978885b243bb6963074d2dff23960ac44f73f8d",
+  "configuration": "PETSc 3.15.5 PCHYPRE BoomerAMG 2.22.1 with six R15 nodal interpolation vectors",
+  "options": {
+    "nodal_coarsen": "1",
+    "vec_interp_variant": "2",
+    "coarsen_type": "HMIS",
+    "interp_type": "ext+i",
+    "relax_type_all": "symmetric-SOR/Jacobi",
+    "max_iter": "1",
+    "tol": "0"
+  },
+  "ranks": 4,
+  "symmetry_max": 1e-10,
+  "linearity_max": 1e-10,
+  "positivity_min_exclusive": 0,
+  "full_action_samples": 8,
+  "nodal_mode_samples": 6,
+  "wall_s": 60,
+  "aggregate_pss_bytes": 2147483648,
+  "minimum_host_available_bytes": 2147483648,
+  "configure_wall_s": 120,
+  "build_wall_s": 600,
+  "decision": "Probe only. Sampled action is necessary for MINRES eligibility. An independent SPD justification would be required before a solve.",
+  "references": ["R13 Exact", "R13 Pressure", "R13 Rational"],
+  "PETSc_source": "https://web.cels.anl.gov/projects/petsc/vault/petsc-3.15.5/docs/src/ksp/pc/impls/hypre/hypre.c.html"
+}

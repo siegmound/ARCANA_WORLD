@@ -7,7 +7,7 @@ import subprocess
 import sys
 
 from arcana_worldsim.r6.consumer import ConsumerStateRequest
-from arcana_worldsim.r6.provider_run import Artifact, ExperimentalProviderRun, RunSpec
+from arcana_worldsim.r6.provider_run import Artifact, ExperimentalProviderRun, ParentRequirement, RunSpec
 from arcana_worldsim.r6.registry import ProviderDescriptor, ProviderRegistry
 from arcana_worldsim.r6.state import AuthorityClass, SpatialSupport, TimeSupport
 from arcana_worldsim.r6.store import HistoryStore
@@ -44,7 +44,7 @@ def run(out, r11, r12, r13, r15, gsw, surface):
                 "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "LC_ALL": "C.UTF-8"}
 
     def binding(provider, product, consumer, version, support, mask, owners, units, dataset, adapter,
-                *, runtime=python, parents=(), extra=None):
+                *, runtime=python, parents=(), requirements=(), extra=None):
         identities = {key: artifact(path) for key, path in {
             "runtime": runtime, "dataset": dataset, "contract": CONTRACT, "adapter": adapter,
             "python": python, **(extra or {}),
@@ -57,7 +57,7 @@ def run(out, r11, r12, r13, r15, gsw, surface):
               adapter_id=adapter.stem)
         registry.register(row)
         return RunSpec(provider, product, consumer, time, "T0-210Ma", 0., 0.,
-                       support, mask, owners, units, identities, PIN["provider_seconds"], 2000000, parents)
+                       support, mask, owners, units, identities, PIN["provider_seconds"], 2000000, parents, requirements)
 
     def execute(tag, spec, adapter, inputs, validator, extra_path=()):
         return engine.execute(spec, out / tag, lambda result: [str(python), "-s", str(adapter), str(result), *map(str, inputs)],
@@ -126,6 +126,8 @@ def run(out, r11, r12, r13, r15, gsw, surface):
     flex_spec = binding("gFlex", "static_flexure", "surface_evidence", "1.3.0", native, mask, owners,
                         {"deflection_m": "m", "loads_kg": "kg"}, source, scripts["surface_probe.py"],
                         runtime=surface_wheel, parents=(src["state_id"],),
+                        requirements=(ParentRequirement("SOURCE", "terrain", "terrain", source_spec.units,
+                                                        native, mask, owners),),
                         extra={"fastscapelib": route_wheel,
                                "gflex_adapter": REPO / "src/arcana_worldsim/r6/gflex_flexure_adapter.py",
                                "fastscape_adapter": REPO / "src/arcana_worldsim/r6/fastscapelib_surface_coupling.py"})

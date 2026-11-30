@@ -1,0 +1,9 @@
+{
+  "R16_manifest": "649fb382d8d37f60a156091a1da2b5a055241e2c6a5fd0881c1c7ae7c68fe235",
+  "run": {"seconds": 30, "output_bytes": 1000000, "aggregate_pss_bytes": 536870912, "host_available_floor_bytes": 2147483648, "sample_interval_s": 0.05},
+  "archives": {"campaign": "ARCANA_R16_20261130", "region": "R16 D12 coupon", "epoch": "T0-210Ma"},
+  "routing": {"shape": [5,5], "known_source_nodes": [6,8], "masked_source_node": 7, "internal_sink": 12, "outlet": 22, "adapters": ["SingleFlowRouter","PFloodSinkResolver"], "spacing": "sqrt(mean supported SOURCE area), m"},
+  "climate": {"age_ka": 120, "purpose": "P7C governed external historical forcing analogue on its native checkpoint"},
+  "solver_reuse": "The R16 ocean report is queried. No ocean inverse rerun.",
+  "physical_execution": false
+}

@@ -1,3 +1,11 @@
+# Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
+
+R17 integra i provider esistenti per CO₂ storica esterna e drenaggio topologico e usa le query reali del core R6 senza generare nuova storia. La qualifica del solver, il checkpoint per il raffinamento, il clima e suolo fisici, la chiusura termica oceanica e i comparatori di fusione restano aperti.
+
+[Chiusura](../docs/arcana/R6_MULTIDOMAIN_PROVIDER_INTEGRATION_R17_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r17/receipt.json) · [Ripristino](../experiments/r6_t0_r17/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/3c4d74743cedb9762b5dac3b4d001b83e5407553/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R16 integrazione provider e chiusura scientifica — 2026-11-30
 
 R16 chiude la produzione di evidenze candidate per G49-E, lʼinverso oceanico a temperatura manufactured e il riuso dei provider in HistoryStore sperimentale. Lʼattivazione G49-E resta in review autoriale. La scalabilità del solver, lʼammissione fisica oceanica, la fusione idrata e la termodinamica multicomponente del nucleo restano aperte.

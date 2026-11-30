@@ -1,3 +1,11 @@
+# Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
+
+Bundle R17 con inventario SHA-256 esatto, sorgenti, log MPI, verifica PSS e processi, HistoryStore sperimentale, controlli di cache e concorrenza, matrice BIOME4, preflight Song, plan di raffinamento e tentativi negativi. Download remoto e ripristino verificati.
+
+[Chiusura](../docs/arcana/R6_MULTIDOMAIN_PROVIDER_INTEGRATION_R17_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r17/receipt.json) · [Ripristino](../experiments/r6_t0_r17/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/3c4d74743cedb9762b5dac3b4d001b83e5407553/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R16 integrazione provider e chiusura scientifica — 2026-11-30
 
 Bundle evidenze R16 con inventario SHA-256 esatto di 135 file. Include certificato per clausola, matrici e log GAMG, gli inversi oceanici, i due runtime di superficie identificati per wheel, gli stati HistoryStore e gli esiti negativi. Il ripristino remoto verifica lʼinventario, le identità e la rilettura degli stati.

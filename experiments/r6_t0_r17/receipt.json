@@ -1,0 +1,140 @@
+{
+  "status": "CAMPAIGN_DOCUMENTED_AND_RESTORED",
+  "date_Europe_Rome": "2026-11-30",
+  "baseline": "6e574f9189748c26e216034687edf009143bf1a1",
+  "evidence": {
+    "root": "R6_T0_P1R17_20261130_NEW01",
+    "manifest_sha256": "09477d2f948da03083306686f5422a0ec572886399444274116f67aca86a13f6",
+    "files": 544,
+    "bytes": 978810,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r17-20261130-new01",
+    "commit": "3c4d74743cedb9762b5dac3b4d001b83e5407553",
+    "archive": "r17.tar.zst",
+    "archive_sha256": "3108bf5631b959db432f62b6af73d1690de92282234f0101db95620c596500a9",
+    "archive_bytes": 120938,
+    "from_fresh_GitHub_LFS": true,
+    "tests": 102,
+    "warnings": 1,
+    "fresh_tests_log_sha256": "3a5a96abd1e124a47499225a45d614bb0fc20f893461c568a1befb9731591d34",
+    "process_and_semaphore_check": {
+      "MPI_processes": 0,
+      "POSIX_semaphores": 0,
+      "SysV_semaphores": 0
+    }
+  },
+  "scientific_gate": {
+    "equivalence": "PASS_EVIDENCE_ONLY",
+    "activation": "INACTIVE_NO_SUBSEQUENT_AUTHORIAL_RATIFICATION",
+    "searched": [
+      "R17 handoff",
+      "current turn",
+      "maintained FAIR PROJECT_LEDGER and docs/arcana through baseline"
+    ],
+    "proposal_sha256": "5bc0914d82580a4121a93c88ec8f9a43fe558266f3e2bc1ddb818ddda254133c",
+    "certificate_sha256": "6feade81410555348b57a0a02313c7255ea026ba87a65619f1b3253e6468e35b",
+    "S5": {
+      "verdict": "FAIL",
+      "threshold": 1e-10
+    },
+    "scalable_backend": "UNQUALIFIED",
+    "ASPECT_native": "CLOSED",
+    "restart": "CLOSED",
+    "physical_admission": "CLOSED",
+    "new_S5_or_quadrature_runs": 0
+  },
+  "BoomerAMG": {
+    "verdict": "PASS_SAMPLED_ACTION_ONLY",
+    "metrics": {
+      "linearity": 5.795310725739909e-16,
+      "symmetry": 3.422035791817076e-17,
+      "positivity_min_sample": 80788.41103966587,
+      "setup_s": 2.341113983,
+      "probe_and_solve_s": 0.881742509,
+      "aggregate_PSS_KiB": 675696,
+      "reason": 0,
+      "iterations": 0,
+      "relative_original_residual": -1
+    },
+    "supervised": {
+      "wall_s": 4.310651622712612,
+      "sample_count": 16,
+      "peak_aggregate_pss_observed_bytes": 710051840,
+      "remaining": []
+    },
+    "MINRES_solve": false,
+    "references": {
+      "wip/pc_retry/exact.json": "e02bddb9ede6dc00d9ab2e23c6fe69ed3667afb6ceeb3f502b416f146919e602",
+      "wip/pc_retry/pressure.json": "73ad23136adc7ad6a5dc6fb62614abba6c62468a8de2f041d7e0a252dac8c3e0",
+      "wip/pc_retry/rational.json": "a60f17d5ef196b388d6769f8b1b535979972082ec257bf336a80d7b9cb444cc3"
+    }
+  },
+  "orchestrator": {
+    "experimental_store_states": 14,
+    "baseline_view": "view_2bbd3559f28fcd04597f3220c2cd7e8807684b6049d593ae8536f5c56f9bb594",
+    "final_view": "view_8405822b77101b87567d552e7cb10701cef0fdcb57c36c8a7c8483ce3c081370",
+    "identity_invalidations": 6,
+    "negatives": {
+      "wrong_product": "PROVIDER_PARENT_SUPPORT_OR_AUTHORITY",
+      "wrong_owner": "PROVIDER_PARENT_SUPPORT_OR_AUTHORITY",
+      "wrong_units": "PROVIDER_PARENT_SEMANTICS",
+      "wrong_semantics": "PROVIDER_PARENT_SEMANTICS",
+      "missing_requirements": "PROVIDER_PARENT_CONTRACT_REQUIRED",
+      "timeout": "DESCENDANTS_CLEANED",
+      "pss_limit": "PSS_BUDGET_DESCENDANTS_CLEANED"
+    },
+    "concurrent_conflicts": 1
+  },
+  "climate": {
+    "provider": "P7C_NOAA",
+    "checkpoint_ka": 120,
+    "co2_ppm": 269.86360214649324,
+    "scope": "external historical analog",
+    "BIOME4_eligible_anchors": 0,
+    "BIOME4_anchors": 12
+  },
+  "routing": {
+    "provider": "Fastscapelib 0.3.0",
+    "product": "drainage_topology",
+    "outlet": 22,
+    "state_id": "r6state_6bca559cb5050910885f4a1e6758c9ade0f5acbf3e638d0b22d7947cafb86ed0",
+    "physical_discharge": false
+  },
+  "ocean": {
+    "GSW_R16_reused": true,
+    "thermal_provider": "UNBOUND",
+    "new_inversions": 0
+  },
+  "thermodynamics": {
+    "Song": "BLOCKED_CHARGE_REDOX_AND_EXACT_OBSERVATIONS",
+    "Chen_observations": 4,
+    "error_bounds": "UNBOUNDED",
+    "core": "PROPOSED_INACTIVE"
+  },
+  "refinement": {
+    "request_id": "r6refinementrequest_6e8a7d6bbee571c1765ba0043f17e015ed7b272f63373b43e2f67d29a9d2ceb2",
+    "status": "BLOCKED_NO_QUALIFIED_CHECKPOINT"
+  },
+  "matrix": {
+    "providers": 20,
+    "sha256": "fd84e2432feb95b226363f365c66db091ec267d6c7ed7d1d1c8db033bd3474ff"
+  },
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": {
+    "preflight": "CLOSED",
+    "verified": 1,
+    "required": 8
+  },
+  "zero_activity": {
+    "M01": 0,
+    "planetary_integrations": 0,
+    "spin_up": 0,
+    "global_physical_solve": 0,
+    "ASPECT_native": 0,
+    "restart": 0,
+    "canonical_assignments": 0,
+    "regional_trajectories": 0,
+    "BIOME4_production": 0,
+    "WORLD_HISTORY_progress": 0
+  }
+}

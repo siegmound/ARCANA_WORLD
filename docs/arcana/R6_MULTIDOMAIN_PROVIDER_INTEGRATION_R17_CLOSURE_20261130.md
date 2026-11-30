@@ -1,0 +1,29 @@
+# ARCANA R17 — Integrazione multidominio dei provider
+
+R17 riparte dal baseline R16 `6e574f9189748c26e216034687edf009143bf1a1`. I risultati riguardano un archivio sperimentale, il supporto D12 del coupon SOURCE e un checkpoint storico P7C. CANON_R_G_SCOPE resta PASS. T0-R-D è chiuso a 1/8 e WORLD_HISTORY resta a T0.
+
+## G49-E e solver
+
+Il contratto R14 e il certificato R16 sono vincolati per digest. Nelle evidenze e istruzioni disponibili non risulta una ratifica autoriale successiva. G49-E resta `PASS_EVIDENCE_ONLY` e inattivo. S5 conserva `FAIL` alla soglia 10⁻¹⁰. Scalabilità, ASPECT nativo, restart e ammissione fisica conservano le proprie condizioni distinte. R17 non riassembla la quadratura.
+
+La prova riutilizza le matrici distribuite e il wrapper PETSc 3.15.5 a quattro rank. BoomerAMG 2.22.1 usa i sei vettori nodali R15, coarsening nodale, interpolazione vettoriale 2 e un ciclo fisso. Lʼazione completa mostra difetto di simmetria 3,42×10⁻¹⁷, difetto di linearità 5,80×10⁻¹⁶ e minimo campionario positivo 8,08×10⁴. Il picco PSS aggregato campionato è 677 MiB. Sui modi normalizzati il residuo energetico relativo di `B A v − v` è 4,37–5,10% per le traslazioni e 12,51–12,95% per le rotazioni. Questa metrica riguarda lʼazione dellʼinverso approssimato. I valori R16 riguardano invece la proiezione sui soli interpolanti archiviati. Il verdetto è `PASS_SAMPLED_ACTION_ONLY`. Lʼazione non ha ancora una giustificazione SPD globale e non viene avviato MINRES. Exact, Pressure e Rational R13 sono conservati. [PETSc 3.15.5 PCHYPRE](https://web.cels.anl.gov/projects/petsc/vault/petsc-3.15.5/docs/src/ksp/pc/impls/hypre/hypre.c.html)
+
+## Orchestrator e WorldHistory
+
+Lʼidentità di cache lega configurazione, argv, environment scientifico esplicito, codice del validatore, runtime e dipendenze dichiarate, dataset, supporto e seed. Per lʼoutput temporaneo si normalizza il solo percorso di risultato. I parent sono controllati su prodotto, provider, autorità, maschere, owner, unità, epoca, semantica e lineage. Il supervisore HPC FAIR registra PSS aggregato e tempo dei job R17 e ripulisce i discendenti nei test di timeout e memoria. Il ramo di compatibilità R16 conserva lʼesecuzione dei piccoli adapter senza supervisore. La prova verifica sei invalidazioni, una cache hit, sette rejection e il conflitto concorrente. La vista finale contiene 14 stati e 14 record di provenienza, inclusi i cinque stati R16.
+
+La query nella regione del coupon a T0 legge stock condizionale, flessione e drenaggio. Per terreno riporta entrambe le versioni sperimentali in conflitto. Lʼaudit recupera per ID la catena SOURCE usata dal drenaggio, il dossier oceanico archiviato e lo scalare CO₂ alla sua epoca nativa. La richiesta di raffinamento specifica due celle e fattore 2. Il planner restituisce il cono causale e il lookup dei checkpoint rivela che manca un checkpoint idoneo. Nessuna interpolazione o traiettoria è stata eseguita.
+
+## Clima, superficie e oceano
+
+P7C riproduce **269,863602 ppm a 120 ka** usando il bracket storico congelato e la conversione `external_age_BP=ARCANA_age_ka×1000+200`. Il CSV versionato aveva terminatori LF. Il replay ricostruisce CRLF e verifica il digest P7C originale. Il valore conserva la semantica di analogo storico esterno. La matrice dei 12 ancoraggi BIOME4 distingue dati storici, autorità SOURCE, supporti sperimentali e lacune. Il cache NetCDF storico e il binario BIOME4 non risultano nei percorsi FAIR verificati. Rimangono la temperatura mensile e il sole Krapp a 200/125 ka, il binding cloud Beyer, il minimo di temperatura ove richiesto, lʼelevazione e le maschere full-grid, WHC/Ksat dei sei strati e la verifica esatta del join. P7S offre un percorso di verifica pedologica a 0 ka per 65 celle. SoilGrids, HWSD e HiHydroSoil sono candidati per supporti terrestri presenti, con dipendenze da esplicitare e senza promozione ARCANA. BIOME4 ha zero ancoraggi eleggibili. [Contratto BIOME4](../../R6_BIOME4_PRODUCTION_INPUT_CONTRACT.md)
+
+Fastscapelib 0.3.0 è un provider autonomo con padre SOURCE. Su raster sintetico 5×5, una depressione interna isolata viene raccordata allʼoutlet 22 con priority flood e routing single-flow. La cella D12 sconosciuta è esclusa dai percorsi. Quote e owner originali sono conservati. Precipitazione, portata, infiltrazione, evaporazione e storage rimangono UNKNOWN. Gli scambi verso suolo e oceano richiedono i join di griglia, epoca e autorità dichiarati in `audit.json`.
+
+I sei dossier oceanici R16 sono conservati. Per una chiusura fisica serve temperatura *in situ* con profondità o pressione, wet mask e geometria SOURCE, condizioni termiche superficiali e geotermiche e incertezza governate. GSW fornisce lʼEOS. Un modello marino come NEMO sarebbe un provider termico candidato dopo binding delle condizioni. Nessuna regolazione di acqua, soluti o carico GDH1 e nessuna importazione di salinità terrestre.
+
+## Termodinamica
+
+Song è stato valutato per 3–6 GPa e non passa il preflight. Il record pubblico consente di identificare KLB-1 e la sensibilità alla concentrazione nominale di acqua. Mancano ancora il join esatto di carica, normalizzazione, acqua e redox per run, osservazioni complete dei prodotti e compatibilità di calibrazione. MAGEMin `ig` ha le specie candidate. Perple_X BL691 ha un fixture metabasitico e il liquido JH installato è anidro. Restano acquisiti i quattro comparatori Chen a 13 GPa e BurnMan sui 30 punti R13. Gli errori della previsione Song rimangono UNBOUNDED. La proposta del nucleo caldo resta inattiva. [Studio Song](https://doi.org/10.1016/j.epsl.2025.119574)
+
+Zero M01, integrazioni planetarie, spin-up, solve fisici globali, ASPECT nativo, restart, assegnazioni canoniche, nuove traiettorie regionali, produzione BIOME4 e avanzamenti WORLD_HISTORY. [Receipt](../../experiments/r6_t0_r17/receipt.json) · [Ripristino](../../experiments/r6_t0_r17/RESTORE.md)

@@ -1,3 +1,11 @@
+# Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
+
+Il backend BoomerAMG necessita di una giustificazione dellʼazione SPD per MINRES. La produzione BIOME4 richiede reidratazione dei cache climatologici, binding delle variabili e join di elevazione, maschere e suolo. La chiusura oceanica richiede profilo termico e confini governati. Song richiede carica, redox e osservazioni per run. Per il raffinamento manca il checkpoint con autorità e dipendenze verificabili. Deep mantiene autorità separata.
+
+[Chiusura](../docs/arcana/R6_MULTIDOMAIN_PROVIDER_INTEGRATION_R17_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r17/receipt.json) · [Ripristino](../experiments/r6_t0_r17/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/3c4d74743cedb9762b5dac3b4d001b83e5407553/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R16 integrazione provider e chiusura scientifica — 2026-11-30
 
 Per la review autoriale di G49-E, usare il certificato R16 e mantenere distinta la qualifica di scalabilità. Per il solver, la proiezione energetica identifica le rotazioni come limite del coarse a tre modi. Le prove R16 non hanno qualificato un nuovo precondizionatore. Per il confronto idrato servono carica esatta, redox e calibrazione sullo stesso P–T–X. Lʼoceano fisico richiede profili termici e condizioni al contorno governate. BIOME4 richiede i provider indicati nella matrice e Deep conserva autorità separata.

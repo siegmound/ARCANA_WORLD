@@ -1,3 +1,11 @@
+# Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
+
+R17 e il ripristino Git LFS sono verificati. BoomerAMG passa la sonda campionaria a sei modi, con qualificazione SPD e solve MINRES ancora aperti. G49-E resta inattivo e S5 conserva FAIL. Il core R6 verifica identità e parent dei provider, esegue P7C a 120 ka e routing D12 Fastscapelib e dimostra query multidominio su archivio sperimentale. Mancano checkpoint per il raffinamento, provider termico oceanico, input BIOME4 e join esatto Song. CANON_R_G_SCOPE PASS, T0-R-D chiuso a 1/8 e WORLD_HISTORY a T0.
+
+[Chiusura](../docs/arcana/R6_MULTIDOMAIN_PROVIDER_INTEGRATION_R17_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r17/receipt.json) · [Ripristino](../experiments/r6_t0_r17/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/3c4d74743cedb9762b5dac3b4d001b83e5407553/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R16 integrazione provider e chiusura scientifica — 2026-11-30
 
 R16 e il ripristino Git LFS sono verificati. G49-E passa il certificato numerico su due mesh e otto configurazioni MPI per review autoriale. S5 conserva FAIL a 10⁻¹⁰. Il coarse MUMPS di GAMG conserva FAIL con residuo 5,9331×10⁻⁶ a 650 iterazioni. SOURCE, GSW e gFlex pubblicano evidenza sperimentale interrogabile. Sei dossier oceanici candidati chiudono con inventari congelati e temperatura manufactured. Il comparatore idrato e il Gibbs comune del nucleo restano aperti. CANON_R_G_SCOPE PASS, T0-R-D chiuso a 1/8 e WORLD_HISTORY a T0.

@@ -1,3 +1,11 @@
+# Stato corrente — R17 integrazione multidominio dei provider — 2026-11-30
+
+R17 aggiunge la sonda PETSc/hypre a sei modi, il binding del supervisore e la prova atomica concorrente, il replay P7C e il router topologico Fastscapelib. La query verifica conflitti, risoluzione e provenienza e pianifica un raffinamento senza avviarlo. I 544 file sono ripristinati da Git LFS. Passano 102 test, con un warning BurnMan di deprecazione.
+
+[Chiusura](../docs/arcana/R6_MULTIDOMAIN_PROVIDER_INTEGRATION_R17_CLOSURE_20261130.md) · [Receipt](../experiments/r6_t0_r17/receipt.json) · [Ripristino](../experiments/r6_t0_r17/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/3c4d74743cedb9762b5dac3b4d001b83e5407553/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R16 integrazione provider e chiusura scientifica — 2026-11-30
 
 R16 ha applicato il contratto G49-E R14 agli operatori R15 e agli stati MPI R12, verificato un coarse esatto MUMPS senza convergenza, integrato SOURCE, GSW e gFlex in HistoryStore sperimentale, restaurato Fastscapelib e verificato le osservazioni idrate e i limiti dei database installati. Il download LFS ha ripristinato 135 file. I replay del certificato, del coarse e del report termodinamico coincidono byte per byte. Passano 100 test FAIR, con un warning deprecazione BurnMan.
