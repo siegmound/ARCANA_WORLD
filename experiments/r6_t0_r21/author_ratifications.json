@@ -1,0 +1,111 @@
+{
+  "schema": "ARCANA_R21_SCOPED_AUTHOR_RATIFICATIONS_V1",
+  "date_Europe_Rome": "2026-12-09",
+  "author_statement_verbatim": "rafico le due decisioni",
+  "interpretation": "Ratifies both specifically scoped decisions A and B offered after R20; no other authority or numerical criterion changed.",
+  "baseline_commit": "597325cf63f9795e698766b1c3ec63b6872e541a",
+  "decisions": {
+    "A": {
+      "decision": "ADOPT_R14_DIRECT_ISOTOPE_REFERENCE_CANDIDATE_T0",
+      "authorial_status": "RATIFIED_CANDIDATE_REFERENCE",
+      "epoch": "210 Ma",
+      "contract": {
+        "path": "experiments/r6_t0_r14/isotope_contract.json",
+        "commit": "597325cf63f9795e698766b1c3ec63b6872e541a",
+        "git_blob": "c2549eb513f2c44a793245786de8266afd5cb2be"
+      },
+      "evidence": {
+        "R14_evidence_commit": "9c2619809da8cf8dd10c2378bde32deeb31ee5a1",
+        "R14_manifest_sha256": "aadf3bb797d4ef9af72685f0bbbdcffd8fada4e737e6c68db11362c36bd3b8a8",
+        "isotope_json_sha256": "5b5d3ad5b8c4d65debbcfde6eed2b0b68da6b4b86ad28d278e6273c3c3e02dd0",
+        "R20_commit": "c9388ac928a45d5f4cf468b02dc763cdcf26586a",
+        "R20_evidence_commit": "e9a0a0aad16e84f6f45d84525b53f5735dce7e4d",
+        "R20_manifest_sha256": "fb45e4d0e041d61400c04e596d628eac7999e8a3b13b56de491d3c8d4fb8b3a2",
+        "R20_isotope_reconciliation_sha256": "e20fef0d1a1e3106492c6fc6465fbd4cdf0e26a8d0383e9bf863aef09a556cf8",
+        "candidate_fit_count": 6
+      },
+      "constraints": [
+        "All six R12 elemental and owner inventories retained unchanged; no scenario selection, new fit, canonical allocation or physical admission.",
+        "CIAAW modern terrestrial measurements are same-epoch candidate priors for independent ARCANA, not measurements of ARCANA nor exhaustive uncertainty bounds.",
+        "R13/R19 backdate FAIL preserved (U +3.446102586%, Th +1.045144649%). No Earth-modern future target.",
+        "Initial daughters, disequilibrium, transport and retention remain unknown; effective U238 chain heat includes intermediates.",
+        "No automatic PRE substitution or additive heat. Any later source replacement needs support, ownership and independently verified energy balance."
+      ]
+    },
+    "B": {
+      "decision": "AUTHORIZE_ASPECT_NATIVE_MANUFACTURED_QUALIFICATION_ONLY",
+      "authorial_status": "RATIFIED_CONDITIONAL_MANUFACTURED_QUALIFICATION",
+      "proposal": {
+        "path": "experiments/r6_t0_r20/aspect/native_review.json",
+        "commit": "597325cf63f9795e698766b1c3ec63b6872e541a",
+        "git_blob": "cfb8ee90385e977f9ba6eed9d449cd6dcef8f3fc"
+      },
+      "ABI_evidence": {
+        "R20_commit": "c9388ac928a45d5f4cf468b02dc763cdcf26586a",
+        "R20_manifest_sha256": "fb45e4d0e041d61400c04e596d628eac7999e8a3b13b56de491d3c8d4fb8b3a2",
+        "coupon_binary_sha256": "9dd9af020217d0b6e320403a1067b6d1b19c68a134177ae49a0f6a7fe41fd51d",
+        "status": "PASS_PINNED_COMPILE_AND_LINK_ONLY"
+      },
+      "authorized_scope": [
+        "Pinned ASPECT 3.2.0-pre runtime and compatible toolchain, synthetic manufactured problems only.",
+        "Progressive native assembler registration, uniform analytic benchmark, small AMR ownership and constraint/trace/datum tests, independent operator/RHS and mechanical audit, manufactured solve only after applicable preceding preflight and frozen thresholds pass.",
+        "Pin applicable G45/G46/R14 criteria, runtime, analytic reference, mappings, boundary conditions, negative controls and resource budgets before execution.",
+        "MPI 1/2/4/8 expansion and convergence only after previous stages pass; new operators require independent evidence, not automatic G49-E inheritance."
+      ],
+      "forbidden": [
+        "Physical ARCANA solve or spin-up",
+        "Physical restart and new native restart qualification without separate review",
+        "Planetary radial integration",
+        "Automatic G49-E extension",
+        "Production or canonical assignment"
+      ],
+      "historical_verdicts_preserved": [
+        "G46 original mapped AMR operator failure",
+        "S5 FAIL 1e-10",
+        "R19 serial FGMRES FAIL",
+        "R20 bounded hybrid PASS",
+        "MINRES/BoomerAMG SPD unproven"
+      ]
+    }
+  },
+  "R21_evidence": {
+    "commit": "6558e8cdf9ee7ef264b720b4d631487fe7ed2956",
+    "manifest_sha256": "839eb515271145be5f61bee335bc23291ab78903ca36905062455d813a07d64a",
+    "archive_sha256": "6e1fd57c7dcca5c5d097fed109dfbf708aeb56b00b3f66cb0db0965b7a3fa7ee",
+    "receipt_git_blob": "29bb676d345d20a761efbbcd14d76c492ab128b7",
+    "salt_closure": "FAIL_RETAINED",
+    "ExoPlaSim_segmented_restart": "FAIL_RETAINED",
+    "ExoPlaSim_full_budgets": "UNBOUNDED"
+  },
+  "unchanged": {
+    "CANON_R_G_SCOPE": "PASS",
+    "T0_R_D": "CLOSED_1_OF_8",
+    "G49_E": "ACTIVE_R16_CERTIFIED_OPERATORS_ONLY",
+    "core_effective": "PROPOSED_INACTIVE",
+    "Deep": "SEPARATE_CANON_AUTHORITY",
+    "BIOME4_historical": "0/12",
+    "BIOME4_production": false,
+    "physical_T1": null,
+    "WORLD_HISTORY_elapsed_years": 0,
+    "M01_executions": 0,
+    "physical_admission": false
+  },
+  "preserve": [
+    "A_FULL_MANTLE_ADAPTIVE",
+    "P1-B",
+    "initialization B differentiated",
+    "P2",
+    "P3",
+    "Newtonian reference",
+    "Earth-like independent evolution",
+    "Orchestrator-First",
+    "canon v0.3.73",
+    "SOURCE",
+    "G15-R",
+    "D024/D025",
+    "original T0-R-D ratification",
+    "all historical receipts and gates"
+  ],
+  "runtime_enforcement": "R22 must verify the committed receipt and pinned source/evidence identities before executable use. Authorization is not a scientific PASS. No execution or code changes are performed by this document.",
+  "verification_basis": "GitHub source, published receipts and LFS manifest/pointer metadata checked by recorder; FAIR tests and actual archive bytes not independently rerun or retrieved."
+}
