@@ -1,3 +1,16 @@
+# Stato corrente — Doppia ratifica autoriale dopo R21 — 2026-12-09
+
+L'autore ratifica entrambe le decisioni proposte dopo R20. [Receipt autoriale](../experiments/r6_t0_r21/author_ratifications.json).
+
+- A: R14 diretto è il riferimento isotopico candidato ratificato a T0 (210 Ma); tutti i sei dossier e stock elementali R12 rimangono congelati, senza selezione o ammissione fisica, senza sostituzione PRE automatica. R13/R19 FAIL preservato. Figli iniziali, disequilibrio, trasporto e ritenzione restano UNKNOWN.
+- B: autorizzata la qualificazione nativa ASPECT manufactured progressiva sul runtime fissato e con preflight/criteri congelati, secondo la proposta R20. Non autorizzati restart fisici, nuovi restart nativi senza review distinta o simulazioni fisiche ARCANA. G49-E resta limitato agli operatori certificati R16; nessuna promozione scientifica automatica.
+
+R22 deve verificare il binding della doppia ratifica e i digest delle evidenze, quindi procedere con ASPECT manufactured per stadi. Riutilizzare i runtime NEMO/XIOS e ExoPlaSim R21, senza ripetere build o benchmark acquisiti: audit salino discreto con livelli temporali, filtro e precisione I/O; diagnosi del FAIL restart segmentato ExoPlaSim e delle componenti di bilancio mancanti. Mantenere i FAIL R21 e UNBOUNDED finché nuovi controlli non qualificano uno scope distinto. Preparare alternative iniziali T0 radiative, atmosferiche e oceaniche con prior source-bound e review distinta; usare P3 per sottosistemi indipendenti soltanto se fisicamente chiusi e autorizzati. Nessun nuovo fit isotopico senza necessità, nessuna somma automatica a PRE.
+
+CANON_R_G_SCOPE=PASS; T0-R-D=CLOSED_1_OF_8; BIOME4 storico 0/12, produzione chiusa; core efficace inattivo; Deep sotto autorità canonica separata; WORLD_HISTORY invariata. Tutte le ratifiche, soglie e verdict storici preservati.
+
+---
+
 # Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
 
 XIOS2 e NEMO Ocean 4.2.0 compilano con MPI/NetCDF parallelo verificati. PAPA completa 240 passi, con calore/acqua equivalente PASS nello scope e sale FAIL. ExoPlaSim prosegue dal checkpoint R20 e fallisce la parità segmentata. Bilanci climatici completi UNBOUNDED. Due stati esterni interrogabili in HistoryStore. T0-R-D chiuso, ASPECT ancora senza ratifica nuova, zero avanzamenti fisici.
