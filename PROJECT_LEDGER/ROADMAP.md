@@ -1,3 +1,11 @@
+# Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
+
+R20 lega il percorso diretto R14 e qualifica campi climatici esterni. Per il percorso causale verso WORLD_HISTORY, restano da qualificare gli endpoint fisici di atmosfera, acqua e mantello, e le leggi conservative T0-C. I gate su nucleo caldo, ASPECT nativo e BIOME4 produzione restano chiusi.
+
+[Chiusura](../docs/arcana/R6_INITIAL_STATE_CLIMATE_R20_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r20/receipt.json) · [Ripristino](../experiments/r6_t0_r20/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e9a0a0aad16e84f6f45d84525b53f5735dce7e4d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
 
 R19 circoscrive il difetto degli inventari U/Th, mappa il percorso fisico indipendente e chiude le prove dei provider negli scope numerici descritti. Restano aperti qualifica nativa e scalabile, ammissione T0, clima fisico, produzione BIOME4 e avanzamento WorldHistory. Deep conserva la sua autorità.

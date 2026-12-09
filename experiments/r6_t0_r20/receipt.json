@@ -1,0 +1,116 @@
+{
+  "status": "CAMPAIGN_PUBLISHED_AND_RESTORED_WITH_SCOPED_BLOCKERS",
+  "date_Europe_Rome": "2026-12-09",
+  "baseline": "a82e547bb36fbcb95fe2c92a588da8471a6370a1",
+  "code_branch": "r6/g36r2-fair-repair-20261127",
+  "evidence": {
+    "root": "R6_T0_P1R20_20261130_NEW01",
+    "manifest_sha256": "fb45e4d0e041d61400c04e596d628eac7999e8a3b13b56de491d3c8d4fb8b3a2",
+    "files": 163,
+    "bytes": 141925229,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r20-20261209-new01",
+    "commit": "e9a0a0aad16e84f6f45d84525b53f5735dce7e4d",
+    "archive": "r20.tar.zst",
+    "archive_sha256": "5c7a930fa2fa16a874909cbe93ced787c85f7109ef2f3afeee63a395e0d87b84",
+    "archive_bytes": 84832867,
+    "from_fresh_GitHub_LFS": true,
+    "fresh_validation_log_sha256": "4a3a9d07e1ff6ea0f11d4a8aa3c738b73fb1fce96306c562c8fe7a1011026034",
+    "regressions_passed": 55,
+    "regression_log_sha256": "1d7998c543e22ab7712c40275589e130372e8ef48b2eea5ccf222137b399c784",
+    "supervised_jobs_verified_no_remaining": [
+      "aspect_abi_NEW01/RUN_EXIT.json",
+      "correction/RUN_EXIT.json",
+      "exo_archive_NEW01/adapter/RUN_EXIT.json",
+      "exo_archive_NEW02/adapter/RUN_EXIT.json",
+      "exo_native_NEW01/RUN_EXIT.json",
+      "nemo_preflight_NEW01/RUN_EXIT.json"
+    ]
+  },
+  "isotopes": {
+    "R13_R19": "FAIL_U_TH_FIXED_STOCK_BACKDATE",
+    "U_percent_excess": 3.446102586,
+    "Th_percent_excess": 1.045144649,
+    "R14_direct": "PASS_CANDIDATE_FIXED_STOCK_6_OF_6",
+    "refits": 0,
+    "physical_admission": false,
+    "sha256": "e20fef0d1a1e3106492c6fc6465fbd4cdf0e26a8d0383e9bf863aef09a556cf8"
+  },
+  "ExoPlaSim": {
+    "version": "3.4.2",
+    "status": "PASS_EXTERNAL_MONTHLY_FIELDS_AFTER_READ_ONLY_RECOVERY",
+    "original_wrapper_exit": 1,
+    "wall_s": 218.1929183602333,
+    "peak_PSS_B": 122825728,
+    "months": 12,
+    "native_intervals": 72,
+    "fields": 19,
+    "state": {
+      "state_id": "r6state_795116cd2a46ac9e9064a4caad7db845779cb9874266463670ee5267bc45da29",
+      "provenance_id": "r6prov_6cd6ff07a3f2110a41b38e90f8c1800d39da89afccf33a483248cacf33dc1579",
+      "payload_sha256": "5916ebd12032ce3865768a78d7fa61eecf529a9e61893e1f26d235678c2ecac3",
+      "cache_key": "f31666c6aa9e60b8e8f3e4d2c17a938f35cd2e52db1757ed0f40aa62f61a5062"
+    },
+    "toa_net_W_m2": 43.08465180530376,
+    "surface_net_W_m2": 51.92797710410516,
+    "closure": "UNBOUNDED_WITHOUT_ENDPOINT_STOCKS_AND_INTERNAL_TERMS"
+  },
+  "NEMO_Ocean": {
+    "version": "4.2.0",
+    "commit": "5cf0c3d61b751a102fe9de9c8ffe61a7216946cc",
+    "status": "BLOCKED_STOCK_XIOS2_ABI",
+    "PAPA_v4_0_candidate_input_sha256": "63fd789d9e82e43af2a6b49a3eed823d287b2ae475e37a68961b10f89647a953",
+    "input_v4_2_authority": "UNBOUND",
+    "native_executions": 0,
+    "R19_GSW_conversions_reused": 18,
+    "R16_inversions_repeated": 0
+  },
+  "T0": {
+    "CANON_R_G_SCOPE": "PASS",
+    "dossier_sha256": "9ebc1b89ff33eca9253219d238fde27bd1faf3ea8d01649ae189b3c893d54747",
+    "remap_sha256": "3aeacc60b12198b3b554495daf95b09d52a9e68fe3dbfeeeac0f5a77e274d837",
+    "T0_R_D": {
+      "verified": 1,
+      "required": 8,
+      "closed": true
+    },
+    "physical_case_selected": null
+  },
+  "G49": {
+    "state": "PASS_BOUNDED_HYBRID_SUPERLU_REFINEMENT",
+    "preexisting_FGMRES_passes_reused": 7,
+    "R19_496_1_original_FAIL_preserved": true,
+    "history_S5": {
+      "verdict": "FAIL",
+      "threshold": 1e-10,
+      "raw_velocity_S5": 1.2154127178172806e-10
+    },
+    "threshold": 1e-10,
+    "relative_residual": 8.256200892238493e-16,
+    "Q2": 9.298121445000847e-16,
+    "joint_velocity": 9.298891641100004e-16,
+    "MINRES_SPD": "UNPROVEN",
+    "activation_scope": "R16_CERTIFIED_ONLY"
+  },
+  "ASPECT": {
+    "status": "PASS_PINNED_COMPILE_AND_LINK_ONLY",
+    "binaries": {
+      "libarcana_r20_abi.release.so": "9dd9af020217d0b6e320403a1067b6d1b19c68a134177ae49a0f6a7fe41fd51d"
+    },
+    "native_executions": 0
+  },
+  "BIOME4": {
+    "eligible_historical_climate_layers": 0,
+    "required": 12,
+    "production": false
+  },
+  "M01_executions": 0,
+  "planetary_radial_integrations": 0,
+  "physical_ARCANA_solves": 0,
+  "physical_ARCANA_spinup": 0,
+  "physical_restarts": 0,
+  "canonical_assignments": 0,
+  "regional_trajectories": 0,
+  "WORLD_HISTORY_elapsed_years": 0,
+  "production_authorized": false
+}

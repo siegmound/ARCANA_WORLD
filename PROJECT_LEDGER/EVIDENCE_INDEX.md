@@ -1,3 +1,11 @@
+# Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
+
+Campagna R20. Il manifest verifica 163 file, inclusi il campo climatico mensile come stato HistoryStore, log nativi, correzione G49, coupon ABI, remap T21/T42, inventari T0 e preflight NEMO/PAPA.
+
+[Chiusura](../docs/arcana/R6_INITIAL_STATE_CLIMATE_R20_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r20/receipt.json) · [Ripristino](../experiments/r6_t0_r20/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e9a0a0aad16e84f6f45d84525b53f5735dce7e4d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
 
 Bundle R19 con inventario SHA-256 esatto, postflight MPI e telemetria, closure T0, preflight dei provider, coupon Beyer, conversioni GSW e archivio HistoryStore raffinato. Conservati tentativi negativi e verifica di restore su download Git LFS.

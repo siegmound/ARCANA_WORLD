@@ -1,0 +1,25 @@
+{
+  "ExoPlaSim": {
+    "scope": "External native transients, HistoryStore FIXTURE_ONLY",
+    "time_support": "360_day year, twelve half-open 2592000-second windows, instantaneous stock endpoints unavailable",
+    "space_support": "EXOPLASIM_T21_GAUSSIAN 32x64 outward sphere; native latitudes and longitudes plus Gaussian weights in monthly.npz",
+    "fields": "Nineteen typed fields in exo_fields.UNITS. Surface vs 2-m temperature distinct. No insolation duration or 10-m winds inferred.",
+    "history_binding": "One interval envelope carrying twelve values per Gaussian cell and variable; native input, processing, scope and units are hashed in provenance; UNKNOWN physical uncertainty."
+  },
+  "NEMO_Ocean_GSW": {
+    "scope": "Exchange contract only; C1D_PAPA runtime has no archived output",
+    "stock_EOS": "ln_eos80=true; practical salinity SP and potential temperature referenced to surface. Validate source metadata against the actual dataset and configuration.",
+    "adapter": "Reuse R19 GSW 3.6.23 conversions. Parse ITS-90 and SP or already bound SA explicitly; convert absolute pressure Pa to sea pressure dbar by (Pabs-Pref)/10000. SA_from_SP needs location and appropriate authority for the salinity anomaly. For ARCANA use a composition-derived salinity and declared reference rather than the terrestrial atlas unless authorized. Use CT_from_pt for potential temperature and CT_from_t for in-situ temperature.",
+    "forbidden_identity": "No relabelling SP as SA, potential or in-situ temperature as CT, or EOS80 density as TEOS-10 density; preserve original and converted channels.",
+    "interval_support": "Native vertical cell bounds, wet volumes/free surface, coordinate/frame, datum, calendar and exact flux signs/time bounds required.",
+    "native_acceptance_plan": "Pinned one-column PAPA with thermal, freshwater, salt, stress and radiation forcing. Audit heat incl moving surface, water and salt content from endpoint inventories with matched boundary fluxes and EOS semantics. Document vertical convergence and netCDF/XIOS identity before awarding PASS.",
+    "history_binding": "A qualified run goes through ExperimentalProviderRun and HistoryStore with Dataset, native file digests, configuration, parent inputs, calendar, support and uncertainties. No placeholder trajectory."
+  },
+  "BIOME4": {
+    "historical_climate_layers_eligible": 0,
+    "historical_climate_layers_required": 12,
+    "P7S": "No new custody identified. Do not retry old roots or the Beyer and Fastscapelib fixtures.",
+    "pedology": "Retain the six-layer contract and provenance. Future physical ARCANA may provide qualified climate inputs without a legacy terrestrial archive.",
+    "production": false
+  }
+}

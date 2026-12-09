@@ -1,0 +1,13 @@
+{
+  "scope": "External transient aquaplanet, one native year, no restart and no ARCANA state",
+  "source_sha256": "fae502a92f5997ffd18b0bb85b9f0f0677857c62c5d1293f605c9799026f64c2",
+  "source_license": "GPL-2.0",
+  "grid": {"resolution": "T21", "layers": 10, "ncpus": 1, "precision": 8},
+  "initialization": "Native ExoPlaSim 3.4.2 cold start, upstream bundled defaults, all-ocean mask and flat surface, no restart file",
+  "forcing": {"aquaplanet": true, "fixedorbit": true, "flux": 1361.0, "gravity": 9.80665, "radius": 1.0, "rotationperiod": 1.0, "year": 360, "eccentricity": 0.0, "obliquity": 0.0, "timestep": 45.0, "pN2": 0.78084, "pO2": 0.20946, "pAr": 0.00934, "pCO2": 0.00036, "pressure": 1.0, "seaice": true, "mldepth": 50.0, "co2weathering": false, "evolveco2": false},
+  "months": 12,
+  "native_years": 1,
+  "expected_native_samples_per_year": 12,
+  "conservation_scope": "Report raw Gaussian-weighted monthly diagnostics; pressure/gravity is a column mass proxy, month means are not stock endpoints. No equilibrium or whole-budget closure awarded from fluxes alone.",
+  "wall_s": 360, "aggregate_pss_bytes": 2147483648, "host_floor_bytes": 2147483648, "cpu": 6
+}

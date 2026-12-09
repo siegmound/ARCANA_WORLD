@@ -1,0 +1,40 @@
+{
+  "status": "T0_R_D_CLOSED_1_OF_8",
+  "references": ["R12/physics.json", "R13/resume/reduced.json", "R16/core_effective_proposal.json", "R16-R19 historical negative results"],
+  "alternatives": [
+    {
+      "candidate": "BurnMan 2.1 SLB2011 dry reduced envelope",
+      "P_T_X": "30 sealed R13 points from six Mg-Fe-Si-Al-Ca-Na-O candidate bulk allocations; local center 40 GPa at 1885 K for the first candidate; only its retained neighboring stencil",
+      "scope": "Reduced dry solid equilibrium and derivatives. Frozen versus re-equilibrated center/stencil difference retained, including e.g. 0.001998 kg/m3 density at 40 GPa and 1887 K for the first candidate.",
+      "comparator": "Internal reduced comparison is quantitative. No independent full-composition match. The four Chen points are independent hydrous KLB-1 observations at 13 GPa, 1800–2100 K and 1 wt% nominal water, outside the reduced dry test.",
+      "physical_error": "UNBOUNDED",
+      "impact": "Local density/enthalpy/elastic derivatives only within support. No planetary g(r) closure, full-liquid transitions, water partition, latent heat or aggregate creep. Fresh authorship decision required for any reduced-composition physical allocation."
+    },
+    {
+      "candidate": "MAGEMin ig and Perple_X phase-model alternatives",
+      "P_T_X": "KLB-1 3–6 GPa hydrous Song scope or 13 GPa Chen only after calibration and crosswalk. Installed Perple_X BL691 hydrous liquid is low-pressure metabasite; peridotitic JH liquid is anhydrous.",
+      "scope": "Phase/species inventory screening only. Mantle high-P NCFMAS branches lack hydrous liquid.",
+      "comparator": "Historical Chen four-point table gives FeO assumption sensitivity of 0.6–4.1 percentage points. Experimental charge/redox/product water join and calibration in the requested envelope absent, so this is not prediction error.",
+      "physical_error": "UNBOUNDED",
+      "impact": "No justified density, melting or enthalpy feedback for gravity, thermal boundary or viscosity. Reconsider after matched experiments, then independently govern bulk, water and redox."
+    },
+    {
+      "candidate": "RTpress pure liquid alternative plus independent solidus comparisons",
+      "P_T_X": "At 135 GPa, three retained below-grid evaluations 3200/3500/3800 K; 4200/4500 K interpolable only on the simple endmember liquid branch",
+      "scope": "Interpolation of that endmember only. Three R12 comparator studies bracket analogue solidus at unequal locations/compositions.",
+      "comparator": ["10.1126/science.1192448", "10.1016/j.epsl.2011.02.006", "10.1002/2013JB010616"],
+      "physical_error": "UNBOUNDED",
+      "impact": "No joint melt fraction/deep inventory, transition, common density or viscosity. Keep analogue envelopes comparison-only until new matched P-T-X support and authorial choice."
+    },
+    {
+      "candidate": "Effective Fe–Ni–light-element core or common Gibbs database",
+      "P_T_X": "Inactive candidate local liquid 135 GPa, 3600/3900/4200 K; independently specified Fe-Ni-C-O-S-Si-H composition still absent",
+      "scope": "Fe–C binary comparator and ECAM preflight are not a common liquid/solid Gibbs reference. Density/K_T/alpha/Cp maximum proposal holdout limits 2/5/10/10 percent are future thresholds.",
+      "comparator": "10.1029/2024JB029641 is relevant for the Fe–C binary, not a joined ARCANA alloy benchmark.",
+      "physical_error": "UNBOUNDED",
+      "impact": "No core density or gravity correction, CMB thermal profile, partitioning, latent heat, or rheology. Requires matched measurements and a separate authorial decision plus activation gate."
+    }
+  ],
+  "retained": "R8–R19 negative results; no repeat of Song, Chen, Wei or K14-Zhai; no new model activated",
+  "M01_executions": 0
+}

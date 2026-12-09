@@ -1,3 +1,11 @@
+# Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
+
+I sei fit R14 chiudono il bilancio T0 candidato. R13/R19 conserva FAIL. ExoPlaSim T21 completa il transiente esterno e HistoryStore rende interrogabili dodici mesi. NEMO1D resta in preflight XIOS2. G49 supera il postflight solo per la nuova correzione ibrida 496/1. ASPECT ha un coupon ABI compilato e linkato. T0-R-D è chiuso a 1/8 e BIOME4 storico a 0/12. Zero promozioni o avanzamenti fisici.
+
+[Chiusura](../docs/arcana/R6_INITIAL_STATE_CLIMATE_R20_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r20/receipt.json) · [Ripristino](../experiments/r6_t0_r20/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e9a0a0aad16e84f6f45d84525b53f5735dce7e4d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
 
 G49-E resta attivo nello scope certificato. Sei nuove configurazioni FGMRES passano e 496 celle/1 rank fallisce due soglie sui coefficienti. Il bilancio T0 dimostra un minimo isotopico superiore alla disponibilità globale di U e Th in tutti i sei dossier congelati. I candidati prioritari sono ExoPlaSim e NEMO Ocean. Beyer v3 passa su 12 mesi in una cella. Fastscapelib verifica un nuovo raffinamento manufactured con UNKNOWN conservato. CANON_R_G_SCOPE PASS, T0-R-D chiuso a 1/8 e WORLD_HISTORY a T0.

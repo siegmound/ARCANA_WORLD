@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.13)
+find_package(Aspect REQUIRED CONFIG PATHS /home/dealii/aspect/build NO_DEFAULT_PATH)
+deal_ii_initialize_cached_variables()
+project(arcana_r20_abi LANGUAGES CXX)
+
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(PETSC REQUIRED IMPORTED_TARGET PETSc)
+add_library(arcana_r20_abi SHARED coupon.cc)
+set(ASPECT_BUILD_DEBUG OFF)
+aspect_setup_plugin(arcana_r20_abi)
+target_link_libraries(arcana_r20_abi PkgConfig::PETSC)
+target_link_options(arcana_r20_abi PRIVATE -Wl,--no-undefined)

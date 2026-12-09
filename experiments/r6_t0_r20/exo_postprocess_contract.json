@@ -1,0 +1,13 @@
+{
+  "scope": "Read-only recovery from the single completed native year after Model.integritycheck failed on a trailing dot in the NPZ fallback filename",
+  "native_time_origin": "Header stores zero-based nstep-nstep1; output after steps 159 to 11519 in 160-step windows",
+  "intervals": 72,
+  "interval_days": 5,
+  "month_days": 30,
+  "months": 12,
+  "elapsed_seconds": 31104000,
+  "aggregation": "Use six equal-duration native intervals per month. Integrate precipitation, evaporation and runoff rates over 2592000 s.",
+  "wind": "Native 165/166 absent; 131/132 diagnosed by upstream Pyburn at native lowest sigma level. No 10 m wind claim.",
+  "closure": "UNBOUNDED without endpoint budgets and internal terms",
+  "attempts": ["Native physics completed and Python wrapper failed", "Adapter read lacked 165/166", "Adapter published and lineage report serializer failed", "Report recovered by querying the committed HistoryStore state"]
+}

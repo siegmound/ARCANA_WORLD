@@ -1,3 +1,11 @@
+# Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
+
+Gli elementi aperti sono il binding della build XIOS2 e la qualifica degli input PAPA, le condizioni radiative, termiche e idrologiche a T0 e gli inventari ai confini per chiudere i bilanci. La qualifica ASPECT manufactured richiede review separata. Il dossier isotopico diretto richiede un binding autoriale prima di qualunque allocazione o sostituzione PRE.
+
+[Chiusura](../docs/arcana/R6_INITIAL_STATE_CLIMATE_R20_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r20/receipt.json) · [Ripristino](../experiments/r6_t0_r20/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e9a0a0aad16e84f6f45d84525b53f5735dce7e4d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
 
 Il join tra stock elementale e isotopico richiede un riferimento alla stessa epoca e una nuova evidenza per qualunque modifica degli stock. T0-M può qualificare input 3D con autorità propria nei limiti del supporto. Per il solver rimane il difetto sui coefficienti a 496 celle/1 rank. Per ASPECT servono lʼadapter e una qualifica nativa distinta. Non risultano in FAIR gli array P7S. Gli input termici e idrologici per ExoPlaSim e NEMO restano da governare.

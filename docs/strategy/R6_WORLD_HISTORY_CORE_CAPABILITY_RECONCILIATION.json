@@ -543,5 +543,21 @@
       "Perple_X": "R16/R18 calibration limits retained."
     },
     "T0": "The fixed global U and Th totals are below the aggregate initial isotope parent minimum in all six prior dossiers. Redistribution alone cannot close these inventories."
+  },
+  "r20_updates": {
+    "campaign": "R6_T0_P1R20_20261130_NEW01",
+    "closure_date_Europe_Rome": "2026-12-09",
+    "production_authorized": false,
+    "receipt": "experiments/r6_t0_r20/receipt.json",
+    "deltas": {
+      "ExoPlaSim": "3.4.2 external T21 transient, 12 months and 19 fields archived via R6 HistoryStore; wrapper failure adjudicated; closure UNBOUNDED.",
+      "NEMO Ocean": "4.2.0 C1D_PAPA dry setup. XIOS2 ABI blocked; released PAPA v4.0 inputs recovered and variable-checked.",
+      "GSW TEOS-10": "R19 18 conversions reused by reference; six R16 inventories frozen; EOS80 to TEOS-10 contract.",
+      "PETSc/GAMG": "Seven cases preserved. Archived R19 496/1 vector corrected with two SuperLU residual refinement steps; independent PASS_BOUNDED_HYBRID under original thresholds.",
+      "ASPECT/deal.II": "Pinned compile/link PASS only; native review proposed and inactive.",
+      "BIOME4": "Historical 0/12 and six-layer soils unchanged; no P7S new custody.",
+      "Deep": "Existing negative results and inactive core proposal preserved; alternatives and matching comparators scoped."
+    },
+    "T0": "Direct R14 inventory accounting PASS candidates 6/6. Historical R13/R19 backdate FAIL preserved. Conservative T21/T42 sensitivity; T0-R-D 1/8 closed."
   }
 }

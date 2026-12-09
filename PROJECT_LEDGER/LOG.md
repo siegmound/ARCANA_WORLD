@@ -1,3 +1,11 @@
+# Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
+
+FAIR ha recuperato dodici fine mese nativi dal wrapper ExoPlaSim fallito sul fallback NPZ e archiviato la serie tramite il core R6. La prova recuperata, i fallimenti e i risultati G49/ABI sono nel bundle Git LFS. Il download da clone nuovo ha verificato inventario e stato.
+
+[Chiusura](../docs/arcana/R6_INITIAL_STATE_CLIMATE_R20_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r20/receipt.json) · [Ripristino](../experiments/r6_t0_r20/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/e9a0a0aad16e84f6f45d84525b53f5735dce7e4d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R19 stato iniziale e provider scientifici — 2026-11-30
 
 R19 verifica sette nuovi slot FGMRES, due budget isotopici globali, il coupon Beyer v3 a 12 mesi, 18 conversioni GSW e il ciclo refined Fastscapelib. Nessuna nuova integrazione fisica. Il download LFS verifica 309 file e 147 test FAIR con un warning BurnMan di deprecazione.
