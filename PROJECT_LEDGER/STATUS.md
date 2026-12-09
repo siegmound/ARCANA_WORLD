@@ -1,3 +1,11 @@
+# Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
+
+XIOS2 e NEMO Ocean 4.2.0 compilano con MPI/NetCDF parallelo verificati. PAPA completa 240 passi, con calore/acqua equivalente PASS nello scope e sale FAIL. ExoPlaSim prosegue dal checkpoint R20 e fallisce la parità segmentata. Bilanci climatici completi UNBOUNDED. Due stati esterni interrogabili in HistoryStore. T0-R-D chiuso, ASPECT ancora senza ratifica nuova, zero avanzamenti fisici.
+
+[Chiusura](../docs/arcana/R6_CLIMATE_OCEAN_R21_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r21/receipt.json) · [Ripristino](../experiments/r6_t0_r21/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/6558e8cdf9ee7ef264b720b4d631487fe7ed2956/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
 
 I sei fit R14 chiudono il bilancio T0 candidato. R13/R19 conserva FAIL. ExoPlaSim T21 completa il transiente esterno e HistoryStore rende interrogabili dodici mesi. NEMO1D resta in preflight XIOS2. G49 supera il postflight solo per la nuova correzione ibrida 496/1. ASPECT ha un coupon ABI compilato e linkato. T0-R-D è chiuso a 1/8 e BIOME4 storico a 0/12. Zero promozioni o avanzamenti fisici.

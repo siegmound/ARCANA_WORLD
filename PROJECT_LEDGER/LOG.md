@@ -1,3 +1,11 @@
+# Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
+
+FAIR ha fissato XIOS2 dal GitLab migrato, corretto la selezione del binding Fortran parallelo dopo il FAIL dello stub ed eseguito C1D_PAPA. Il run diagnostico NEMO riproduce byte per byte il checkpoint del giorno. Il download da clone nuovo ha verificato il bundle, i due stati e il ricalcolo PAPA.
+
+[Chiusura](../docs/arcana/R6_CLIMATE_OCEAN_R21_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r21/receipt.json) · [Ripristino](../experiments/r6_t0_r21/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/6558e8cdf9ee7ef264b720b4d631487fe7ed2956/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
 
 FAIR ha recuperato dodici fine mese nativi dal wrapper ExoPlaSim fallito sul fallback NPZ e archiviato la serie tramite il core R6. La prova recuperata, i fallimenti e i risultati G49/ABI sono nel bundle Git LFS. Il download da clone nuovo ha verificato inventario e stato.

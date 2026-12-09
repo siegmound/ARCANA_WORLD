@@ -1,0 +1,53 @@
+{
+  "status": "DESIGN_ONLY_NO_PHYSICAL_BINDING",
+  "time_roles": {
+    "engine_step": "Engine-local increment with own numerical clock. The external references use ExoPlaSim 2700 s and NEMO 360 s, neither is an ARCANA cadence.",
+    "exchange_interval": "Half-open common clock interval. Every transfer carries support IDs, physical units, orientation, time average or integral, interpolation lineage and uncertainty.",
+    "climate_anchor": "Licensed forcing and geometry tuple with dependent inventories and relaxation context. Re-evaluate only when a diagnosed change can exceed the locally relevant uncertainty/error budget.",
+    "history_checkpoint": "Use CheckpointEnvelope under HistoryStore. Bind full runtime, configuration, state IDs, provider support and validity. An anchor and checkpoint may occur at different times.",
+    "refinement_window": "Resolve causal dependencies with planning.required_dependencies, bind endpoints and prehistory, issue RefinementReconstructionRecipe and preserve derived lineage. Query the branch rather than overwrite its parent.",
+    "event": "Use EventRecord and event_impact.adjudicate_event_impact with cause, affected support, closing time and dependency states. Event invalidates intersecting dependent support, not unrelated regions."
+  },
+  "adaptive_anchors": {
+    "metrics": ["Conservative coastline/geometry change and wet-volume or sills/topology change",
+                "Partial pressure and water/ice change, radiative spectrum and net forcing change",
+                "Surface/TOA and lateral heat, water, salt and momentum flux change",
+                "Canonical event crossing in the causal cone", "Ecological tolerance, habitat incompatibility, and rate-of-change indicators"],
+    "decision": "Each metric must have units, mask, representativeness and observed or modeled error. Trigger when its interval violates a consumer-specific threshold, when topology changes, or when lineage goes stale. A quasi-steady reuse requires demonstrated relaxation versus forcing and spatial scales. Retain prior states and hysteresis on salt, snow and sea ice, soil moisture, ecosystems and Deep where relevant.",
+    "fixed_cadence": null,
+    "event_interpolation": "Forbidden across abrupt events, ownership changes or phase switching until the transition law is qualified."
+  },
+  "exchange": {
+    "common_law": "A signed flux integral over the matching face/time stencil appears once in each ledger with opposite signs. Audit storage + boundary impulses and prescribed source/sink separately. Unknown flux does not implicitly vanish.",
+    "atm_ocean": "Heat J, freshwater kg and stress impulse N s across a matched wet mask. Exo evaporation upstream sign is negative in P+evap convention; publish upward evaporation separately. NEMO wfo is outward. Match signs, model sampling, moving vs fixed volume, reference temperature and phase/latent ownership.",
+    "ocean_salinity": "Track practical salinity, conservative salt-equivalent or ionic stock, GSW SA, potential/in-situ temperature and CT separately. EOS80 is the native NEMO operator. GSW conversion preserves terrestrial atlas scope for PAPA only unless explicitly authorized for another composition and location.",
+    "land_components": "Hydrology owns routing/storage and suspended mass; soil owns stratified stock and retention; ecology consumes supported monthly climate, water and soils and feeds back only causal, bound mass and energy exchanges.",
+    "unresolved": ["No scoped salt closure for the PAPA native day", "Aquaplanet dry mass and thermal/ice storage diagnostic coverage only", "No physical endpoint or matched ARCANA wet support"]
+  },
+  "T0_authority": {
+    "fixed": ["SOURCE lineage and D12/PRE ownership", "CANON_R_G_SCOPE", "6371000 m, 9.82 m/s2, 5.972016160795889e24 kg"],
+    "authorial_design": ["86164.1 s sidereal rotation", "23.4 degrees nominal obliquity", "1 AU and e=0"],
+    "preferred_candidate": "R14 direct inventory closes 6/6. No subsequent ratification on the inspected branch or matching authorial commit. Allocation remains null. R13/R19 FAIL retained.",
+    "candidates": ["Six R20 water, solute and dry atmosphere inventories without selection", "Premodel pressure from matching scenario, not a physical vertical T/S or humidity state", "Native binary coast screening only"],
+    "unknown": ["T0 stellar spectrum and instellation", "partial pressures and CO2", "liquid-vapour-ice partition, humidity, temperatures and salinities by support", "surface ice/soil/land properties and boundary fluxes"],
+    "review_alternatives": ["Age-conditioned Earth-analogue stellar spectrum/flux with its own evolutionary uncertainty, or author-defined constant spectrum with forcing sensitivity envelope",
+         "Author-selected elemental reservoir candidate with explicit gas speciation and isotope priors, then hydrostatic/moist initial profile. Include lab-based gas data only where applicable.",
+         "Independently choose inland/shore/ocean temperature, humidity, salinity and ice initialization by inventory and radiative/phase constraints. Compare multiple bounded perturbations before any common endpoint is accepted."],
+    "PRE_accounting": "20.75 TW is global effective candidate chain power. Use the same owners for a reviewed replacement law, with production W/m3, boundary flux W/m2 and storage J/m2 reported independently. No additive PRE term."
+  },
+  "ASPECT_manufactured": {"status":"HOLD_NO_NEW_EXPLICIT_AUTHOR_RATIFICATION","ABI_R20_reused":true,
+       "required":"Bound assembler registration, CellId/face ownership, Q2/Q1, hanging-node and affine constraints, mapped normals, raw gauges and comparator action/RHS/residual/force/moment/work. G46 fails and G49-E operator restrictions preserved.",
+       "executions":0},
+  "Deep_consumer_scope": [
+    {"consumer":"Gravity","independent":"Newtonian exterior mass/GM at reference support","blocking":"Absolute depth density, phase/chemistry and common reference for g(r) and radial integration","error":"UNBOUNDED internally"},
+    {"consumer":"Local 3D mechanics","independent":"SOURCE geometry, mechanical frame and independently verified local dry constitutive properties where matching P-T-X support and rheology hold","blocking":"Density, creep, pressure datum, transitions and thermal-mechanical interface outside local verification","error":"UNBOUNDED outside dry comparator scope"},
+    {"consumer":"Thermal diffusion","independent":"Supported local Cp/conductivity and prescribed boundary/stock pairs with explicit heat sources","blocking":"Native latent heat/storage and phase-aware input boundaries for an evolving cross-phase path","error":"UNBOUNDED beyond verified support"},
+    {"consumer":"Deep chemistry and radial profile","independent":"Same-epoch candidate elemental/isotopic accounting","blocking":"Complete phases, common Gibbs references, partition, transport and compatible core EOS. Effective core inactive unless matched P-T-X holdouts and review","error":"UNBOUNDED"}],
+  "fallback": {"GOTM":"Upstream OWS Papa General Ocean Turbulence Model retained for vertical mixing if primary NEMO runtime fails. Same station name cannot establish equal forcing, initial profile, closure or 3D circulation. NEMO ran, so no independent GOTM benchmark was needed.",
+              "scope":"https://gotm.net/cases/ows_papa/"},
+  "BIOME4_historical": "0/12",
+  "T0_R_D": "CLOSED_1_OF_8",
+  "physical_T1": null,
+  "M01_executions": 0,
+  "WORLD_HISTORY_elapsed_years": 0
+}

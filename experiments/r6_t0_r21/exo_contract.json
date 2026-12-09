@@ -1,0 +1,11 @@
+{
+  "scope": "External R20 final native checkpoint continuation; continuous 320 steps and segmented 160+160, at 2700 s per step",
+  "parent_manifest_sha256": "fb45e4d0e041d61400c04e596d628eac7999e8a3b13b56de491d3c8d4fb8b3a2",
+  "parent_checkpoint_sha256": "37879e24517d131776fed82e6f164b251c2e451cc1c0f1491113997e9b29c440",
+  "exe_sha256": "45041e4d6cff09644e3cbce38fca21889fbd1bea0677e6e228384163e79a607a",
+  "comparison": {"clock_steps": 320, "max_prognostic_relative_l2": 1e-10, "absolute_floor": 1e-14},
+  "conservation": {"pressure_column_dry_mass_relative_drift": 0.0001, "energy_residual_W_m2": 1.0, "water_residual_kg_m2": 0.1,
+                   "rule": "Integrated rates and endpoint inventories use identical elapsed bounds. Unknown/proxy endpoints or missing exchanges prevent full conversion of a numerical residual to PASS."},
+  "diagnostics": "NENERGY=1, NENER3D=1, native snapshots at first and last executable timesteps where available; no physics switches altered.",
+  "wall_s": 90, "aggregate_pss_bytes": 2147483648, "host_floor_bytes": 4294967296, "cpu": 6
+}

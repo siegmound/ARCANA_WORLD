@@ -1,3 +1,11 @@
+# Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
+
+Campagna R21. Manifest immutabile con 430 file. Include checkpoint e prodotti nativi, prove NetCDF/MPI, libreria XIOS2 e binario NEMO, forcing e risultati PAPA, patologia NPZ e parità ExoPlaSim, contratti T0 e lineage HistoryStore.
+
+[Chiusura](../docs/arcana/R6_CLIMATE_OCEAN_R21_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r21/receipt.json) · [Ripristino](../experiments/r6_t0_r21/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/6558e8cdf9ee7ef264b720b4d631487fe7ed2956/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
 
 Campagna R20. Il manifest verifica 163 file, inclusi il campo climatico mensile come stato HistoryStore, log nativi, correzione G49, coupon ABI, remap T21/T42, inventari T0 e preflight NEMO/PAPA.

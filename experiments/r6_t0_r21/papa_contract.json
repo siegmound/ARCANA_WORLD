@@ -1,0 +1,14 @@
+{
+  "scope": "External upstream NEMO 4.2.0 C1D_PAPA with governed PAPA v4.0 inputs; EOS80 and linear free surface",
+  "archive_sha256": "63fd789d9e82e43af2a6b49a3eed823d287b2ae475e37a68961b10f89647a953",
+  "NEMO_commit": "5cf0c3d61b751a102fe9de9c8ffe61a7216946cc",
+  "XIOS_commit": "1ccca372030752a0be38a09e9358085e9473b867",
+  "start": "2010-06-15T00:00:00",
+  "duration_s": 86400,
+  "step_s": 360,
+  "step_count": 240,
+  "output": "Upstream daily products plus endpoint restart and one-time-step diagnostic output for native T/S, thickness, SSH, surface heat, water and salt flux",
+  "balance_rules": {"heat_residual_W_m2": 1.0, "freshwater_residual_kg_m2": 0.1, "salt_residual_PSUm": 0.0001,
+     "scope": "Fixed-level Boussinesq linear free surface, conservative tracer checks and surface exchange only. Unknown native terms prevent physical closure."},
+  "qualification_only": true
+}

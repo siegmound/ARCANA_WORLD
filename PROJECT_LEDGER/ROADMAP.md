@@ -1,3 +1,11 @@
+# Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
+
+R21 dimostra disponibilità del runtime oceanico e continuazione climatica esterna. Il ramo verso WORLD_HISTORY resta guidato da ancoraggi adattivi, contratti di scambio chiusi e autorità degli endpoint. R14, ASPECT, Deep e BIOME4 conservano gli esiti e i vincoli storici.
+
+[Chiusura](../docs/arcana/R6_CLIMATE_OCEAN_R21_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r21/receipt.json) · [Ripristino](../experiments/r6_t0_r21/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/6558e8cdf9ee7ef264b720b4d631487fe7ed2956/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
 
 R20 lega il percorso diretto R14 e qualifica campi climatici esterni. Per il percorso causale verso WORLD_HISTORY, restano da qualificare gli endpoint fisici di atmosfera, acqua e mantello, e le leggi conservative T0-C. I gate su nucleo caldo, ASPECT nativo e BIOME4 produzione restano chiusi.

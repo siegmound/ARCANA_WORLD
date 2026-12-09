@@ -1,3 +1,11 @@
+# Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
+
+Gli elementi aperti sono i termini di tempo/filtro nel bilancio salino NEMO, le componenti energetiche agli estremi e la divergenza segmentata ExoPlaSim, e le condizioni radiative, termiche e idrologiche T0 con autorità autoriale. ASPECT manufactured rimane vincolato a ratifica e preflight distinti. Non ripetere il benchmark PAPA o l’anno climatico acquisito senza un nuovo termine da verificare.
+
+[Chiusura](../docs/arcana/R6_CLIMATE_OCEAN_R21_CLOSURE_20261209.md) · [Receipt](../experiments/r6_t0_r21/receipt.json) · [Ripristino](../experiments/r6_t0_r21/RESTORE.md) · [Matrice](../docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/6558e8cdf9ee7ef264b720b4d631487fe7ed2956/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R20 riconciliazione T0 e clima esterno — 2026-12-09
 
 Gli elementi aperti sono il binding della build XIOS2 e la qualifica degli input PAPA, le condizioni radiative, termiche e idrologiche a T0 e gli inventari ai confini per chiudere i bilanci. La qualifica ASPECT manufactured richiede review separata. Il dossier isotopico diretto richiede un binding autoriale prima di qualunque allocazione o sostituzione PRE.
