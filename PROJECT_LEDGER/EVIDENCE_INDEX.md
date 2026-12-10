@@ -1,3 +1,11 @@
+# R23 — Diagnostica provider e review T0 — 2026-12-10
+
+Campagna R23 FAIR, archivio con 162 file e 155 test passati. Ripristino da un nuovo clone Git LFS locale verificato. Upload GitHub bloccato dalla revisione automatica del trasferimento.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_DIAGNOSTICS_T0_R23_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r23/receipt.json) · [Ripristino](../experiments/r6_t0_r23/RESTORE.md)
+
+---
+
 # Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
 
 R22 conserva 261 file, fra cui assembly originale ASPECT, audit traccia, due livelli NEMO, primo passo post-restart ExoPlaSim e checkpoint/evento di scambio manufactured.

@@ -1,3 +1,11 @@
+# R23 — Diagnostica provider e review T0 — 2026-12-10
+
+R23 registra un controllo nativo ASPECT read-only, ripristina le identità R20/R21/R22, chiude l’offset SP PAPA tramite interpolazione iniziale, documenta il limite del restart ExoPlaSim e integra i due profili T0 su dodici testimoni. Zero avanzamenti WORLD_HISTORY.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_DIAGNOSTICS_T0_R23_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r23/receipt.json) · [Ripristino](../experiments/r6_t0_r23/RESTORE.md)
+
+---
+
 # Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
 
 FAIR ha vincolato entrambe le ratifiche, compilato l’observer ASPECT e acquisito due diagnosi native. Le prove PASS e FAIL, i checkpoint e le alternative T0 sono pubblicati nel bundle verificato da clone nuovo.

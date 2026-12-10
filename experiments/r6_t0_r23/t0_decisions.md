@@ -1,0 +1,30 @@
+# T0 authorial decision package
+
+R14 direct remains RATIFIED_CANDIDATE_REFERENCE. Six dossiers are carried through both R22 proposals. The twelve witnesses close N, O, Ar, candidate atmospheric carbon and total water as accounting identities. The earlier failed later-stock backdate and independent PRE ownership retain their original scope.
+
+## Stellar spectrum and orbit
+
+In the Gough approximation luminosity is proportional to [1 + 0.4(1 − t/t₀)]⁻¹, where t is the age since zero-age main sequence and t₀ is the present solar age. Using 4.57 Ga and a 210 Ma lookback assumes a solar-mass, solar-composition main-sequence analogue with a chosen solar-age present anchor. At the circular 1 AU design orbit and a 1361 W/m² reference it yields 1336.44 W/m². A world-history start 210 Ma before the anchor does not establish stellar age or metallicity. The second value, 1354.20 W/m², is 0.995 times the chosen reference, a sensitivity input. Keep both. Govern the stellar evolutionary parameters, spectral asset and wavelength units, normalize the spectrum to the bolometric flux at the chosen epoch and distance, and propagate uncertainties in luminosity, spectral shape, eccentricity and semimajor axis. With the R20 circular orbit and 23.4° tilt, bolometric flux at orbital distance and local/time-dependent zenith flux are different quantities. Keep Earth's geologic-time record external. A bolometric change alone supplies no independent UV, near-IR or activity prior. [Feulner review and solar formula](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2011RG000375)
+
+## Atmosphere
+
+The proposal replaces one O₂ molecule with one CO₂ molecule and keeps the background dry mole count. The cool and warm atmospheric carbon requirements are 5.978e14 and 2.391e15 kg respectively, with 1.593e15 and 6.370e15 kg oxygen taken from the atmospheric owner. Positive mantle balances establish availability for bookkeeping. Accessibility requires source species and redox state, pressure/temperature window, transfer path/rate and compensating enthalpy/oxidation budget. No debit executed. The dry masses are 5.14848e18 and 5.15027e18 kg and proposed mean molar masses 28.9661 and 28.9762 g/mol. The 99.419/100.157 kPa moist pressure proxies assume the canon Newtonian 9.82 m/s² and reference radius 6371000 m. Terrain, spatially varying humidity, vertical gravity and condensed loading require a hydrostatic field solution.
+
+The proposed surface RH and temperature imply q about 0.00404 and 0.01019 kg/kg against column targets 0.003 and 0.010. These are surface values at the area pressure proxy. Check vapor saturation over liquid/ice, condensation and resulting latent heat at each vertical level. Set a pressure-coordinate temperature profile including lapse limiter/tropopause and a governed RH shape. Solve moist hydrostatic balance with virtual temperature and independently reproduce dry/vapor stocks, including any condensate and implied removal from liquid water. The R22 references do not determine vertical composition or trace gases, aerosols and photochemistry. Ratify surface temperature and RH semantics, vertical cloud/vapor profile and molecular mixing assumptions, trace-species authority, and CO₂ transfer with its stock and energy path.
+
+## Ocean and cryosphere
+
+The static audit integrates GSW 3.6.23 density, hydrostatic pressure, liquid water and solutes, TEOS enthalpy and spherical volume on the sealed R11 known-wet triangles at each R20 parent candidate datum. SOURCE wet area is 3.57014e14 m², and wet volume across dossiers is 1.73759–1.80708e18 m³. For the proposed thermal profiles, keeping that datum produces relative excess liquid and solutes of 7.77e-4–9.49e-4 in the cool case and 1.19e-5–2.93e-5 in the warm case. This is a fixed-datum sensitivity using approximate atmospheric surface pressure and homogeneous reference-composition solutes. Equal fractional water and solute errors follow from fixing homogeneous mass fraction. It supplies no independent salinity species or true ocean density authority. An admitted state needs a hydrostatic joint solution, including any datum change within the shoreline ownership bracket and ice displacement/load. No forced stock adjustment.
+
+Both sampled liquid profiles are above air-free TEOS freezing by at least 4.15 K and 8.08 K respectively in the conditional integrations. Their global profiles cannot independently support prescribed local sea ice. A protected cold region, seasonal/vertical gradients or allowed land-ice storage would require its own mapped support and energy budget. Account for latent heat, brine/freshwater partition, displacement and stress, and shoreline migration. The existing D12 ownership and mixed-coast remap support extensive geometry. Mixed-coast forcing, ice ownership and subcell placement remain open. Preserve water and solute reservoirs and the native SP/SA distinction. No terrestrial salinity anomaly atlas. [TEOS-10 documentation](https://www.teos-10.org/pubs/gsw/html/gsw_front_page.html)
+
+## Diagnostic 2×2
+
+| Integrated stellar flux at 1 AU | CO₂, dry ppm |
+| ---: | ---: |
+| 1336.44 W/m² | 280 |
+| 1336.44 W/m² | 1120 |
+| 1354.20 W/m² | 280 |
+| 1354.20 W/m² | 1120 |
+
+Retain both original correlated scenarios. The factorial diagnostic holds spectrum shape, orbit, T0 datum and mesh, land/wet ownership, non-CO₂ inventory, total water/solutes, albedos, initial thermal/humidity/ice profiles, numeric grid and clocks at one documented baseline wherever compatible. CO₂ changes carry a matched molecular/element ledger and preserve defined reservoir totals. If changing CO₂ requires different hydrostatic pressure, rebuild it consistently and treat the pressure change as part of the specified CO₂ perturbation. Otherwise specify a separately authorized isolating pressure control. Repeat with separately governed baselines to diagnose initial-state interactions. Report stellar and CO₂ main effects and their interaction at matching support/windows, with uncertainty from profile and spectrum assumptions. This is a design pending input ratifications and provider admission. No integration or scenario selection.

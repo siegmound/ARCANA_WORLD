@@ -1,0 +1,181 @@
+{
+  "status": "FAIR_SEALED_SCOPED_PASS_FAIL_AND_BLOCKER",
+  "date_Europe_Rome": "2026-12-10",
+  "scientific_baseline": "dc1e58a1a234c473ab2af43a0de8aac641baa4a2",
+  "remote_default_head_at_preflight": "592b1651b405363373590092e133bd25569d99a5",
+  "evidence": {
+    "root": "R6_T0_P1R23_20261210_NEW01",
+    "manifest_sha256": "9a75572aabd56ba56aed206f71d972c7509a3ab683cce4c9f93c4aab7da3ac69",
+    "files": 162,
+    "bytes": 101987264,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r23-20261210-new01",
+    "commit": "4582160f47aceed5655dc293eccb76f68f34ecb8",
+    "archive": "r23.tar.zst",
+    "archive_sha256": "c748e0a913b70ddb275ae8b9324f997a53ff6f7cd292c351b3f9517b176cd72d",
+    "archive_bytes": 22194849,
+    "fresh_local_git_lfs": true,
+    "fresh_github_lfs": false,
+    "publication": "FAIR_LOCAL_LFS; GITHUB_UPLOAD_BLOCKED_BY_AUTOMATIC_APPROVAL_REVIEW",
+    "restore_log_sha256": "443f84d226e0ad827e26cc6cf1a417dde1b99c1b91141750caf2e2fb0f6179a7",
+    "recompute_log_sha256": "489123b9e68435adeb10596817ee3d27c1aa178085474b02fd9c675315b82ebf",
+    "regression_tests_passed": 155,
+    "regression_log_sha256": "7e733f9677a9e947a2863a75ec3374f4471d9ad67ac6c78adae3e9ae030209eb"
+  },
+  "parents": {
+    "20": {
+      "commit": "e9a0a0aad16e84f6f45d84525b53f5735dce7e4d",
+      "manifest_sha256": "fb45e4d0e041d61400c04e596d628eac7999e8a3b13b56de491d3c8d4fb8b3a2",
+      "archive_sha256": "5c7a930fa2fa16a874909cbe93ced787c85f7109ef2f3afeee63a395e0d87b84",
+      "files": 163
+    },
+    "21": {
+      "commit": "6558e8cdf9ee7ef264b720b4d631487fe7ed2956",
+      "manifest_sha256": "839eb515271145be5f61bee335bc23291ab78903ca36905062455d813a07d64a",
+      "archive_sha256": "6e1fd57c7dcca5c5d097fed109dfbf708aeb56b00b3f66cb0db0965b7a3fa7ee",
+      "files": 430
+    },
+    "22": {
+      "commit": "229ebe47c2e76ed4c6274bdaa50d7833eb6e838d",
+      "manifest_sha256": "f4d656d1b029e5af52de53646c1744adc9e574e8a92e17786078a43f33a5c24b",
+      "archive_sha256": "c42f92f397988d6ad5678a37fce2c17249cb21b3454dfe327d1e4c1eecc03608",
+      "files": 261
+    }
+  },
+  "ASPECT": {
+    "native_runs": 1,
+    "cycles": 2,
+    "verdict": "PASS_PRE_DATUM_ALGEBRA_ONLY",
+    "uniform_postprocessed": "FAIL",
+    "R22": "FAIL",
+    "external_gate": 1e-06,
+    "incremental_tighter_run": false,
+    "AMR_MPI_admitted": false,
+    "restart_admitted": false,
+    "last_cycle": {
+      "cycle": 1,
+      "timestep": 0,
+      "time_s": 0.0,
+      "pressure_scaling": 212.4212704058755,
+      "native_solver_iterations": 0,
+      "solver_control_final_absolute": 0.00012282381021245953,
+      "solver_control_tolerance_absolute": 0.00012794573781205816,
+      "live_condensed_matrix_relative": 3.546867382222415e-17,
+      "pre_datum_original": {
+        "aggregate": 7.76385599764425e-07,
+        "velocity": 1.6264128461055634e-08,
+        "pressure": 7.762152263689294e-07
+      },
+      "volume_rhs_norm": 158.19949551155824,
+      "post_datum_original": {
+        "aggregate": 3.176522264378439e-06,
+        "velocity": 3.0802246051943936e-06,
+        "pressure": 7.762152263689294e-07
+      },
+      "surface_datum_shift_Pa": -9.43978059918224,
+      "surface_datum_shift_max_nonuniform_Pa": 1.5987211554602254e-14,
+      "velocity_change_during_postsolve": 0.0
+    }
+  },
+  "NEMO": {
+    "scope": "Offline reconstructed native practical-salinity column integral, fixed wet support",
+    "wet_levels": 66,
+    "wet_thickness_m": 4191.367093297556,
+    "owned_area_m2": 10000.0,
+    "first_xios_SP_matches_mapped_float32": true,
+    "first_xios_SP_also_matches_unmapped_float32": true,
+    "initial_input_dtype": ">f8",
+    "xios_dtype": ">f4",
+    "restart_dtype": ">f8",
+    "raw_initial_SP_m": 144409.0061259104,
+    "mapped_initial_SP_m": 144409.00628777966,
+    "independent_initial_offset_SP_m": 0.00016186925382197568,
+    "bottom_wet_depth_m": 4093.3606475093993,
+    "bottom_nominal_depth_m": 4093.1587419076727,
+    "bottom_initial_SP_raw_mapped": [
+      34.68186569213867,
+      34.681866517947896
+    ],
+    "original_residual_SP_m": [
+      0.0001618695338616149,
+      0.00016186952232603684
+    ],
+    "mapped_residual_SP_m": [
+      2.8003963904732476e-10,
+      2.685040609989864e-10
+    ],
+    "xios_flux_roundoff_bound_SP_m": [
+      4.5926824976704435e-10,
+      4.599064493989185e-10
+    ],
+    "last_flux_restart_minus_xios_SP_m_s": -7.67674827472739e-16,
+    "last_flux_roundoff_bound_SP_m_s": 1.772894155502784e-15,
+    "threshold_SP_m": 0.0001,
+    "budget_verdict": "PASS_RECONSTRUCTED_SP_ONLY",
+    "native_initial_double_precision_dump_available": false,
+    "historical_R21": "FAIL",
+    "historical_R22": "FAIL",
+    "physical_salt_mass": "UNQUALIFIED",
+    "native_runs": 0,
+    "R22_SIGSEGV": "GLOBAL_TRENDS_DEREFERENCE_UNALLOCATED_R3T_IN_KEY_LINSSH"
+  },
+  "ExoPlaSim": {
+    "native_runs": 0,
+    "R21_R22_segmented": "FAIL",
+    "first_observed_difference_step": 23201,
+    "first_internal_divergence": "BLOCKED_MATCHED_IN_MEMORY_PHASES_ABSENT",
+    "annual_restart": "UPSTREAM_OPERATIONAL_WORKFLOW_EQUIVALENCE_UNQUALIFIED",
+    "complete_budgets": "UNBOUNDED"
+  },
+  "T0": {
+    "witnesses": 12,
+    "R14": "RATIFIED_CANDIDATE_REFERENCE",
+    "selected_dossier": null,
+    "selected_scenario": null,
+    "carbon_transfer_executed": false,
+    "GSW": "3.6.23",
+    "scope": "Fixed parent datum integrated conditional profiles",
+    "CANON_R_G_SCOPE": "PASS",
+    "T0_R_D": "CLOSED_1_OF_8"
+  },
+  "resource_observations": {
+    "aspect_build": {
+      "exit_code": 0,
+      "wall_s": 11.50121121481061,
+      "peak_aggregate_pss_observed_bytes": 1168066560,
+      "remaining": [],
+      "cpu": "14"
+    },
+    "aspect_native_control": {
+      "exit_code": 0,
+      "wall_s": 2.8138774633407593,
+      "peak_aggregate_pss_observed_bytes": 216279040,
+      "remaining": [],
+      "cpu": "14"
+    },
+    "aspect_offline_NEW06": {
+      "exit_code": 0,
+      "wall_s": 1.9060033299028873,
+      "peak_aggregate_pss_observed_bytes": 317035520,
+      "remaining": [],
+      "cpu": "14"
+    },
+    "nemo_offline": {
+      "exit_code": 0,
+      "wall_s": 0.3364806994795799,
+      "peak_aggregate_pss_observed_bytes": 39324672,
+      "remaining": [],
+      "cpu": "16"
+    },
+    "t0_offline": {
+      "exit_code": 0,
+      "wall_s": 0.7645093277096748,
+      "peak_aggregate_pss_observed_bytes": 79516672,
+      "remaining": [],
+      "cpu": "20"
+    }
+  },
+  "physical_runs": 0,
+  "production_authorized": false,
+  "WORLD_HISTORY_advances": 0
+}

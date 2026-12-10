@@ -1,3 +1,11 @@
+# R23 — Diagnostica provider e review T0 — 2026-12-10
+
+Identificare l’azione discreta del modo di pressione con quadratura volume/bordo e proporre un datum compatibile con il gate ASPECT. Per ExoPlaSim, confrontare le fasi native di read/init e integrazione a clock assoluto e lifecycle abbinati. Sottoporre a ratifica spettro, percorso CO₂ e profili aria/oceano/ghiaccio.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_DIAGNOSTICS_T0_R23_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r23/receipt.json) · [Ripristino](../experiments/r6_t0_r23/RESTORE.md)
+
+---
+
 # Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
 
 Gli elementi aperti sono il residuo originale ASPECT, l’offset comune nel bilancio SP NEMO e l’inizializzazione della continuazione ExoPlaSim. Le alternative T0 richiedono scelte autoriali e nuovi bilanci. Evitare di ripetere i run già acquisiti in assenza di una nuova misura discriminante.

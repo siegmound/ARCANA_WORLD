@@ -1,3 +1,11 @@
+# R23 — Diagnostica provider e review T0 — 2026-12-10
+
+ASPECT passa il residuo originale prima della normalizzazione di pressione e fallisce dopo il datum di superficie. NEMO chiude SP nel solo audit ricostruito PAPA. ExoPlaSim mantiene FAIL segmentato e UNBOUNDED. T0 conserva dodici testimoni, nessuna selezione.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_DIAGNOSTICS_T0_R23_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r23/receipt.json) · [Ripristino](../experiments/r6_t0_r23/RESTORE.md)
+
+---
+
 # Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
 
 R14 diretto è il riferimento candidato ratificato. ASPECT nativo registra e verifica assembly/RHS e traccia sul caso uniforme. Il residuo originale fallisce e ferma AMR/MPI. NEMO conserva il FAIL salino anche su due livelli. ExoPlaSim diverge al primo passo post-split. Fixture di scambio chiusa e due scenari T0 pronti per review.

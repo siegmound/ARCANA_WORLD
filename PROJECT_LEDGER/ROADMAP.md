@@ -1,3 +1,11 @@
+# R23 — Diagnostica provider e review T0 — 2026-12-10
+
+Il gate uniforme postflight ASPECT resta bloccante. Diagnostica P3 per consumer con autorità e conservazione proprie. La qualifica NEMO SP non ammette l’oceano fisico. Il prossimo benchmark esterno deve condividere supporto, clock e ledger indipendenti.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_DIAGNOSTICS_T0_R23_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r23/receipt.json) · [Ripristino](../experiments/r6_t0_r23/RESTORE.md)
+
+---
+
 # Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
 
 Procedere per sottosistemi P3 con autorità propria e budget chiuso. La fixture di scambio governa identità e segni, mentre l’ammissione fisica richiede endpoint e forcing governati. T0-R-D chiuso a 1/8; zero avanzamenti WORLD_HISTORY.
