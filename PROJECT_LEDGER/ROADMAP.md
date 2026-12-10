@@ -1,3 +1,11 @@
+# Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
+
+Procedere per sottosistemi P3 con autorità propria e budget chiuso. La fixture di scambio governa identità e segni, mentre l’ammissione fisica richiede endpoint e forcing governati. T0-R-D chiuso a 1/8; zero avanzamenti WORLD_HISTORY.
+
+[Chiusura](../docs/arcana/R6_NATIVE_ASPECT_T0_R22_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r22/receipt.json) · [Ripristino](../experiments/r6_t0_r22/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/229ebe47c2e76ed4c6274bdaa50d7833eb6e838d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
 
 R21 dimostra disponibilità del runtime oceanico e continuazione climatica esterna. Il ramo verso WORLD_HISTORY resta guidato da ancoraggi adattivi, contratti di scambio chiusi e autorità degli endpoint. R14, ASPECT, Deep e BIOME4 conservano gli esiti e i vincoli storici.

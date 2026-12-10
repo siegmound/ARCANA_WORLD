@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.13)
+find_package(Aspect REQUIRED CONFIG PATHS /home/dealii/aspect/build NO_DEFAULT_PATH)
+deal_ii_initialize_cached_variables()
+project(arcana_r22_native LANGUAGES CXX)
+add_library(arcana_r22_native SHARED observer.cc)
+set(ASPECT_BUILD_DEBUG OFF)
+aspect_setup_plugin(arcana_r22_native)

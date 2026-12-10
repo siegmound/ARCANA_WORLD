@@ -1,3 +1,11 @@
+# Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
+
+FAIR ha vincolato entrambe le ratifiche, compilato l’observer ASPECT e acquisito due diagnosi native. Le prove PASS e FAIL, i checkpoint e le alternative T0 sono pubblicati nel bundle verificato da clone nuovo.
+
+[Chiusura](../docs/arcana/R6_NATIVE_ASPECT_T0_R22_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r22/receipt.json) · [Ripristino](../experiments/r6_t0_r22/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/229ebe47c2e76ed4c6274bdaa50d7833eb6e838d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
 
 FAIR ha fissato XIOS2 dal GitLab migrato, corretto la selezione del binding Fortran parallelo dopo il FAIL dello stub ed eseguito C1D_PAPA. Il run diagnostico NEMO riproduce byte per byte il checkpoint del giorno. Il download da clone nuovo ha verificato il bundle, i due stati e il ricalcolo PAPA.

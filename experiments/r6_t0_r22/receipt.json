@@ -1,0 +1,182 @@
+{
+  "status": "PUBLISHED_SCOPED_PASS_AND_FAIL",
+  "date_Europe_Rome": "2026-12-10",
+  "authorial_baseline": "47cf7d95e3b16c7c5ff497e2c6958a1720f85558",
+  "R21": "597325cf63f9795e698766b1c3ec63b6872e541a",
+  "authority": {
+    "R14": "RATIFIED_CANDIDATE_REFERENCE",
+    "ASPECT": "RATIFIED_CONDITIONAL_MANUFACTURED_QUALIFICATION",
+    "binding_sha256": "3e138c9944711fc438f65fa5f0ad72959ba0d0ac95240626a5c06f47961e8b12",
+    "physical_authorized": false
+  },
+  "evidence": {
+    "root": "R6_T0_P1R22_20261210_NEW01",
+    "manifest_sha256": "f4d656d1b029e5af52de53646c1744adc9e574e8a92e17786078a43f33a5c24b",
+    "files": 261,
+    "bytes": 148744240,
+    "exact_inventory_and_every_sha256": true,
+    "branch": "evidence/r6-t0-p1r22-20261210-new01",
+    "commit": "229ebe47c2e76ed4c6274bdaa50d7833eb6e838d",
+    "archive": "r22.tar.zst",
+    "archive_sha256": "c42f92f397988d6ad5678a37fce2c17249cb21b3454dfe327d1e4c1eecc03608",
+    "archive_bytes": 34146120,
+    "from_fresh_GitHub_LFS": true,
+    "fresh_verification_sha256": "814a87279804443a0cf6577d0d1be388717006a0ed611a34b1931e35831f3c49",
+    "tests_passed": 53,
+    "test_log_sha256": "e54b97f529c4a1d566524fb33746da5e5f2595568448021f48a8624be01da7c4"
+  },
+  "ASPECT": {
+    "native_assembler_registration": true,
+    "single_owner_cells": 96,
+    "assembly_passes": 2,
+    "Q2_Q1_local_dofs": 89,
+    "pressure_scaling": 212.4212704058755,
+    "native_backend": "Trilinos block AMG",
+    "operator_relative": 2.546004441012662e-16,
+    "body_RHS_relative": 7.969019653363378e-17,
+    "live_solution_C_defect": 0.0,
+    "original_condensed_relative_residual": 3.176522264376621e-06,
+    "native_nonlinear": 9.60061e-07,
+    "analytic_uL1_pL1_uL2_pL2_topoL2": [
+      1.661438,
+      7.487254,
+      0.9089141,
+      4.643837,
+      0.008032088
+    ],
+    "uniform_internal_face_raw_Gauss7_norm": 3.108287558849253e-15,
+    "frame": "analytic prescribed velocity; rigid rotations do not satisfy homogeneous boundary conditions",
+    "uniform_PASS": false,
+    "AMR_MPI_promotion": false,
+    "ASPECT_original_equations": "FAIL_NO_AMR_OR_MPI_EXPANSION",
+    "restart_qualification": false
+  },
+  "NEMO": {
+    "method": "Initial reference from read T/S; native virtual flux; Euler startup and prescribed leapfrog/Asselin recurrence without fitting",
+    "dt_s": 360.0,
+    "alpha": 0.1,
+    "before_now_reconstructed_SP_m": [
+      0.009092904355698237,
+      0.009107481944150562
+    ],
+    "before_now_restart_SP_m": [
+      0.009254773889559852,
+      0.009269351466476599
+    ],
+    "before_now_residual_SP_m": [
+      0.0001618695338616149,
+      0.00016186952232603684
+    ],
+    "native_threshold_SP_m": 0.0001,
+    "PASS": false,
+    "time_levels_correction_to_R21_SP_m": -1.906220302276551e-05,
+    "historical_R21": {
+      "verdict": "FAIL",
+      "residual_SP_m": 0.00014280731930327306
+    },
+    "new_NEMO_runs": 0,
+    "physical_salt_mass": "UNQUALIFIED",
+    "scope": "Fixed wet column linear free surface; native SP tracer integral only.",
+    "diagnostic_replay": {
+      "diagnostics_replay": "FAILED_NATIVE_SIGSEGV_AT_TRA_ATF_QCO",
+      "replay_exit": 139,
+      "restart_identity": "NOT_VERIFIED: the unsuccessful staging glob also copied the retained restart; equality of that path cannot adjudicate a generated result",
+      "native_call_chain": [
+        "__traatf_qco_MOD_tra_atf_qco",
+        "__stpmlf_MOD_stp_mlf",
+        "__nemogcm_MOD_nemo_gcm"
+      ],
+      "runtime_build_repeated": false,
+      "replayed_windows": 1,
+      "salt": "FAIL two-level ledger against original threshold; step-relative before-now difference closes tightly, cumulative common offset remains unresolved",
+      "scope": "Native practical-salinity tracer; no independent physical salt mass closure"
+    }
+  },
+  "ExoPlaSim": {
+    "first_failed_post_restart_clock_step": 23201,
+    "first_post_restart_parity": "FAIL",
+    "relative_sp": 0.017340543007457774,
+    "relative_sq": 0.02111176792117247,
+    "full_closure": "UNBOUNDED",
+    "annual_scientific_parity": "UNQUALIFIED"
+  },
+  "experimental_exchange": {
+    "checkpoint": "r6checkpoint_c7970b1ad43280a470e398cb9eddf8dc19e45fb8f13f1cf018a083ba2ef9fa9a",
+    "event": "r6event_984ab35d8ef5519c3e33730d84d30b4a1e14a9d0bf4cd7da42c5f85dc8d6f240",
+    "fixture_only": true
+  },
+  "T0": {
+    "alternatives": 2,
+    "stock_screens": 12,
+    "case_selected": null,
+    "CANON_R_G_SCOPE": "PASS",
+    "T0_R_D": "CLOSED_1_OF_8"
+  },
+  "supervised_jobs": {
+    "aspect_build_NEW01/RUN_EXIT.json": {
+      "exit": 0,
+      "wall_s": 15.767194360494614,
+      "PSS_sampled_B": 1259984896,
+      "remaining": 0
+    },
+    "aspect_uniform_NEW01/RUN_EXIT.json": {
+      "exit": -11,
+      "wall_s": 0.7375372424721718,
+      "PSS_sampled_B": 518144,
+      "remaining": 0
+    },
+    "aspect_uniform_NEW02/RUN_EXIT.json": {
+      "exit": 1,
+      "wall_s": 3.302996851503849,
+      "PSS_sampled_B": 164547584,
+      "remaining": 0
+    },
+    "aspect_uniform_NEW03/RUN_EXIT.json": {
+      "exit": 0,
+      "wall_s": 2.5722039192914963,
+      "PSS_sampled_B": 219669504,
+      "remaining": 0
+    },
+    "exchange/atmosphere/RUN_EXIT.json": {
+      "exit": 0,
+      "wall_s": 0.20643958449363708,
+      "PSS_sampled_B": 9250816,
+      "remaining": 0
+    },
+    "exchange/ocean/RUN_EXIT.json": {
+      "exit": 0,
+      "wall_s": 0.20641149953007698,
+      "PSS_sampled_B": 139264,
+      "remaining": 0
+    },
+    "exo_probe/continuation_161/RUN_EXIT.json": {
+      "exit": 0,
+      "wall_s": 4.141266573220491,
+      "PSS_sampled_B": 58172416,
+      "remaining": 0
+    },
+    "exo_probe/resumed_1/RUN_EXIT.json": {
+      "exit": 0,
+      "wall_s": 0.20624053850769997,
+      "PSS_sampled_B": 8489984,
+      "remaining": 0
+    },
+    "nemo_trend/RUN_EXIT.json": {
+      "exit": 139,
+      "wall_s": 3.707915734499693,
+      "PSS_sampled_B": 131668992,
+      "remaining": 0
+    }
+  },
+  "G49_E": "ACTIVE_R16_CERTIFIED_ONLY",
+  "BIOME4_historical": "0/12",
+  "production_authorized": false,
+  "M01_executions": 0,
+  "physical_ARCANA_solves": 0,
+  "physical_spinup": 0,
+  "planetary_radial_integrations": 0,
+  "physical_restarts": 0,
+  "canonical_assignments": 0,
+  "regional_physical_trajectories": 0,
+  "WORLD_HISTORY_elapsed_years": 0
+}

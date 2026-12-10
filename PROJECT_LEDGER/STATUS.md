@@ -1,3 +1,11 @@
+# Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
+
+R14 diretto è il riferimento candidato ratificato. ASPECT nativo registra e verifica assembly/RHS e traccia sul caso uniforme. Il residuo originale fallisce e ferma AMR/MPI. NEMO conserva il FAIL salino anche su due livelli. ExoPlaSim diverge al primo passo post-split. Fixture di scambio chiusa e due scenari T0 pronti per review.
+
+[Chiusura](../docs/arcana/R6_NATIVE_ASPECT_T0_R22_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r22/receipt.json) · [Ripristino](../experiments/r6_t0_r22/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/229ebe47c2e76ed4c6274bdaa50d7833eb6e838d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — Doppia ratifica autoriale dopo R21 — 2026-12-09
 
 L'autore ratifica entrambe le decisioni proposte dopo R20. [Receipt autoriale](../experiments/r6_t0_r21/author_ratifications.json).

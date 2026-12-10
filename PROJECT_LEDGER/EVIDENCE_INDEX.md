@@ -1,3 +1,11 @@
+# Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
+
+R22 conserva 261 file, fra cui assembly originale ASPECT, audit traccia, due livelli NEMO, primo passo post-restart ExoPlaSim e checkpoint/evento di scambio manufactured.
+
+[Chiusura](../docs/arcana/R6_NATIVE_ASPECT_T0_R22_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r22/receipt.json) · [Ripristino](../experiments/r6_t0_r22/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/229ebe47c2e76ed4c6274bdaa50d7833eb6e838d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — R21 continuità climatica e NEMO Ocean — 2026-12-09
 
 Campagna R21. Manifest immutabile con 430 file. Include checkpoint e prodotti nativi, prove NetCDF/MPI, libreria XIOS2 e binario NEMO, forcing e risultati PAPA, patologia NPZ e parità ExoPlaSim, contratti T0 e lineage HistoryStore.

@@ -1,0 +1,16 @@
+{
+  "scope": "Manufactured single exact shared wet face and half-open interval; domain states are experimental only",
+  "interface_id": "R22_SHARED_WET_FACE",
+  "area_m2": 25,
+  "begin_s": 0,
+  "end_s": 60,
+  "orientation": "Atmosphere into ocean",
+  "face_mask": "KNOWN_WET",
+  "origin": "manufactured atmosphere",
+  "consumer": "manufactured ocean",
+  "fluxes": {"heat_W_m2": 30, "water_kg_m2_s": 0.0002, "east_tau_Pa": 0.04, "north_tau_Pa": -0.02},
+  "absolute_flux_uncertainty": {"heat_W_m2": 0, "water_kg_m2_s": 0, "east_tau_Pa": 0, "north_tau_Pa": 0},
+  "ownership": "One atmosphere debit and one ocean credit per shared transfer id. Synthetic exact values only.",
+  "salt": "UNKNOWN_OUTSIDE_FIXTURE",
+  "invalidation": "Reject changed support, interval, dependency identity or overlap before creating a new checkpoint. Prior checkpoint remains immutable."
+}

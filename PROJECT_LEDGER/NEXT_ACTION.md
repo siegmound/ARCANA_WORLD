@@ -1,3 +1,11 @@
+# Stato corrente — R22 ASPECT e autorità T0 — 2026-12-10
+
+Gli elementi aperti sono il residuo originale ASPECT, l’offset comune nel bilancio SP NEMO e l’inizializzazione della continuazione ExoPlaSim. Le alternative T0 richiedono scelte autoriali e nuovi bilanci. Evitare di ripetere i run già acquisiti in assenza di una nuova misura discriminante.
+
+[Chiusura](../docs/arcana/R6_NATIVE_ASPECT_T0_R22_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r22/receipt.json) · [Ripristino](../experiments/r6_t0_r22/RESTORE.md) · [Manifest GitHub](https://github.com/siegmound/ARCANA_WORLD/blob/229ebe47c2e76ed4c6274bdaa50d7833eb6e838d/MANIFEST_RECEIPT.json)
+
+---
+
 # Stato corrente — Doppia ratifica autoriale dopo R21 — 2026-12-09
 
 L'autore ratifica entrambe le decisioni proposte dopo R20. [Receipt autoriale](../experiments/r6_t0_r21/author_ratifications.json).
