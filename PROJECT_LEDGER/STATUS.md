@@ -1,3 +1,11 @@
+# R28 — Scalabilità provider e ammissione fisica — 2026-12-11
+
+ASPECT uniforme Gauss‑5/Gauss‑7 PASS a 1/2/4/8 rank su 768 celle. AMR si ferma al gate di evidenza su 187 celle. ExoPlaSim localizza in drhs il primo input divergente e conserva il FAIL segmentato. Il coupon fisico-manufactured di massa passa nel ledger isolato. NEMO Contract B e P3 restano bloccati. Otto requisiti T0-R-D e un PASS.
+
+[Chiusura](../docs/arcana/R6_SCALABLE_PROVIDER_PHYSICAL_ADMISSION_R28_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r28/receipt.json) · [Ripristino](../experiments/r6_t0_r28/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3f87a799f3390e36e0378b100ba6ebdc2a510367)
+
+---
+
 # R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
 
 ASPECT Gauss‑5/Gauss‑7 passa nel benchmark manufactured uniforme. ExoPlaSim conserva spm con parità strumentale, mentre il restart segmentato resta FAIL dopo il primo aggiornamento diabatico. NEMO Contract A PASS sui tre casi per volume e tracciante. Il riferimento idrico di fase supporta 18 inventari condizionali. P3, massa fisica, energia totale e selezione T0 restano bloccati. CANON_R_G_SCOPE PASS e T0-R-D CLOSED_1_OF_8.

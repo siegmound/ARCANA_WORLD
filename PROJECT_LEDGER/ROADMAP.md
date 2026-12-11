@@ -1,3 +1,11 @@
+# R28 — Scalabilità provider e ammissione fisica — 2026-12-11
+
+La matrice uniforme qualifica scalabilità sul dominio manufactured. La cattura AMR completa e l’ammissione fisica restano gate distinti. La chiusura T0 richiede cap, criosfera, termini di miscela e scambi fisici. Deep mantiene autorità separata. Il prodotto resta WORLD_HISTORY causale, interrogabile e selettivamente raffinabile.
+
+[Chiusura](../docs/arcana/R6_SCALABLE_PROVIDER_PHYSICAL_ADMISSION_R28_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r28/receipt.json) · [Ripristino](../experiments/r6_t0_r28/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3f87a799f3390e36e0378b100ba6ebdc2a510367)
+
+---
+
 # R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
 
 Il coupon ASPECT Gauss‑5/Gauss‑7 precede il confronto di risoluzione e di decomposizione. Il PASS NEMO Contract A qualifica volume e tracciante su una colonna chiusa. Il riferimento idrico comune prepara i gate di energia totale e criosfera. Gli endpoint fisici P3 e l’autorità Deep restano separati. WORLD_HISTORY resta alla stessa epoca.

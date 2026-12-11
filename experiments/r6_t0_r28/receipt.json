@@ -1,0 +1,209 @@
+{
+  "campaign": "R6_T0_P1R28_20261211_NEW01",
+  "baseline": {
+    "scientific_parent": "afa8a9b97022a340a468115d5751cf00e18a224c",
+    "evidence_parent": "3a0b8bc79579c26d72d8f56d039cdc6ea1834674",
+    "authority_statement": "rattifico tutte le proposte",
+    "authority_binding": "Exact statement supplied by the author in the R28 handoff. Binds the R27 follow-on proposals and scoped R28 diagnostics; production and materially new interventions remain outside the ratified scope.",
+    "R28_contract_sha256": "7b2dc3d168d9be01208b160d982c2759dccc74c277faa35e98bb980d65bc5c54",
+    "archives": {
+      "FAIR": {
+        "root": "R6_T0_P1R27_20261211_NEW01",
+        "manifest_sha256": "231fe632aeb0a81ce763ed92e9de10ad7201e33d6537222b326e99d837b78489",
+        "files": 715,
+        "bytes": 379913398,
+        "exact_inventory_and_every_sha256": true,
+        "archive_sha256": "ddc2f996d38e825d6034c5682b645108b8d032cb071e21a160abe6d314bda751"
+      },
+      "GitHub": {
+        "root": "R6_T0_P1R27_20261211_NEW01",
+        "manifest_sha256": "4a14d5dd86d66e14255c5691b6eeec0e8ca7e0efa3f24724433447cf19e031a3",
+        "files": 14,
+        "bytes": 229246,
+        "exact_inventory_and_every_sha256": true,
+        "archive_sha256": "475da5f381611b18f21c2e48a677395025e03cfde703319f8398d12a167f106c"
+      }
+    },
+    "prior_attempt_accounting": {
+      "ASPECT": 1,
+      "ExoPlaSim": 6,
+      "NEMO_successful_arms": 3,
+      "NEMO_initialization_abort_before_step": 1
+    },
+    "prior_failed_receipts": {
+      "aspect_native": 1,
+      "common_support": 1,
+      "history_initial": 1,
+      "nemo_audit": 1,
+      "nemo_audit_halos": 1,
+      "nemo_build": 1,
+      "nemo_build_recovery": 1,
+      "nemo_zero": 1,
+      "phase_energy": 1,
+      "phase_energy_diagnosis": 1
+    },
+    "CANON_R_G_SCOPE": "PASS",
+    "T0_R_D": "CLOSED_1_OF_8",
+    "M01": 0,
+    "WORLD_HISTORY_advances": 0
+  },
+  "GitHub_evidence_commit": "3f87a799f3390e36e0378b100ba6ebdc2a510367",
+  "archives": {
+    "fair": {
+      "root": "R6_T0_P1R28_20261211_NEW01",
+      "manifest_sha256": "fcde38d8516de3a1b7ae1f87bb7ffdd24f4f3479bd20901eb2b991311c22abc2",
+      "files": 1429,
+      "bytes": 5698190003,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "b98cd2c6e296db94ccf616f5132c1710c7513ac459224f174fa766bd8b5d80c8",
+      "archive_bytes": 1758876385,
+      "science_verification": {
+        "scope": "FAIR",
+        "member_files": 1429,
+        "manifest_sha256": "fcde38d8516de3a1b7ae1f87bb7ffdd24f4f3479bd20901eb2b991311c22abc2",
+        "scientific_verification": "PASS",
+        "raw_history_queries_replayed": true
+      }
+    },
+    "github": {
+      "root": "R6_T0_P1R28_20261211_NEW01",
+      "manifest_sha256": "7fc46f131d5f7352514964252a9676439d5c8e7769b9aec3cfde996a83dd6785",
+      "files": 18,
+      "bytes": 1169502,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "6c97eb4c5a0cd605b639f750bce6699962df2e4b4c8f2a78b3eef252165ff6ce",
+      "archive_bytes": 43545,
+      "science_verification": {
+        "scope": "reviewed GitHub extract",
+        "member_files": 18,
+        "manifest_sha256": "7fc46f131d5f7352514964252a9676439d5c8e7769b9aec3cfde996a83dd6785",
+        "scientific_verification": "PASS",
+        "raw_history_queries_replayed": false
+      }
+    }
+  },
+  "fresh_remote_Git_LFS": {
+    "verdict": "PASS",
+    "initial_object_cache_empty": true,
+    "pointer_payload_sha256": "6c97eb4c5a0cd605b639f750bce6699962df2e4b4c8f2a78b3eef252165ff6ce",
+    "inventory_receipt_sha256": "d10a829181dee7ed0c23174be2715cfb71f56f78fe12220d91e126755b75a535"
+  },
+  "byte_identical_reports_between_archives": {
+    "baseline.json": "ef55708f28535d1b15e0c912bf41c2d371279464f7532859068c4eacd9e51fd9",
+    "aspect_matrix.json": "942a89f1323a2163ec745cde75daf3a39a39f707f7359af83acab69972f96df2",
+    "exo_attributed.json": "496eba3799601ac8d28d82f3ac302bb37e76ba1109003879c911a80d12456a0b",
+    "component_mass.json": "aa3048d6761af3a375a8995f9d9a5275d070ba1b195acd897af92c9565142bf7",
+    "atmosphere.json": "3711f74b89d03951281f869be96ffa0c35957967a1df94a3ac8d006ea9366038",
+    "cryosphere.json": "127c8a6cf22365e99021db1ebc446f44a7396656f81a330f84b9d4191e3fc7c2",
+    "deep.json": "65b935c5b087a8128f0658e85e2dbd6659a95281d93d712c738ef9e204d68b62",
+    "t0_gate.json": "649a58a18902ff27bee6f4bb45e2c7b40fae1001a2cef2b34b6a7bd7e9998eb5",
+    "history.json": "23ac625df97b2e7f98772f689868c7ca4bf7af223f1bb6ac511df7096793aa09",
+    "common_support.json": "69148bf7cfdd3a71bf364c1321f66e127823a29ecac78f46e64fc718e689a8b8",
+    "resource_summary.json": "2d17955fcc6a552f67f880143caaf09d6693398906dccbea89161b1d3293cb74",
+    "regression_summary.json": "81d0b06b25d3ad12b6e7a130a016a042b917fc4bb8993d2d0438260bfe124a88"
+  },
+  "offline_report_replay": {
+    "byte_identical": {
+      "exo_attributed": "496eba3799601ac8d28d82f3ac302bb37e76ba1109003879c911a80d12456a0b",
+      "atmosphere": "3711f74b89d03951281f869be96ffa0c35957967a1df94a3ac8d006ea9366038",
+      "deep": "65b935c5b087a8128f0658e85e2dbd6659a95281d93d712c738ef9e204d68b62",
+      "cryosphere": "127c8a6cf22365e99021db1ebc446f44a7396656f81a330f84b9d4191e3fc7c2",
+      "t0_gate": "649a58a18902ff27bee6f4bb45e2c7b40fae1001a2cef2b34b6a7bd7e9998eb5"
+    },
+    "ASPECT_uniform_1_semantic_replay": "PASS",
+    "ASPECT_uniform_1_vector_archive_sha256": "69e98f7bf244b13f7dfeeca1b6818b573314b11994c66a1ccb37490d0a220c9e"
+  },
+  "scoped_regressions": {
+    "passed_first": 156,
+    "passed_after_restore": 156,
+    "fresh_run_log_sha256": "02c796dc91a87175c39d3a65880c675ca0277c14baf5d4ce8c7664fd872da57a"
+  },
+  "qualified_scope": {
+    "ASPECT": {
+      "uniform_768": {
+        "1": {
+          "verdict": "PASS",
+          "Q5": 5.930822828942603e-07,
+          "Q7": 5.930822610394599e-07
+        },
+        "2": {
+          "verdict": "PASS",
+          "Q5": 5.916888641169086e-07,
+          "Q7": 5.916888793101196e-07
+        },
+        "4": {
+          "verdict": "PASS",
+          "Q5": 6.091195823602728e-07,
+          "Q7": 6.09119581001872e-07
+        },
+        "8": {
+          "verdict": "PASS",
+          "Q5": 4.926008199017606e-07,
+          "Q7": 4.926008188748255e-07
+        }
+      },
+      "AMR_1": "BLOCKED_AMR_CERTIFICATE_COVERAGE",
+      "AMR_2_4_8": "BLOCKED_AMR_PREDECESSOR",
+      "historical_surface_normalization": "FAIL"
+    },
+    "ExoPlaSim": {
+      "result": "PASS_MATCHED_TRACE",
+      "instrumentation_control_parity": true,
+      "remaining_first_input": "drhs at gridpointd entry and before fluxstep",
+      "max_fresh_latent_delta_W_m2": 213.80984900955784,
+      "segmented": "FAIL",
+      "direct_initializer_write_probe": false
+    },
+    "NEMO": {
+      "A": "PASS_R27_CONTRACT_A_VOLUME_TRACER_ONLY",
+      "B": "BLOCKED_NO_NATIVE_COMPONENT_MASS_OR_MASS_FLUX",
+      "standalone": "PASS_MANUFACTURED_DOUBLE_ENTRY_ONLY",
+      "negative_checks": 6
+    },
+    "atmospheric_phase_energy": "PARTIAL_COMPOSITION_AWARE_CROSS_SECOND_VIRIAL",
+    "static_total": "BLOCKED",
+    "cryosphere": "BLOCKED",
+    "Deep": {
+      "core": "PARTIAL_NO_COEXISTING_COMPONENT_DENSITY_OR_CALORIC_REFERENCE",
+      "dry": "BLOCKED_HOT_MATCH_AT_R13_PHASE_COMPOSITION",
+      "hydrous": "BLOCKED_EXACT_KLB1_RUN_JOIN"
+    },
+    "history": {
+      "new_branches": 11,
+      "R27_branches_retained": 6,
+      "exact_query_and_spatial_discovery": "PASS",
+      "causal_lineage": "PASS",
+      "refinement_anchors": 0,
+      "R22_negative_rejections": 6
+    },
+    "P3": "BLOCKED_PHYSICAL_ENDPOINT_INVENTORIES"
+  },
+  "resources": {
+    "all_job_sampled_PSS_peaks_sum_bytes": 8304964608,
+    "final_delivery_allocated_bytes": 19192721408,
+    "native": {
+      "ASPECT_uniform": 4,
+      "ASPECT_AMR": 1,
+      "ExoPlaSim": 2,
+      "NEMO_physical": 0
+    },
+    "numerical_native_retries": 0,
+    "failed_acquisition_attempts": {
+      "aspect_audit_AMR_constrained": 1,
+      "atmosphere": 1,
+      "exo_attribution": 1,
+      "exo_attribution_read_bound": 1,
+      "exo_audit": 1,
+      "exo_build_diabatic": 1
+    }
+  },
+  "invariants": {
+    "CANON_R_G_SCOPE": "PASS",
+    "T0_R_D": "CLOSED_1_OF_8",
+    "canonical_T0_selected": null,
+    "M01": 0,
+    "WORLD_HISTORY_advances": 0,
+    "physical_P3": false,
+    "effective_core_active": false
+  }
+}

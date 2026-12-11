@@ -1,0 +1,16 @@
+{
+  "campaign": "R6_T0_P1R28_20261211_NEW01",
+  "scientific_parent": "afa8a9b97022a340a468115d5751cf00e18a224c",
+  "evidence_parent": "3a0b8bc79579c26d72d8f56d039cdc6ea1834674",
+  "authority_statement": "rattifico tutte le proposte",
+  "authority_binding": "Exact statement supplied by the author in the R28 handoff. Binds the R27 follow-on proposals and scoped R28 diagnostics; production and materially new interventions remain outside the ratified scope.",
+  "R27_FAIR": ["231fe632aeb0a81ce763ed92e9de10ad7201e33d6537222b326e99d837b78489", "ddc2f996d38e825d6034c5682b645108b8d032cb071e21a160abe6d314bda751", 715],
+  "R27_GitHub": ["4a14d5dd86d66e14255c5691b6eeec0e8ca7e0efa3f24724433447cf19e031a3", "475da5f381611b18f21c2e48a677395025e03cfde703319f8398d12a167f106c", 14],
+  "global_ram_and_disk_strict_bytes": 500000000000,
+  "build": {"physical_cores": 16, "wall_s": 1800, "PSS_bytes": 34359738368, "scratch_bytes": 80000000000},
+  "ASPECT": {"case_wall_s": 600, "PSS_bytes": 17179869184, "case_attempts": 1, "ranks": [1,2,4,8], "uniform_cells": 768, "AMR_baseline_cells": 96, "AMR_cycles": 1, "AMR_named_strategy": "strain rate", "AMR_refinement_fraction": 0.3, "AMR_coarsening_fraction": 0, "external_threshold": 1e-6},
+  "ExoPlaSim": {"case_wall_s": 180, "PSS_bytes": 2147483648, "case_attempts": 1, "CPU": 1, "GPU": false, "windows": [[23040,23201],[23200,23201]], "parity_gate": 1e-10},
+  "NEMO_native_physical_mass_attempts": 0,
+  "retry_accounting": "R27 ASPECT loader failed before native launch; NEMO build attempts and zero-arm initialization failure are recorded separately. R28 one attempt per native case, including launch/init failure; no automatic retry.",
+  "canonical": false
+}

@@ -1,3 +1,11 @@
+# R28 — Scalabilità provider e ammissione fisica — 2026-12-11
+
+Custodia FAIR di 1429 file ed estratto GitHub LFS di 18 file. Manifest FAIR `fcde38d8516de3a1b7ae1f87bb7ffdd24f4f3479bd20901eb2b991311c22abc2`, GitHub `7fc46f131d5f7352514964252a9676439d5c8e7769b9aec3cfde996a83dd6785`. Dodici report coincidono. Il ripristino LFS da cache vuota ha verificato ogni SHA256. Replay scientifico offline registrato nel receipt.
+
+[Chiusura](../docs/arcana/R6_SCALABLE_PROVIDER_PHYSICAL_ADMISSION_R28_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r28/receipt.json) · [Ripristino](../experiments/r6_t0_r28/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3f87a799f3390e36e0378b100ba6ebdc2a510367)
+
+---
+
 # R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
 
 FAIR con 715 membri e GitHub LFS con 14 membri. Manifest FAIR `231fe632aeb0a81ce763ed92e9de10ad7201e33d6537222b326e99d837b78489`, manifest GitHub `4a14d5dd86d66e14255c5691b6eeec0e8ca7e0efa3f24724433447cf19e031a3`. Dieci report sono identici tra gli archivi. Il replay FAIR riproduce byte per byte i tre report ASPECT, ExoPlaSim e NEMO.

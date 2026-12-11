@@ -1,3 +1,11 @@
+# R28 — Scalabilità provider e ammissione fisica — 2026-12-11
+
+Per il prossimo AMR raccogliere vincoli completi di pressione, stati prima e dopo il trasferimento, e trazioni alle sottofacce prima della matrice MPI AMR. Sottoporre a review un contratto circoscritto per l’overwrite di drhs su restart. Per Contract B e P3 servono stati e flussi di massa indipendenti e bilanci fisici simmetrici. Per T0 serve la diagnosi geografica fredda vincolata a SOURCE e la chiusura dei termini energetici mancanti.
+
+[Chiusura](../docs/arcana/R6_SCALABLE_PROVIDER_PHYSICAL_ADMISSION_R28_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r28/receipt.json) · [Ripristino](../experiments/r6_t0_r28/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3f87a799f3390e36e0378b100ba6ebdc2a510367)
+
+---
+
 # R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
 
 Sottoporre a ratifica i contratti ASPECT per raffinamento uniforme, AMR e MPI 1/2/4/8. Per ExoPlaSim isolare ingressi e tendenze diabatiche su fasi abbinate. Per NEMO Contract B e P3 vincolare bilanci fisici indipendenti. Completare il supporto criosferico e il bilancio di energia totale prima della selezione T0. Per Deep mancano i join di fase e calorici indicati nella chiusura.

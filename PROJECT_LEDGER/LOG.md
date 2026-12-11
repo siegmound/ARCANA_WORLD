@@ -1,3 +1,11 @@
+# R28 — Scalabilità provider e ammissione fisica — 2026-12-11
+
+R28 conserva quattro casi ASPECT uniformi, un AMR e due invocazioni ExoPlaSim con parità strumentale esatta. Registra i tentativi di build e audit falliti. Il ledger di massa respinge sei casi negativi e il fixture R22 respinge i suoi sei casi precedenti. Undici storie sperimentali nuove ricercabili e 156 regressioni confermate dopo il ripristino.
+
+[Chiusura](../docs/arcana/R6_SCALABLE_PROVIDER_PHYSICAL_ADMISSION_R28_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r28/receipt.json) · [Ripristino](../experiments/r6_t0_r28/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3f87a799f3390e36e0378b100ba6ebdc2a510367)
+
+---
+
 # R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
 
 R27 registra una qualifica ASPECT, sei invocazioni ExoPlaSim, uno smoke ABI e tre casi NEMO. L’archivio conserva anche il primo avvio NEMO interrotto in inizializzazione e i tentativi di build e audit recuperati. Ripristinate sei storie sperimentali e rieseguite 156 regressioni. Il ripristino GitHub LFS da cache vuota verifica l’inventario e tutti gli SHA.
