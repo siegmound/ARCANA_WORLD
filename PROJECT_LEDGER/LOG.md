@@ -1,3 +1,11 @@
+# R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
+
+R25 verifica entrambi gli archivi parent R24. Calcola i due percorsi T0, verifica offline sorgente e schema NEMO e riproduce il report RAW-FIRST e lineage R24. Conserva due tentativi offline falliti e i verdetti storici. Zero nuove ratifiche, integrazioni native, allocazioni o avanzamenti WORLD_HISTORY.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_T0_R25_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r25/receipt.json) · [Ripristino](../experiments/r6_t0_r25/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/dff6f07bb7894fa1e01737131c587d3b50b3ab12)
+
+---
+
 # R24 — Qualificazione discreta e review T0 — 2026-12-11
 
 R24 conclude decomposizione ASPECT, audit di semantica SP ed ExoPlaSim, diagnostica fisica statica T0 e preflight P3 sul checkpoint R22. Ricerca esatta distingue null esplicito da assenza. Nessuna nuova esecuzione nativa o ratifica.

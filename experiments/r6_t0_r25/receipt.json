@@ -1,0 +1,239 @@
+{
+  "campaign": "R6_T0_P1R25_20261211_NEW01",
+  "date_Europe_Rome": "2026-12-11",
+  "baseline_and_authority": {
+    "scientific_parent": "122bb3f632e8b2b529fc3bfbe80e625fe31aff45",
+    "evidence_parent": "c20f0cdcb3a7ee467344920a7b2f332c14380ea8",
+    "R24_github": {
+      "manifest_sha256": "87f1f3eea03bb9084e4241be30395a0f1bbea0035ef337208abdaf65bab4c1e1",
+      "archive_sha256": "d67c7e0755b6573f1d19b31e95bb6d3ea78d1cebe5b331ad93c899a09f5c27a8",
+      "members": 28
+    },
+    "R24_fair": {
+      "manifest_sha256": "dbac6c01c071f2109a7d718217f2515882b481ba7c19840c31c06ba41ae83175",
+      "archive_sha256": "00b2865fe4ad9f7119061fab57788fa8c731f18b9b4eeb57f1096919ff44682d",
+      "members": 104
+    },
+    "R21_authorial_receipt_sha256": "07b40cab8e4ba0793a0b41c4d6674399604f8b640fde16d400a38f65cf5e7b40",
+    "R20_ASPECT_proposal": {
+      "path": "experiments/r6_t0_r20/aspect/native_review.json",
+      "commit": "597325cf63f9795e698766b1c3ec63b6872e541a",
+      "git_blob": "cfb8ee90385e977f9ba6eed9d449cd6dcef8f3fc"
+    },
+    "inherited_T0": "RATIFIED_CANDIDATE_REFERENCE",
+    "new_native_ratifications": [],
+    "native_runs": {
+      "ASPECT": 0,
+      "ExoPlaSim": 0,
+      "NEMO Ocean": 0
+    },
+    "ASPECT_R25": "BLOCKED_DATUM_SPECIFIC_RATIFICATION",
+    "ExoPlaSim_R25": {
+      "verdict": "BLOCKED_MATCHED_PHASE_RATIFICATION",
+      "equivalence": "UNKNOWN",
+      "earliest_divergence": "UNKNOWN",
+      "annual_scientific_equivalence": "UNQUALIFIED"
+    },
+    "NEMO_R25": "BLOCKED_PHYSICAL_MASS_AND_SEPARATE_AUTHORIZATION",
+    "retained": {
+      "ASPECT_surface_normalized": "FAIL",
+      "ExoPlaSim_segmented": "FAIL",
+      "ExoPlaSim_budgets": "UNBOUNDED",
+      "NEMO_SP": "PASS_RECONSTRUCTED_SP_ONLY",
+      "NEMO_R21_R22": "FAIL",
+      "CANON_R_G_SCOPE": "PASS",
+      "T0_R_D": "CLOSED_1_OF_8"
+    },
+    "R20_ExoPlaSim_archive": {
+      "member_sha256": "422bf46f10f03963b96fca65cd47b60d1324eb12771f230e23bcac7496f868a1",
+      "native_interval_fields": [
+        "clt",
+        "evap",
+        "hfls",
+        "hfss",
+        "lat",
+        "lev",
+        "levp",
+        "lon",
+        "lsm",
+        "mrro",
+        "prc",
+        "prl",
+        "prw",
+        "ps",
+        "rls",
+        "rlut",
+        "rss",
+        "rst",
+        "tas",
+        "tauu",
+        "tauv",
+        "time",
+        "ts",
+        "ua",
+        "va"
+      ],
+      "missing_vertical_fields": [
+        "ta",
+        "hus"
+      ]
+    },
+    "history_byte_identical_to_R24": true,
+    "offline_GSW_wheel_sha256": "a67daf2fe608a8fbcc88b5aef962d1f6afe79a1af2d763e29f6bbfef051b096b"
+  },
+  "read_only_native_identity": {
+    "ASPECT_3.2.0_pre": {
+      "source_commit": "30eb77ee5da186137d436dbad35c6cb3cab64b69",
+      "deal.II": "9.6.0",
+      "Trilinos": "13.2.0",
+      "matched_R23_runtime_sha256": {
+        "aspect-release": "47570bbff1022875655842aaf392452d743e8ce1cd10a8bd2231d87469ead43e",
+        "orterun": "7049087febacfcb730fbf7573937fe6d2e38651b333957187882e99e3f379df1"
+      }
+    },
+    "ExoPlaSim_3.4.2": {
+      "matched_R24_plasim_f90_sha256": "04fd8941a51b9b70cf07791b54bcde33d40deebf7e19d0e60c5eb053748b9129",
+      "instrumented_build": null
+    },
+    "NEMO_Ocean_4.2.0": {
+      "source_commit": "5cf0c3d61b751a102fe9de9c8ffe61a7216946cc",
+      "available_native_target_of_R21_symlink": false
+    }
+  },
+  "t0": {
+    "A_v1_cool": {
+      "air": "PASS_CONDITIONAL",
+      "ocean": "BLOCKED_GSW_PRESSURE_FLOOR",
+      "count": 6
+    },
+    "A_v1_warm": {
+      "air_and_liquid": "PASS_CONDITIONAL",
+      "count": 6
+    },
+    "B_v1": {
+      "air": "FAIL_CONDITIONAL_LAPSE_BRACKET",
+      "count": 12
+    },
+    "B_v2_cool": {
+      "air_and_liquid": "PASS_CONDITIONAL",
+      "count": 6
+    },
+    "B_v2_warm": {
+      "air": "FAIL_CONDITIONAL_LAYER_DEPTH_BRACKET",
+      "count": 6
+    },
+    "physical_admission": "BLOCKED",
+    "selected": null
+  },
+  "history": {
+    "verdict": "PASS_RETAINED_R22_FIXTURE_AND_RAW_FIRST_QUERY",
+    "rejections": 6,
+    "byte_identical_with_R24": true,
+    "refinement_admitted": false,
+    "new_native_output": false
+  },
+  "resources": {
+    "history": {
+      "exit_code": 0,
+      "wall_s": 0.603265043348074,
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 18886656,
+      "remaining": []
+    },
+    "nemo": {
+      "exit_code": 0,
+      "wall_s": 0.3379778303205967,
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 46952448,
+      "remaining": []
+    },
+    "regression": {
+      "exit_code": 0,
+      "wall_s": 19.796277295798063,
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 117491712,
+      "remaining": []
+    },
+    "t0": {
+      "exit_code": 1,
+      "wall_s": 0.6133062690496445,
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 83067904,
+      "remaining": []
+    },
+    "t0_layered": {
+      "exit_code": 0,
+      "wall_s": 4.826477229595184,
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 87607296,
+      "remaining": []
+    },
+    "t0_retry": {
+      "exit_code": 1,
+      "wall_s": 0.48095742613077164,
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 53600256,
+      "remaining": []
+    },
+    "t0_retry02": {
+      "exit_code": 0,
+      "wall_s": 3.2705098092556,
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 87306240,
+      "remaining": []
+    }
+  },
+  "runtime": {
+    "cpu": 20,
+    "physical_cores": 64,
+    "logical_cpus": 128,
+    "NUMA_nodes": 4,
+    "threads_per_core": 2,
+    "GPU_requested": false,
+    "python_identity": "5eba938ac367a3d37b143678b0e8c3fe867aa4e83118529a4e037ed514f0b00f",
+    "python_version": "Python 3.12.14",
+    "host_memory_total_bytes": 1081842212864,
+    "storage_free_bytes": 14144423874560,
+    "native_runtime_executed": false
+  },
+  "test_count": 156,
+  "fair": {
+    "root": "R6_T0_P1R25_20261211_NEW01",
+    "manifest_sha256": "166b8b2d9bba27d706e4d92d84c0ad487fb02d1d4b878ff4a78caeb201c0d967",
+    "files": 77,
+    "bytes": 535420,
+    "exact_inventory_and_every_sha256": true,
+    "archive": "r25-fair.tar.zst",
+    "archive_sha256": "a7f30043fbf388762bea2c46a6c476247f88d5b5113401ea9a88029e193a4702",
+    "custody": "R6_T0_P1R25_20261211_NEW01",
+    "full_offline_logs_and_failures": true
+  },
+  "github": {
+    "root": "R6_T0_P1R25_20261211_NEW01",
+    "manifest_sha256": "d8161b48d1f76937d3e8f5348b1d85285165bf41bb7b818f33bf43896b04ebad",
+    "files": 14,
+    "bytes": 268084,
+    "exact_inventory_and_every_sha256": true,
+    "commit": "dff6f07bb7894fa1e01737131c587d3b50b3ab12",
+    "branch": "evidence/r6-t0-p1r25-20261211-new01",
+    "archive_sha256": "f675c79bb10ccc18ebdd4c34eeba09185a09a1001a019d22229d9311113fb153",
+    "fresh_empty_LFS_restore": "PASS",
+    "offline_reports_byte_identical": [
+      "t0",
+      "nemo_preflight",
+      "history"
+    ],
+    "scoped_regressions_rerun": 156,
+    "restore_log_sha256": "dfb3ac5907e1a8a8f84d929ebf95fb6ad838810dbc75da60e298c39a4cce6d99"
+  },
+  "M01": 0,
+  "WORLD_HISTORY_advances": 0,
+  "canonical_mutations": 0
+}

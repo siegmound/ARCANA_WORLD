@@ -1,0 +1,38 @@
+{
+  "status": "BLOCKED_PENDING_REVIEW_AND_PHYSICAL_STORAGE_PROVIDER",
+  "source_commit": "5cf0c3d61b751a102fe9de9c8ffe61a7216946cc",
+  "version": "NEMO Ocean 4.2.0",
+  "seed_configuration": "tests/C1D_ASICS with separately built variable-volume options",
+  "required_build_and_settings": {
+    "exclude_compile_key": "key_linssh",
+    "ln_linssh": false,
+    "ln_TEOS10": true,
+    "ln_EOS80": false,
+    "ln_glo_trd": false,
+    "nn_fsbc": 1,
+    "runoff_salinity_trial": {"ln_rnf": true, "ln_rnf_sal": true},
+    "unrepresented_and_disabled": ["open boundary", "sea ice", "ice shelf", "restoring", "real-world runoff", "assimilation"]
+  },
+  "support": {
+    "wet_owned_T_columns": 1,
+    "active_vertical_levels_minimum": 2,
+    "outer_faces": "closed lateral faces, impermeable bottom, one oriented top face",
+    "horizontal_flux": "zero by construction, verify native face velocities and masks",
+    "vertical_flux": "internal transfers cancel after owned-column aggregation; retain its native time-centred audit",
+    "surface_arms": ["zero forcing", "prescribed pure-water pulse", "prescribed composition-bound solution pulse"],
+    "timing": "First record pre-update Euler state, then post-update and filtered phase, then acquire a matched subsequent update. Retain all phase-labelled snapshots, applied temporal weights and endpoint SSH/thickness consistency."
+  },
+  "required_native_binary64": {
+    "geometry": ["e1t and e2t in m", "e3t at actual before/now/after levels in m", "ssh before/now/after in m", "wet ownership masks"],
+    "state": ["CT in degree Celsius", "composition-bound SA in g/kg", "pressure in Pa with convention", "independent water and dissolved species masses in kg"],
+    "boundary": ["signed water and dissolved species mass increments in kg per face and step", "actual applied freshwater, runoff, ice and advective terms or disabled markers", "input solution density and composition under a common EOS"],
+    "time": ["absolute clock", "dt in s", "native indices and update phase", "time-centred and filter coefficients"]
+  },
+  "admission": {
+    "observe_only_after_authorization": true,
+    "acceptance": "Independently recover M_water and M_solute both before and after each arm, compare signed deltas to independent instrumented source totals per species, verify full volume/face ownership and update time levels. Freeze numeric tolerances from independently propagated input and rounding uncertainty before the first run.",
+    "physical_storage_gap": "No audited native prognostic water mass or species mass in the standard build. TEOS-10 supplies an EOS, while the Boussinesq update converts flux to volume with rho0. A native conserved volume-tracer pass is a separate certificate.",
+    "proposed_resource_ceiling": {"mpi_ranks": 1, "gpu": false, "max_seconds_per_arm": 180, "max_aggregate_PSS_bytes": 2147483648},
+    "ratification": null
+  }
+}

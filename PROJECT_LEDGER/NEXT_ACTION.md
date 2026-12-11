@@ -1,3 +1,11 @@
+# R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
+
+Vincolare le due ratifiche native ai rispettivi casi. Per ASPECT, verificare runtime e parametri e misurare il campo finale del solo manufactured uniforme con datum no al gate 1e-6. Per ExoPlaSim, verificare prima l’equivalenza con i due controlli a fasi abbinate. Per T0, preservare A v1 caldo e B v2 freddo come diagnosi e chiudere autorità termoenergetica e criosferica prima della selezione. NEMO resta in preflight finché esiste una strada per stock fisici indipendenti.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_T0_R25_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r25/receipt.json) · [Ripristino](../experiments/r6_t0_r25/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/dff6f07bb7894fa1e01737131c587d3b50b3ab12)
+
+---
+
 # R24 — Qualificazione discreta e review T0 — 2026-12-11
 
 Sottoporre a review il datum ASPECT no sul solo caso uniforme e l’eventuale preflight. Per ExoPlaSim richiedere autorità distinta per le tracce native a fasi abbinate. Per T0 sottoporre a ratifica profilo termico, partizione dell’acqua, spettro, CO₂ e supporto criosferico.

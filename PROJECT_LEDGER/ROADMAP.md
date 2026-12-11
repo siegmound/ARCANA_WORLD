@@ -1,3 +1,11 @@
+# R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
+
+La chiusura aria–liquido condizionale precede i gate congiunti di ghiaccio, energia e autorità T0. P3 avanza mediante certificati distinti per gli endpoint sulla faccia condivisa. Deep mantiene autorità separata e tre gap sperimentali distinti. Nessun avanzamento WORLD_HISTORY.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_T0_R25_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r25/receipt.json) · [Ripristino](../experiments/r6_t0_r25/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/dff6f07bb7894fa1e01737131c587d3b50b3ab12)
+
+---
+
 # R24 — Qualificazione discreta e review T0 — 2026-12-11
 
 Mantiene il predecessore ASPECT postflight, dipendenze fisiche P3 e autorità Deep. La chiusura del datum liquido è condizionale e non qualifica lo stato accoppiato. WORLD_HISTORY invariata.

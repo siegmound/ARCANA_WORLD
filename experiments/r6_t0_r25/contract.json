@@ -1,0 +1,38 @@
+{
+  "campaign": "R6_T0_P1R25_20261211_NEW01",
+  "scientific_parent": "122bb3f632e8b2b529fc3bfbe80e625fe31aff45",
+  "evidence_parent": "c20f0cdcb3a7ee467344920a7b2f332c14380ea8",
+  "R24_github": {
+    "manifest_sha256": "87f1f3eea03bb9084e4241be30395a0f1bbea0035ef337208abdaf65bab4c1e1",
+    "archive_sha256": "d67c7e0755b6573f1d19b31e95bb6d3ea78d1cebe5b331ad93c899a09f5c27a8",
+    "members": 28
+  },
+  "R24_fair": {
+    "manifest_sha256": "dbac6c01c071f2109a7d718217f2515882b481ba7c19840c31c06ba41ae83175",
+    "archive_sha256": "00b2865fe4ad9f7119061fab57788fa8c731f18b9b4eeb57f1096919ff44682d",
+    "members": 104
+  },
+  "authorial_receipt_sha256": "07b40cab8e4ba0793a0b41c4d6674399604f8b640fde16d400a38f65cf5e7b40",
+  "gsw_wheel_sha256": "a67daf2fe608a8fbcc88b5aef962d1f6afe79a1af2d763e29f6bbfef051b096b",
+  "offline": {
+    "cpu": 20,
+    "timeout_s": 180,
+    "aggregate_pss_bytes": 2147483648,
+    "host_floor_bytes": 8589934592
+  },
+  "t0": {
+    "sigma_top": 1e-05,
+    "floor_K": 200.0,
+    "rh_sigma_exponent": 0.25,
+    "path_B_min_lapse_K_km": 2.0,
+    "relative_closure": 1e-08,
+    "latent_reference_J_kg": 2500000.0,
+    "hypothesis": "At preserved lapse a lower vapor inventory can match unsaturated RH and retain a fixed-owner liquid root. At fixed inventory a stable weaker lapse may support the same RH law. Both are conditional static candidates.",
+    "path_B_v2": {
+      "max_isothermal_base_depth_m": 5000,
+      "rationale": "A hydrostatic statically stable limiting column with a lower near-isothermal layer and inherited lapse above, retaining surface temperature and 200 K floor. Depth is a sensitivity axis, not a climate estimate."
+    }
+  },
+  "native_provider_runs_bound": 0,
+  "canonical_mutations_authorized": false
+}

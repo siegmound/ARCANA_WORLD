@@ -1,0 +1,27 @@
+# R25 native qualification status
+
+The R21 authorial receipt binds the candidate-reference decision for direct R14 and the conditional ASPECT campaign defined by the exact R20 proposal. The R24 ledger specifically leaves review of the new pressure datum and ExoPlaSim instrumentation open. The R25 continuation inherits those authorities and the offline work and reviewed evidence workflow. No applicable additional native run ratification was bound at closure.
+
+## ASPECT 3.2.0-pre
+
+**BLOCKED** for the R25 native run. The scientific discriminator is the finalized solution with the pinned executable's existing `Pressure normalization = no` option, identical manufactured uniform mesh, boundary conditions, equations, solver tolerance and original denominator. R24 already localized the pressure-mode action to Gauss-3 volume integration. The archived original residual is 7.763856e-7 before surface normalization and 3.176522e-6 after it, with the original 1e-6 criterion. Retain the historical surface-normalized **FAIL**.
+
+After ratification, require one live invocation and independent checks of the runtime commit, deal.II 9.6.0 and Trilinos 13.2.0, case/config hashes and allowed parameter difference. Capture both field versions, native and independent complete residual vectors and blocks, affine constraints, pressure scaling, surface pressure statistics, face trace, and applicable R22/R23 assembly and mechanical invariants. Require both field residuals under the unchanged external threshold and explicit parity of their difference with the unchanged discrete operator. A qualifying receipt covers only this manufactured case and records the solver-selected pressure constant as gauge data without absolute-pressure authority.
+
+### Separate quadrature and progression proposal
+
+Freeze a Gauss-5 volume change with Gauss-7 as an independent action check, then repeat the independent matrix, RHS, trace, gauge and nonlinear or linear solve checks on the same uniform case. Establish the full mapped-operator parity under each rule and account for MPI reduction and independently bounded quadrature errors. Advance in order to a small AMR case with explicit owner/constraint traces, rank 1, then 2/4/8 and independent convergence. Each advancement requires its preceding gate and separate applicable authority. No case has been acquired for this proposal.
+
+## ExoPlaSim 3.4.2
+
+**BLOCKED** for the instrumented build and the four matched invocations. Instrumentation equivalence is **UNKNOWN** and earliest divergence is **UNKNOWN**. Preserve historical segmented **FAIL** at 1e-10, scientific annual equivalence unqualified and whole-system budgets **UNBOUNDED**.
+
+Under explicit ratification, use the R24 source map and stage the same checkpoint and namelists, two uninstrumented controls, two matching instrumented invocations and a single isolated build. The uninterrupted control/instrumented arm spans steps 23040 to 23201. The resumed pair consumes the step 23200 checkpoint and ends at 23201. Per invocation use one CPU, no GPU, at most 180 s and 2 GiB aggregate PSS. Trace clock, phase, owner/module, source and binary hashes, shape, dtype, endian, binary64 bytes, RNG and counters. Where a native quantity has a different kind, preserve its original bytes and report the kind explicitly.
+
+Capture the checkpoint writer input and post-read arrays from each actual owner before mutation, followed by initializer outputs, the first pre-tendency inputs, candidate updates, spectral filtering and accumulator handling. Continuous shadow observations must keep its invocation uninterrupted and preserve RNG, output order and cadence. First compare each arm against its own uninstrumented control using exact scientific output and checkpoint equivalence. Stop attribution on inequivalence. After equivalence, compare the earliest genuinely matched phase, taking set differences in lifecycle explicitly into account. Classify as serialization, initialization, scheduling, integration or unresolved based on first writer and recorded inputs.
+
+## Ocean and atmospheric suitability
+
+The R25 NEMO executable preflight validates pinned source and the archived binary64 final PAPA restart schema. Nonlinear VVL can supply prognostic geometry in a different build, and the surface/runoff paths show reference-density conversion. EOS choice and an available salt tendency do not establish independently evolved component masses. See the [run proposal](nemo_run_proposal.json) for the minimum one-column reference geometry, controlled inputs and fields. [Official NEMO 4.2 configuration documentation](https://user-guide-4-2-sites-ca96891ae836fc8a9ff058c84b8c89e58dd45239bb.nemo-ocean.io/cfgs.html)
+
+ExoPlaSim can represent midlevel air temperature and specific humidity, with sigma coordinates and surface pressure. The R20 qualified archive contains `lev`, `levp`, `ps`, `tas` and `prw`, but lacks `ta` and `hus`. Its external T21 transient also lacks the selected T0 forcing, masks and initialization authority. It offers a future diagnostic source once vertical fields and parent support are bound. The R25 static paths therefore reuse the inherited R24 moist ideal-gas hydrostatic and saturation calculation, with an explicit altered temperature profile in B. GSW 3.6.23 supplies the qualified liquid properties within the inherited pressure, salinity and depth envelope. [ExoPlaSim 3.4.2 output definitions](https://exoplasim.readthedocs.io/en/latest/postprocessor.html) · [TEOS-10 authority](https://www.teos-10.org/)

@@ -1,3 +1,11 @@
+# R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
+
+I 77 file FAIR e i 14 file dell’estratto GitHub sono verificati per inventario e SHA256. L’estratto è ripristinato da clone fresco Git LFS. Manifest FAIR `166b8b2d9bba27d706e4d92d84c0ad487fb02d1d4b878ff4a78caeb201c0d967`, GitHub `d8161b48d1f76937d3e8f5348b1d85285165bf41bb7b818f33bf43896b04ebad`.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_T0_R25_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r25/receipt.json) · [Ripristino](../experiments/r6_t0_r25/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/dff6f07bb7894fa1e01737131c587d3b50b3ab12)
+
+---
+
 # R24 — Qualificazione discreta e review T0 — 2026-12-11
 
 R24 conserva 104 file FAIR e 28 file nel bundle GitHub verificato da clone LFS fresco. I cinque report offline coincidono byte per byte e 156 test passano.
