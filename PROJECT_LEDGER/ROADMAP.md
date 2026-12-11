@@ -1,3 +1,11 @@
+# R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
+
+Il coupon ASPECT Gauss‑5/Gauss‑7 precede il confronto di risoluzione e di decomposizione. Il PASS NEMO Contract A qualifica volume e tracciante su una colonna chiusa. Il riferimento idrico comune prepara i gate di energia totale e criosfera. Gli endpoint fisici P3 e l’autorità Deep restano separati. WORLD_HISTORY resta alla stessa epoca.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_CORRECTION_T0_R27_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r27/receipt.json) · [Ripristino](../experiments/r6_t0_r27/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3a0b8bc79579c26d72d8f56d039cdc6ea1834674)
+
+---
+
 # R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
 
 Il coupon ASPECT uniforme con datum no fornisce un certificato manufactured. ExoPlaSim ora dispone di un discriminatore d’inizializzazione su supporto T21/L10 esterno. La chiusura T0 richiede energia e criosfera oltre ai 18 bilanci numerici aria–liquido. P3 attende due endpoint fisici indipendenti e Deep mantiene autorità separata.

@@ -1,3 +1,11 @@
+# R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
+
+R27 registra una qualifica ASPECT, sei invocazioni ExoPlaSim, uno smoke ABI e tre casi NEMO. L’archivio conserva anche il primo avvio NEMO interrotto in inizializzazione e i tentativi di build e audit recuperati. Ripristinate sei storie sperimentali e rieseguite 156 regressioni. Il ripristino GitHub LFS da cache vuota verifica l’inventario e tutti gli SHA.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_CORRECTION_T0_R27_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r27/receipt.json) · [Ripristino](../experiments/r6_t0_r27/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3a0b8bc79579c26d72d8f56d039cdc6ea1834674)
+
+---
+
 # R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
 
 R26 lega la ratifica autoriale corrente, esegue un caso ASPECT e quattro ExoPlaSim e registra la sostituzione di spm durante surfini. Qualifica il sottodominio GSW, chiude le sei radici liquide A fredde, inventaria le energie e recupera i binari NEMO/XIOS R21. Conserva setup e tentativi falliti, tutti gli invarianti e i precedenti FAIL. Zero stato canonico o avanzamento WORLD_HISTORY.

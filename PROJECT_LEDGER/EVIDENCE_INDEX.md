@@ -1,3 +1,11 @@
+# R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
+
+FAIR con 715 membri e GitHub LFS con 14 membri. Manifest FAIR `231fe632aeb0a81ce763ed92e9de10ad7201e33d6537222b326e99d837b78489`, manifest GitHub `4a14d5dd86d66e14255c5691b6eeec0e8ca7e0efa3f24724433447cf19e031a3`. Dieci report sono identici tra gli archivi. Il replay FAIR riproduce byte per byte i tre report ASPECT, ExoPlaSim e NEMO.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_CORRECTION_T0_R27_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r27/receipt.json) · [Ripristino](../experiments/r6_t0_r27/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3a0b8bc79579c26d72d8f56d039cdc6ea1834674)
+
+---
+
 # R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
 
 Nuova custodia FAIR di 387 file e GitHub LFS di 17 file. Manifest FAIR `17635f002e2a811ae3e43b2c685c4fe15141c2a7813ad5e4d21c5483e05000de`, GitHub `8e72ab6c555914d1e0e12e7f416f305194fb68edcc3d350d914d2e1770bbbc5a`.

@@ -1,3 +1,11 @@
+# R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
+
+Sottoporre a ratifica i contratti ASPECT per raffinamento uniforme, AMR e MPI 1/2/4/8. Per ExoPlaSim isolare ingressi e tendenze diabatiche su fasi abbinate. Per NEMO Contract B e P3 vincolare bilanci fisici indipendenti. Completare il supporto criosferico e il bilancio di energia totale prima della selezione T0. Per Deep mancano i join di fase e calorici indicati nella chiusura.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_CORRECTION_T0_R27_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r27/receipt.json) · [Ripristino](../experiments/r6_t0_r27/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3a0b8bc79579c26d72d8f56d039cdc6ea1834674)
+
+---
+
 # R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
 
 Sottoporre a review il discriminatore ASPECT Gauss-5/Gauss-7 prima di AMR/MPI. Per ExoPlaSim, definire un eventuale contratto distinto che valuti la sostituzione di spm nel lifecycle di inizializzazione, senza riparare il restart storico. Per T0, il prossimo gate richiede autorità sul riferimento energetico di fase, il supporto freddo e il carico criosferico. Tenere separati i futuri contratti NEMO per volume/tracciante e masse di componenti.

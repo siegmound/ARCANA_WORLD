@@ -1,3 +1,11 @@
+# R27 — Correzione provider, conservazione nativa ed energia T0 — 2026-12-11
+
+ASPECT Gauss‑5/Gauss‑7 passa nel benchmark manufactured uniforme. ExoPlaSim conserva spm con parità strumentale, mentre il restart segmentato resta FAIL dopo il primo aggiornamento diabatico. NEMO Contract A PASS sui tre casi per volume e tracciante. Il riferimento idrico di fase supporta 18 inventari condizionali. P3, massa fisica, energia totale e selezione T0 restano bloccati. CANON_R_G_SCOPE PASS e T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_CORRECTION_T0_R27_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r27/receipt.json) · [Ripristino](../experiments/r6_t0_r27/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3a0b8bc79579c26d72d8f56d039cdc6ea1834674)
+
+---
+
 # R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
 
 ASPECT manufactured uniforme PASS con datum no al gate originale. La parità d’instrumentazione ExoPlaSim passa, con la prima divergenza comparabile in spm dopo surfini. Il FAIL del restart segmentato resta. Il sottointervallo GSW qualificato consente sei chiusure liquide condizionali A fredde. Ghiaccio, energia congiunta e T0 canonico restano aperti. Identità native NEMO/XIOS R21 recuperate. CANON_R_G_SCOPE PASS e T0-R-D CLOSED_1_OF_8.
