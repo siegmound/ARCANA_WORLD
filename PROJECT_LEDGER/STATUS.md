@@ -1,3 +1,11 @@
+# R24 — Qualificazione discreta e review T0 — 2026-12-11
+
+R24 pubblicato e ripristinato. La quadratura di volume ASPECT Gauss-3 spiega il difetto, con FAIL post-datum preservato. I dodici profili atmosferici falliscono il limite condizionale di vapore, mentre i dodici datum liquidi chiudono i soli stock richiesti. T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_DISCRETE_PROVIDER_T0_R24_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r24/receipt.json) · [Ripristino](../experiments/r6_t0_r24/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c20f0cdcb3a7ee467344920a7b2f332c14380ea8)
+
+---
+
 # R23 — Pubblicazione GitHub verificata — 2026-12-11
 
 R23 è pubblicato su GitHub LFS. Il ripristino indipendente ha verificato 52 file, con 155 test passati. Il gate ASPECT post-datum resta FAIL, il PASS SP resta circoscritto al PAPA ricostruito e T0-R-D è CLOSED_1_OF_8.

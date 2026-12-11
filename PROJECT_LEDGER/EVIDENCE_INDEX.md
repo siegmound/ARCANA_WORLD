@@ -1,3 +1,11 @@
+# R24 — Qualificazione discreta e review T0 — 2026-12-11
+
+R24 conserva 104 file FAIR e 28 file nel bundle GitHub verificato da clone LFS fresco. I cinque report offline coincidono byte per byte e 156 test passano.
+
+[Chiusura](../docs/arcana/R6_DISCRETE_PROVIDER_T0_R24_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r24/receipt.json) · [Ripristino](../experiments/r6_t0_r24/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c20f0cdcb3a7ee467344920a7b2f332c14380ea8)
+
+---
+
 # R23 — Pubblicazione GitHub verificata — 2026-12-11
 
 Estratto pubblico R23 su GitHub LFS, commit 3725746cec00eb9b98bbb57dd814f21bc2bf54b3. Manifest SHA256 c9de5b343a2b6a16bf566490e3e6f13662f1bfc7362035cbfd0fdf97b3109277. Archivio SHA256 7f99938d47d6d583a6777d4ad8e75b1f588c54aa4ceb0c758d4ab8b789893093. Custodia FAIR separata.

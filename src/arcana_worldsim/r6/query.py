@@ -585,10 +585,13 @@ def _compare_values(value_a: Any, value_b: Any) -> tuple[str | None, Any, bool |
     return None, None, None, "VALUE_TYPES_DIFFER_OR_ARE_UNSUPPORTED"
 
 
+_MISSING_VALUE = object()
+
+
 def _value_at(value: Any, path: str) -> Any:
     current = value
     for key in path.split("."):
         if not isinstance(current, Mapping) or key not in current:
-            return None
+            return _MISSING_VALUE
         current = current[key]
     return current

@@ -1,0 +1,161 @@
+{
+  "campaign": "R6_T0_P1R24_20261211_NEW01",
+  "date_Europe_Rome": "2026-12-11",
+  "scientific_baseline": "dedcb8d36760fc4db93a6c283d39a78c4dbeda83",
+  "verified_baseline": {
+    "r23_github": {
+      "commit": "3725746cec00eb9b98bbb57dd814f21bc2bf54b3",
+      "manifest_sha256": "c9de5b343a2b6a16bf566490e3e6f13662f1bfc7362035cbfd0fdf97b3109277",
+      "archive_sha256": "7f99938d47d6d583a6777d4ad8e75b1f588c54aa4ceb0c758d4ab8b789893093",
+      "files_verified": 52
+    },
+    "r23_fair": {
+      "commit": "4582160f47aceed5655dc293eccb76f68f34ecb8",
+      "manifest_sha256": "9a75572aabd56ba56aed206f71d972c7509a3ab683cce4c9f93c4aab7da3ac69",
+      "archive_sha256": "c748e0a913b70ddb275ae8b9324f997a53ff6f7cd292c351b3f9517b176cd72d",
+      "files_verified": 162
+    }
+  },
+  "verified_parents": {
+    "20": {
+      "commit": "e9a0a0aad16e84f6f45d84525b53f5735dce7e4d",
+      "manifest_sha256": "fb45e4d0e041d61400c04e596d628eac7999e8a3b13b56de491d3c8d4fb8b3a2",
+      "archive_sha256": "5c7a930fa2fa16a874909cbe93ced787c85f7109ef2f3afeee63a395e0d87b84",
+      "files": 163
+    },
+    "21": {
+      "commit": "6558e8cdf9ee7ef264b720b4d631487fe7ed2956",
+      "manifest_sha256": "839eb515271145be5f61bee335bc23291ab78903ca36905062455d813a07d64a",
+      "archive_sha256": "6e1fd57c7dcca5c5d097fed109dfbf708aeb56b00b3f66cb0db0965b7a3fa7ee",
+      "files": 430
+    },
+    "22": {
+      "commit": "229ebe47c2e76ed4c6274bdaa50d7833eb6e838d",
+      "manifest_sha256": "f4d656d1b029e5af52de53646c1744adc9e574e8a92e17786078a43f33a5c24b",
+      "archive_sha256": "c42f92f397988d6ad5678a37fce2c17249cb21b3454dfe327d1e4c1eecc03608",
+      "files": 261
+    }
+  },
+  "fair_evidence": {
+    "root": "R6_T0_P1R24_20261211_NEW01",
+    "manifest_sha256": "dbac6c01c071f2109a7d718217f2515882b481ba7c19840c31c06ba41ae83175",
+    "files": 104,
+    "bytes": 517398,
+    "exact_inventory_and_every_sha256": true,
+    "archive": "r24-fair.tar.zst",
+    "archive_sha256": "00b2865fe4ad9f7119061fab57788fa8c731f18b9b4eeb57f1096919ff44682d",
+    "verified_by_independent_extraction": true,
+    "custody": "FAIR"
+  },
+  "github_publication": {
+    "root": "R6_T0_P1R24_20261211_NEW01",
+    "manifest_sha256": "87f1f3eea03bb9084e4241be30395a0f1bbea0035ef337208abdaf65bab4c1e1",
+    "files": 28,
+    "bytes": 198342,
+    "exact_inventory_and_every_sha256": true,
+    "archive": "r24.tar.zst",
+    "archive_sha256": "d67c7e0755b6573f1d19b31e95bb6d3ea78d1cebe5b331ad93c899a09f5c27a8",
+    "commit": "c20f0cdcb3a7ee467344920a7b2f332c14380ea8",
+    "repository": "siegmound/ARCANA_WORLD",
+    "branch": "evidence/r6-t0-p1r24-20261211-new01",
+    "fresh_github_lfs": true,
+    "restore_log_sha256": "d7c5ff550d4ecd0e63d5d431471437599b26a9d47b34e7545196ecba6141b2ca",
+    "reports_byte_identical": [
+      "ASPECT pressure mode",
+      "ExoPlaSim lifecycle",
+      "NEMO semantics",
+      "T0 capacity/datum",
+      "exchange and history preflight"
+    ],
+    "screening": "Allowlisted text only; excludes raw diagnostics, private runtimes, binaries, upstream implementations and workstation telemetry."
+  },
+  "ASPECT": "MAPPED_GAUSS3_VOLUME_UNDERINTEGRATION_CONFIRMED; UNIFORM_POST_DATUM_FAIL; CANDIDATE_DATUM_UNQUALIFIED",
+  "ExoPlaSim": "SERIALIZED_STAGING_IDENTICAL; MATCHED_IN_MEMORY_PHASES_BLOCKED; HISTORICAL_SEGMENTED_FAIL; ANNUAL_EQUIVALENCE_UNQUALIFIED; BUDGETS_UNBOUNDED",
+  "NEMO": "PASS_RECONSTRUCTED_SP_ONLY_R23; HISTORICAL_R21_R22_FAIL; PHYSICAL_SALT_MASS_UNQUALIFIED",
+  "T0": {
+    "conditional_atmosphere_capacity_fail": 12,
+    "conditional_liquid_stock_datum_pass": 12,
+    "ice_support": "UNKNOWN",
+    "factorial_input_descriptors": 48,
+    "selected": null,
+    "R14": "RATIFIED_CANDIDATE_REFERENCE",
+    "T0_R_D": "CLOSED_1_OF_8"
+  },
+  "P3": {
+    "R22_manufactured_preflight": "PASS",
+    "negative_cases_rejected": 6,
+    "physical_benchmark": "BLOCKED"
+  },
+  "history": "EXACT_VALUE_SEARCH_PRESERVES_EXPLICIT_NULL; EXPERIMENTAL_RAW_AND_DERIVED_LINEAGE_VERIFIED",
+  "regression_tests_passed": 156,
+  "regression_log_sha256": "382146908244a593863effa3d1b45744b342b0605d77c8554fd778358c6ad64d",
+  "offline_receipts": {
+    "aspect_offline": {
+      "exit_code": 0,
+      "wall_s": 1.1749700494110584,
+      "peak_aggregate_pss_observed_bytes": 186200064,
+      "remaining": []
+    },
+    "exo_lifecycle": {
+      "exit_code": 0,
+      "wall_s": 0.33722731471061707,
+      "peak_aggregate_pss_observed_bytes": 36136960,
+      "remaining": []
+    },
+    "history_offline": {
+      "exit_code": 1,
+      "wall_s": 0.20225369557738304,
+      "peak_aggregate_pss_observed_bytes": 8774656,
+      "remaining": []
+    },
+    "history_offline_retry": {
+      "exit_code": 0,
+      "wall_s": 0.4614645652472973,
+      "peak_aggregate_pss_observed_bytes": 19892224,
+      "remaining": []
+    },
+    "nemo_semantics": {
+      "exit_code": 0,
+      "wall_s": 0.33433734253048897,
+      "peak_aggregate_pss_observed_bytes": 42054656,
+      "remaining": []
+    },
+    "regression": {
+      "exit_code": 2,
+      "wall_s": 1.2979341968894005,
+      "peak_aggregate_pss_observed_bytes": 96626688,
+      "remaining": []
+    },
+    "regression_retry": {
+      "exit_code": 0,
+      "wall_s": 18.37026299163699,
+      "peak_aggregate_pss_observed_bytes": 112304128,
+      "remaining": []
+    },
+    "t0_capacity_bound": {
+      "exit_code": 0,
+      "wall_s": 2.5796206071972847,
+      "peak_aggregate_pss_observed_bytes": 82942976,
+      "remaining": []
+    },
+    "t0_offline": {
+      "exit_code": 1,
+      "wall_s": 0.46718383952975273,
+      "peak_aggregate_pss_observed_bytes": 78472192,
+      "remaining": []
+    },
+    "t0_offline_retry": {
+      "exit_code": 0,
+      "wall_s": 2.5746668465435505,
+      "peak_aggregate_pss_observed_bytes": 82793472,
+      "remaining": []
+    }
+  },
+  "new_native_runs": 0,
+  "physical_runs": 0,
+  "canonical_mutations": 0,
+  "WORLD_HISTORY_advances": 0,
+  "explicit_new_authorial_ratifications": 0,
+  "CANON_R_G_SCOPE": "PASS",
+  "M01": 0
+}

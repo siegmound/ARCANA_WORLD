@@ -107,3 +107,22 @@ def test_query_surface_and_non_scientific_planning(tmp_path):
     assert RECORD_RETENTION["canonical_state"] is RetentionClass.RETAIN_ALWAYS
     assert all(engine.scientific_authority == "ARCANA" for engine in ENGINE_ROLE_REGISTRY)
     assert cone.to_dict()["scientific_execution"] is False
+
+
+def test_exact_search_distinguishes_explicit_null_from_missing_support(tmp_path):
+    store = HistoryStore(tmp_path / "history")
+    known_null = DomainStateEnvelope.create(
+        history_id=HISTORY, branch_id=BRANCH, domain="fixture-metadata",
+        time_support=TimeSupport("t0", "fixture-clock"),
+        spatial_support=SpatialSupport("grid", ("cell-a",), "native"),
+        support_class=SupportClass.FIXTURE_ONLY, authority_class=AuthorityClass.FIXTURE_ONLY,
+        value={"metadata": {"explicit_null": None}})
+    unknown = DomainStateEnvelope.create(
+        history_id=HISTORY, branch_id=BRANCH, domain="fixture-metadata",
+        time_support=TimeSupport("t0", "fixture-clock"),
+        spatial_support=SpatialSupport("grid", ("cell-b",), "native"),
+        support_class=SupportClass.UNKNOWN, authority_class=AuthorityClass.NONE)
+    store.append_transaction((state(), known_null, unknown))
+    query = HistoryQueryService(store)
+    assert query.search(history_id=HISTORY, equals={"metadata.explicit_null": None}) == (known_null,)
+    assert query.search(history_id=HISTORY, equals={"metadata.absent": None}) == ()

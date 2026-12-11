@@ -1,0 +1,39 @@
+# R24 consumer admission and historical engine readiness
+
+## P3 benchmark preflight
+
+The executable preflight reuses the authenticated R22 manufactured exchange, with its one 25 m² wet face, half-open 0–60 s interval, four signed flux integrals, checkpoint and invalidation event. It registers a proposed preflight product through ProviderRegistry and validates a RunSpec with ExperimentalProviderRun's exact parent validator. The two DomainStateEnvelope identities are recovered from HistoryStore. Their endpoint payload hashes are matched to the original raw bytes. The accepted fixture has zero signed sums for heat, water and both impulse components. Tests reject a changed face, clock, authority, repeated transfer, duplicate posting and reversed endpoint identities. The analytical result was appended only in a scratch copy of the archived HistoryStore. No adapters were launched.
+
+For a future external benchmark choose one independent versioned mesh under a common authority and a shared face ID and orientation. Include overlap weights and their conservation, explicit wet/dry/ice masks, native clocks plus half-open absolute matched interval, integration phase, boundary policies and full provenance of the endpoint values. Register each provider/product/version, artifacts and support through the same contracts; bind a recovered immutable endpoint state and appropriate authority/units to each side. Include exactly one application of the content-derived transfer ID per side in a versioned consumer checkpoint. An atomic transfer workflow must validate read-view freshness, prior postings and both endpoint receipt identities before committing. A duplicate conflicts even when numeric values happen to agree.
+
+Both endpoints need independent changes in reservoir storage and independent external forcings. Integrate opposite signed heat, freshwater, physical solutes, oriented momentum and mechanical work over the common window. Declare reference datum, advective enthalpy, species and phase ownership, and support for displaced water, ice and runoff. Account for momentum and work separately from heat. The R22 record carries no physical salt or work closure, so the benchmark remains BLOCKED until providers and endpoint/forcing ledgers satisfy the physical prerequisites. The R20 aquaplanet and R21 PAPA column are independent scope objects with incompatible supports.
+
+## History capability reconciliation
+
+| Capability | Existing implementation and R24 disposition |
+| --- | --- |
+| Identity and support | DomainStateId hashes the envelope with support, authority, value, provenance and parent fields. DomainStateEnvelope keeps explicit coordinate system and INSTANT/INTERVAL/SNAPSHOT semantics. SpatialSupport distinguishes represented cells from grid, region, global or none. |
+| Historical retrieval | HistoryQueryService.state_at, support_at and history_result filter exact slots and represented support. Unrepresented membership, time interpolation and arbitrary polygon/time-range inference remain outside those exact APIs. |
+| Multi-domain and resources | history_result accepts all domains or an exact domain. Planning has a resources dependency role and geological research can query scoped stock support. There is no admitted continuous resource-history dataset. Nonexistent records must remain missing or UNKNOWN at the applicable scope. |
+| RAW-FIRST and provenance | ProviderRegistry and ExperimentalProviderRun bind versions, inputs, units and parents. ProvenanceRecord carries raw and interpreted hashes. Raw endpoint output bytes keep their archived hash and interval. The scratch-derived signed balance has a distinct state ID, end snapshot and lineage to both inputs. |
+| Causality and invalidation | HistoryQueryService.lineage and why traverse recorded states, provenance, events, checkpoints and recipes. EventImpactAssessment supports scoped adjudication. R24 binds the existing invalidation event and validity end to the derived analysis. General automatic invalidation and recomputation across arbitrary providers need admitted dependency semantics and cannot be inferred from this fixture. |
+| Resolution and refinement | available_resolution reports stored resolutions. refinement_candidates discovers recorded anchors/branches. CheckpointEnvelope and refinement transactions claim explicit identity/lineage and immutable branches. B0-H exercises replay/refinement and recovery, while R22 has no eligible refinement anchor. |
+| Authority and absence | TemporalAuthorityRegistry distinguishes anchor, snapshot, checkpoint, event and consumer records. Existing query paths preserve UNKNOWN, OUTSIDE_SCOPE and NOT_APPLICABLE. R24 fixes exact value search so an absent nested field and an UNKNOWN state's absent payload cannot match an explicitly stored null. |
+
+The focused search regression checks the explicit-null and missing cases together. R24 reuses the B0-B through B0-H suites and the R22 fixture. No framework or production history was added.
+
+## Provider and consumer disposition
+
+| Consumer | Admitted R24 use | Missing for new admission |
+| --- | --- | --- |
+| Stokes/mechanics | Offline operator/trace corroboration on the single uniform R23 synthetic case | Postprocessed 1e-6 failure, approved datum and qualification or separately reviewed quadrature. Physical constitutive/absolute-pressure semantics remain open. |
+| Atmospheric continuation | Archived matched-boundary lifecycle and exact staged-file custody | Equivalent trace instrumentation, matched phase evidence, applicable authorization; continuous/segmented FAIL, annual scientific parity open. |
+| Ocean physical salt | Reference-scale semantics and scoped static conditional T0 liquid inversion | Composition and prognostic water/solute storage with real fluxes on admitted support; missing native initial binary64; cryosphere load and coupled T0 state unbound. |
+| Surface exchanges | Read-only R22 manufactured postings, checkpoint and invalidation readback | Common physical support, independently closed endpoint budgets and distinct coupling authorization. |
+| Stellar/climatic inputs | Conditional static columns, pressure/stock descriptors, controlled factorial proposal | Authorial stellar, atmosphere, water/ice/carbon decisions plus material and provider admission. |
+| Geological geometry and stocks | Sealed R11 geometry and R12/R14 candidate stock provenance in their existing scope | Real phase/source partition, transfer authority and admissible combined volume/enthalpy/geometry. |
+| Dry-solid local properties | BurnMan 2.1 SLB2011 retained R13 reduced Mg–Fe–Si–Al–Ca–Na–O dry stencil, including the 40 GPa, 1885 K nominal center | Independently matched full composition, physical error and continuity or phase transitions across the requested P–T–X; thermal consumers need compatible enthalpy and heat-capacity reference, gravity and mechanics need absolute density. |
+| Hydrous mantle melting | Prior MAGEMin ig and Perple_X phase inventory screening | Matching water, oxygen/redox and product/charge crosswalk for the existing KLB-1 3–6 GPa/13 GPa anchors. Available Perple_X hydrous calibration addresses low-pressure metabasite; its peridotitic JH liquid is dry. Multiphase density, latent heat, partition/transport and melt viscosity remain UNBOUNDED. |
+| Core and Deep | Separate Deep canon. Pure endmember comparison and historical negative results retained. | Common solid/liquid Gibbs reference for governed Fe–Ni–light-element multicomponent composition around 135 GPa, including phase partition, rho, compressibility, expansivity, Cp, enthalpy and transport; existing Fe–C comparator does not establish that authority. Effective core remains inactive. |
+
+No Song, Chen, Wei or K14-Zhai probe was reopened. No M01, physical restart or canonical allocation. The detailed prior Deep property limits remain in the R20 and R23 admission records.

@@ -1,3 +1,11 @@
+# R24 — Qualificazione discreta e review T0 — 2026-12-11
+
+R24 conclude decomposizione ASPECT, audit di semantica SP ed ExoPlaSim, diagnostica fisica statica T0 e preflight P3 sul checkpoint R22. Ricerca esatta distingue null esplicito da assenza. Nessuna nuova esecuzione nativa o ratifica.
+
+[Chiusura](../docs/arcana/R6_DISCRETE_PROVIDER_T0_R24_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r24/receipt.json) · [Ripristino](../experiments/r6_t0_r24/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c20f0cdcb3a7ee467344920a7b2f332c14380ea8)
+
+---
+
 # R23 — Pubblicazione GitHub verificata — 2026-12-11
 
 Pubblicato l’estratto scientifico autorizzato. Clone GitHub LFS e inventario esatto verificati. Rapporto R23 ASPECT, NEMO e T0 ricostruito byte per byte, 155 test passati. Nessun nuovo run fisico, nessuna variazione dei verdetti o di WORLD_HISTORY.

@@ -1,3 +1,11 @@
+# R24 — Qualificazione discreta e review T0 — 2026-12-11
+
+Mantiene il predecessore ASPECT postflight, dipendenze fisiche P3 e autorità Deep. La chiusura del datum liquido è condizionale e non qualifica lo stato accoppiato. WORLD_HISTORY invariata.
+
+[Chiusura](../docs/arcana/R6_DISCRETE_PROVIDER_T0_R24_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r24/receipt.json) · [Ripristino](../experiments/r6_t0_r24/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c20f0cdcb3a7ee467344920a7b2f332c14380ea8)
+
+---
+
 # R23 — Diagnostica provider e review T0 — 2026-12-10
 
 Il gate uniforme postflight ASPECT resta bloccante. Diagnostica P3 per consumer con autorità e conservazione proprie. La qualifica NEMO SP non ammette l’oceano fisico. Il prossimo benchmark esterno deve condividere supporto, clock e ledger indipendenti.

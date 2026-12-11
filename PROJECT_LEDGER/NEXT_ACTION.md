@@ -1,3 +1,11 @@
+# R24 — Qualificazione discreta e review T0 — 2026-12-11
+
+Sottoporre a review il datum ASPECT no sul solo caso uniforme e l’eventuale preflight. Per ExoPlaSim richiedere autorità distinta per le tracce native a fasi abbinate. Per T0 sottoporre a ratifica profilo termico, partizione dell’acqua, spettro, CO₂ e supporto criosferico.
+
+[Chiusura](../docs/arcana/R6_DISCRETE_PROVIDER_T0_R24_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r24/receipt.json) · [Ripristino](../experiments/r6_t0_r24/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c20f0cdcb3a7ee467344920a7b2f332c14380ea8)
+
+---
+
 # R23 — Pubblicazione GitHub verificata — 2026-12-11
 
 Identificare l’azione discreta del modo di pressione con quadratura volume/bordo e proporre un datum compatibile con il gate ASPECT. Confrontare read/init e integrazione ExoPlaSim a clock e lifecycle abbinati. Sottoporre a ratifica le scelte T0. La pubblicazione non autorizza integrazioni o promozioni.

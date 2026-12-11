@@ -1,0 +1,31 @@
+{
+  "campaign": "R6_T0_P1R24_20261211_NEW01",
+  "repository": "siegmound/ARCANA_WORLD",
+  "scientific_branch": "r6/g36r2-fair-repair-20261127",
+  "scientific_head": "dedcb8d36760fc4db93a6c283d39a78c4dbeda83",
+  "r23_github": {
+    "commit": "3725746cec00eb9b98bbb57dd814f21bc2bf54b3",
+    "manifest_sha256": "c9de5b343a2b6a16bf566490e3e6f13662f1bfc7362035cbfd0fdf97b3109277",
+    "archive_sha256": "7f99938d47d6d583a6777d4ad8e75b1f588c54aa4ceb0c758d4ab8b789893093"
+  },
+  "r23_fair": {
+    "commit": "4582160f47aceed5655dc293eccb76f68f34ecb8",
+    "manifest_sha256": "9a75572aabd56ba56aed206f71d972c7509a3ab683cce4c9f93c4aab7da3ac69",
+    "archive_sha256": "c748e0a913b70ddb275ae8b9324f997a53ff6f7cd292c351b3f9517b176cd72d"
+  },
+  "providers": {
+    "ASPECT": ["3.2.0-pre", "30eb77ee5da186137d436dbad35c6cb3cab64b69", "deal.II 9.6.0", "Trilinos 13.2.0"],
+    "ExoPlaSim": ["3.4.2", "45041e4d6cff09644e3cbce38fca21889fbd1bea0677e6e228384163e79a607a"],
+    "NEMO": ["4.2.0", "5cf0c3d61b751a102fe9de9c8ffe61a7216946cc", "7b996eb44a015d36b98079d318bb75c1e0e61e750001aa95887a3605670f0cea"],
+    "XIOS": ["2", "1ccca372030752a0be38a09e9358085e9473b867"],
+    "GSW": ["3.6.23", "a67daf2fe608a8fbcc88b5aef962d1f6afe79a1af2d763e29f6bbfef051b096b"]
+  },
+  "offline": {"wall_s": 180, "aggregate_pss_bytes": 2147483648, "host_floor_bytes": 8589934592},
+  "cpus": {"aspect": 14, "t0": 20, "history": 21},
+  "aspect": {"external_gate": 1e-6, "decomposition_tolerance_over_volume_rhs": 1e-12, "mode_vectors": [3, 5, 7], "hypothesis": "Mapped volume quadrature defect is localized by comparing independent archived volume and oriented face actions on the homogeneous constrained test space."},
+  "t0": {"closure_relative": 1e-8, "atmospheric_top_sigma": 1e-5, "tropopause_floor_K": 200.0, "humidity_shape_strength_limit": 30, "ice_density_kg_m3_sensitivity": 917, "water_fusion_J_kg_sensitivity": 333550, "hypothesis": "The original candidate atmosphere and liquid-stock datum can be tested independently for feasibility on explicit static conditional supports."},
+  "preflight": {"scope": "Read-only binding and rejection checks over the sealed R22 manufactured ledger", "native_coupling": false},
+  "exoplasim_segmented_gate": 1e-10,
+  "native_provider_runs_authorized": 0,
+  "canonical_mutations_authorized": 0
+}
