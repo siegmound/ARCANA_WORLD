@@ -1,3 +1,11 @@
+# R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
+
+Il coupon ASPECT uniforme con datum no fornisce un certificato manufactured. ExoPlaSim ora dispone di un discriminatore d’inizializzazione su supporto T21/L10 esterno. La chiusura T0 richiede energia e criosfera oltre ai 18 bilanci numerici aria–liquido. P3 attende due endpoint fisici indipendenti e Deep mantiene autorità separata.
+
+[Chiusura](../docs/arcana/R6_NATIVE_DISCRIMINATORS_T0_R26_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r26/receipt.json) · [Ripristino](../experiments/r6_t0_r26/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/e8fe7dfd8ea2ec8a9710d2ae88c761868218f6bd)
+
+---
+
 # R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
 
 La chiusura aria–liquido condizionale precede i gate congiunti di ghiaccio, energia e autorità T0. P3 avanza mediante certificati distinti per gli endpoint sulla faccia condivisa. Deep mantiene autorità separata e tre gap sperimentali distinti. Nessun avanzamento WORLD_HISTORY.

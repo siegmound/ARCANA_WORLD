@@ -1,3 +1,11 @@
+# R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
+
+ASPECT manufactured uniforme PASS con datum no al gate originale. La parità d’instrumentazione ExoPlaSim passa, con la prima divergenza comparabile in spm dopo surfini. Il FAIL del restart segmentato resta. Il sottointervallo GSW qualificato consente sei chiusure liquide condizionali A fredde. Ghiaccio, energia congiunta e T0 canonico restano aperti. Identità native NEMO/XIOS R21 recuperate. CANON_R_G_SCOPE PASS e T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_NATIVE_DISCRIMINATORS_T0_R26_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r26/receipt.json) · [Ripristino](../experiments/r6_t0_r26/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/e8fe7dfd8ea2ec8a9710d2ae88c761868218f6bd)
+
+---
+
 # R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
 
 R25 completa la parte offline. Dodici accoppiamenti condizionali aria/liquido chiudono numericamente nei candidati A v1 caldi e B v2 freddi. Ghiaccio, energia e autorità T0 restano aperti. Run ASPECT ed ExoPlaSim bloccati per ratifica specifica. NEMO verificato al preflight, con massa fisica di acqua e soluti ancora bloccata. CANON_R_G_SCOPE PASS e T0-R-D CLOSED_1_OF_8.

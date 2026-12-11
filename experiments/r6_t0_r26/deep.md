@@ -1,0 +1,11 @@
+# R26 Deep property-specific screening
+
+The existing BurnMan, MAGEMin and Perple_X evidence remains the bounded starting point. The following comparisons use published property descriptions. No specialist install, dataset import or equilibrium run was used.
+
+| Consumer and target | Property evidence reviewed | Result |
+| --- | --- | --- |
+| Dry-solid mantle at the first composition join around 40 GPa and 1885 K | High-temperature in-situ XRD for Mg₀.₈₁Fe₀.₁₉O covers 1600–1900 K and pressures through 116 GPa, and directly constrains phase-level P–V and its thermal derivatives. It offers an independent ferropericlase check near the R13 center. The exact R13 phase composition, iron/spin state and mixture weights must be matched before it can adjudicate assemblage density and elasticity. | PARTIAL phase-level match; full-composition certificate BLOCKED. |
+| Hydrous mantle, one KLB-1 condition in the 3–6 GPa overlap | The recent 3–9 GPa work directly addresses H₂O-undersaturated KLB-1 at 0.1–0.5 wt% H₂O. Before a comparison, bind one exact run's P–T–X, modal phase fractions, measured phase water, Fe redox and enthalpy on a common reference. The published support establishes composition/pressure relevance and does not bind that complete property join. | PARTIAL material match; caloric and redox join BLOCKED. |
+| Liquid core, coexisting Fe–Ni–light-element point | Static Fe₀.₈Ni₀.₁Si₀.₁ data have explicit phase-onset sensitivity up to 157 GPa and 3500 K. Existing Fe–Si–C partition evidence supplies a different chemical system. Neither delivers the common-reference Gibbs, both phase compositions and caloric quantities at one eligible Fe–Ni–light-element point. | PARTIAL phase-boundary comparator; joint partition and caloric evidence BLOCKED. |
+
+Keep Deep under separate canonical authority. Effective core remains inactive and M01 remains at zero. [Ferropericlase compression](https://www.sciencedirect.com/science/article/abs/pii/S0012821X10004632) · [Hydrous KLB-1 experiments](https://www.sciencedirect.com/science/article/pii/S0012821X25003723) · [Fe–Ni–Si solidus](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JB034060) · [Fe–Si–C partition experiments](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2021GL092681)

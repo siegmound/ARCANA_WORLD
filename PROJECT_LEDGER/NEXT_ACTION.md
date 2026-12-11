@@ -1,3 +1,11 @@
+# R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
+
+Sottoporre a review il discriminatore ASPECT Gauss-5/Gauss-7 prima di AMR/MPI. Per ExoPlaSim, definire un eventuale contratto distinto che valuti la sostituzione di spm nel lifecycle di inizializzazione, senza riparare il restart storico. Per T0, il prossimo gate richiede autorità sul riferimento energetico di fase, il supporto freddo e il carico criosferico. Tenere separati i futuri contratti NEMO per volume/tracciante e masse di componenti.
+
+[Chiusura](../docs/arcana/R6_NATIVE_DISCRIMINATORS_T0_R26_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r26/receipt.json) · [Ripristino](../experiments/r6_t0_r26/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/e8fe7dfd8ea2ec8a9710d2ae88c761868218f6bd)
+
+---
+
 # R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
 
 Vincolare le due ratifiche native ai rispettivi casi. Per ASPECT, verificare runtime e parametri e misurare il campo finale del solo manufactured uniforme con datum no al gate 1e-6. Per ExoPlaSim, verificare prima l’equivalenza con i due controlli a fasi abbinate. Per T0, preservare A v1 caldo e B v2 freddo come diagnosi e chiudere autorità termoenergetica e criosferica prima della selezione. NEMO resta in preflight finché esiste una strada per stock fisici indipendenti.

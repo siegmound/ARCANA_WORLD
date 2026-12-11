@@ -1,0 +1,405 @@
+{
+  "campaign": "R6_T0_P1R26_20261211_NEW01",
+  "date_Europe_Rome": "2026-12-11",
+  "baseline_and_authority": {
+    "scientific_parent": "d06424e0f04b8d2371e1c52f9f28b2a6420b5d10",
+    "evidence_parent": "dff6f07bb7894fa1e01737131c587d3b50b3ab12",
+    "R25_FAIR": {
+      "root": "R6_T0_P1R25_20261211_NEW01",
+      "manifest_sha256": "166b8b2d9bba27d706e4d92d84c0ad487fb02d1d4b878ff4a78caeb201c0d967",
+      "files": 77,
+      "bytes": 535420,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "a7f30043fbf388762bea2c46a6c476247f88d5b5113401ea9a88029e193a4702"
+    },
+    "R25_GitHub": {
+      "root": "R6_T0_P1R25_20261211_NEW01",
+      "manifest_sha256": "d8161b48d1f76937d3e8f5348b1d85285165bf41bb7b818f33bf43896b04ebad",
+      "files": 14,
+      "bytes": 268084,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "f675c79bb10ccc18ebdd4c34eeba09185a09a1001a019d22229d9311113fb153"
+    },
+    "native_authority_sha256": "4a527f538878d5a9eb4b4da3a19178f7edd373d078a4bf8a5da655defd8a36ff",
+    "existing_R21_authorial_receipt_sha256": "07b40cab8e4ba0793a0b41c4d6674399604f8b640fde16d400a38f65cf5e7b40",
+    "native_invocations": {
+      "ASPECT": 1,
+      "ExoPlaSim": 4,
+      "NEMO": 0
+    },
+    "ASPECT_verified": {
+      "source_commit": "30eb77ee5da186137d436dbad35c6cb3cab64b69",
+      "deal.II": "9.6.0",
+      "Trilinos": "13.2.0",
+      "matched_R23_runtime_sha256": {
+        "aspect-release": "47570bbff1022875655842aaf392452d743e8ce1cd10a8bd2231d87469ead43e",
+        "orterun": "7049087febacfcb730fbf7573937fe6d2e38651b333957187882e99e3f379df1"
+      }
+    },
+    "CANON_R_G_SCOPE": "PASS",
+    "T0_R_D": "CLOSED_1_OF_8",
+    "WORLD_HISTORY_advances": 0,
+    "M01": 0,
+    "workspace_logical_CPUs": 128,
+    "workspace_physical_CPUs": 64,
+    "NUMA_nodes": 4,
+    "workspace_free_storage_bytes": 14143569674240
+  },
+  "ASPECT": {
+    "verdict": "PASS_R26_MANUFACTURED_UNIFORM_NO_DATUM_ONLY",
+    "gate": 1e-06,
+    "live_residual": 7.76385599764425e-07,
+    "final_residual": 7.76385599764425e-07,
+    "surface_normalized_historical": "FAIL",
+    "receipt_member": "aspect_cert.json"
+  },
+  "ExoPlaSim": {
+    "instrumentation_equivalence": "PASS",
+    "attribution": "INITIALIZATION_SURFINI_REPLACES_PRESSURE_MEMORY",
+    "first_comparable_phase": "pre_adiabatic",
+    "fields": [
+      "spm"
+    ],
+    "old_segmented_gate": 1e-10,
+    "segmented": "FAIL",
+    "annual_scientific_equivalence": "UNQUALIFIED",
+    "whole_budget": "UNBOUNDED",
+    "original_split_pre_write_memory": "UNOBSERVED",
+    "receipt_member": "exo_attribution.json"
+  },
+  "GSW": {
+    "verdict": "PASS_R26_REFERENCE_COMPOSITION_PROPERTY_SCOPE_ONLY",
+    "property_points": 60,
+    "new_conditional_A_cool_roots": 6,
+    "inherited_conditional_roots": 12
+  },
+  "T0": {
+    "joint_energy_and_cryosphere": "BLOCKED",
+    "canonical_selected": null
+  },
+  "NEMO": {
+    "verdict": "PASS_RECOVERED_R21_NEMO_XIOS_BINARY_IDENTITY",
+    "source_commits": {
+      "NEMO_Ocean": "5cf0c3d61b751a102fe9de9c8ffe61a7216946cc",
+      "XIOS": "1ccca372030752a0be38a09e9358085e9473b867"
+    },
+    "artifact_sha256": {
+      "nemo": "7b996eb44a015d36b98079d318bb75c1e0e61e750001aa95887a3605670f0cea",
+      "xios": "e8ace35d8be01c01b4eec9f6e02af951bba5764a4388cf2f621adaebdbd9ae12",
+      "netcdf_C": "3e07298fe053be270ce5aad1d8e5db67502be7c933a63037d61a6f17e785a0c5",
+      "netcdf_Fortran": "99a95c42f726244b6c57d10c5d76d5742e741ff2d3ae5eadf8a80d4c08c1dda3",
+      "architecture": "fec64e7829693343f089d985bc6ab6a39d3c2cbe9feafd9cdfd4966dffea02f2"
+    },
+    "ELF_dependencies": {
+      "nemo": [
+        "libstdc++.so.6",
+        "libnetcdff.so.7",
+        "libnetcdf.so.19",
+        "libmpi_mpifh.so.40",
+        "libmpi.so.40",
+        "libgfortran.so.5",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "xios": [
+        "libnetcdf.so.19",
+        "libstdc++.so.6",
+        "libmpi.so.40",
+        "libgfortran.so.5",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ]
+    },
+    "netcdf_settings": {
+      "NetCDF_C": {
+        "configuration_sha256": "c6dbf10272da697c39fd2253997f1135005fddcb3ba9a0c902354b0b65c982e8",
+        "version_records": [
+          "NetCDF Version:\t\t4.8.1"
+        ]
+      },
+      "NetCDF_Fortran": {
+        "configuration_sha256": "9db0ff7d026b2a97d716befdb1d69530cd9779415113f35a6b548a75c44a5152",
+        "version_records": [
+          "Library Version:\t\t4.5.4"
+        ]
+      }
+    },
+    "archived_toolchain": {
+      "GCC": "11.4",
+      "OpenMPI": "4.1.2",
+      "HDF5": "OpenMPI build"
+    },
+    "historical_absolute_launcher_resolves_here": false,
+    "library_bytes_hashed_without_dlopen": true,
+    "native_invocations": 0,
+    "runtime_recovery_scope": "Exact fixed-volume PAPA binary and private libraries. Native variable-volume build and isolated loader smoke remain separate.",
+    "historical_salinity_pass": "PASS_RECONSTRUCTED_SP_ONLY",
+    "physical_solvent_species": "BLOCKED_NO_NATIVE_CONSERVATIVE_MASS_STATE"
+  },
+  "P3": {
+    "physical": "BLOCKED",
+    "archived_experimental_histories_query_and_lineage": "PASS",
+    "tested_histories": 3,
+    "refinement_admitted": false
+  },
+  "Deep": {
+    "dry_solid": "PARTIAL",
+    "hydrous_KLB_1": "PARTIAL",
+    "Fe_Ni_light_element": "PARTIAL",
+    "physical_admission": "BLOCKED",
+    "authority": "SEPARATE_CANON",
+    "effective_core": "INACTIVE"
+  },
+  "regressions": {
+    "initial": 156,
+    "after_empty_LFS_restore": 156
+  },
+  "resource_summary": {
+    "aspect_audit": {
+      "exit_code": 0,
+      "wall_s": 2.747393887490034,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 246941696
+    },
+    "aspect_audit_final": {
+      "exit_code": 0,
+      "wall_s": 3.127119868993759,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 245319680
+    },
+    "aspect_audit_retry": {
+      "exit_code": 1,
+      "wall_s": 2.7383728362619877,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 245462016
+    },
+    "aspect_native": {
+      "exit_code": 0,
+      "wall_s": 6.212158747017384,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 218464256
+    },
+    "energy": {
+      "exit_code": 0,
+      "wall_s": 2.9932120479643345,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 87623680
+    },
+    "exo_attribution": {
+      "exit_code": 0,
+      "wall_s": 0.36878906190395355,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 114879488
+    },
+    "exo_audit": {
+      "exit_code": 0,
+      "wall_s": 0.34264034032821655,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 89972736
+    },
+    "exo_build": {
+      "exit_code": 1,
+      "wall_s": 4.847076520323753,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 179863552
+    },
+    "exo_continuous_control": {
+      "exit_code": 0,
+      "wall_s": 4.016441624611616,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 64467968
+    },
+    "exo_continuous_traced": {
+      "exit_code": 0,
+      "wall_s": 3.8782573975622654,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 63411200
+    },
+    "exo_relink": {
+      "exit_code": 0,
+      "wall_s": 0.20057351514697075,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 14595072
+    },
+    "exo_resumed_control": {
+      "exit_code": 0,
+      "wall_s": 0.3385356403887272,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 33582080
+    },
+    "exo_resumed_traced": {
+      "exit_code": 0,
+      "wall_s": 0.33497124165296555,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 8931328
+    },
+    "history": {
+      "exit_code": 0,
+      "wall_s": 0.3262023329734802,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 24442880
+    },
+    "native_history": {
+      "exit_code": 0,
+      "wall_s": 0.7245860248804092,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 23970816
+    },
+    "nemo": {
+      "exit_code": 0,
+      "wall_s": 0.20041994005441666,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 14418944
+    },
+    "pressure": {
+      "exit_code": 1,
+      "wall_s": 0.47169338539242744,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 75387904
+    },
+    "pressure_retry": {
+      "exit_code": 0,
+      "wall_s": 0.46744489669799805,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 75525120
+    },
+    "regression": {
+      "exit_code": 0,
+      "wall_s": 18.207266964018345,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 117321728
+    }
+  },
+  "restore_resource_summary": {
+    "pressure_fresh": {
+      "exit_code": 0,
+      "wall_s": 0.4757116660475731,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 71378944
+    },
+    "energy_fresh": {
+      "exit_code": 0,
+      "wall_s": 3.490254946053028,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 87121920
+    },
+    "nemo_fresh": {
+      "exit_code": 0,
+      "wall_s": 0.21419186890125275,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 148480
+    },
+    "exo_report_fair": {
+      "exit_code": 0,
+      "wall_s": 0.3313365951180458,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 79106048
+    },
+    "aspect_report_fair": {
+      "exit_code": 0,
+      "wall_s": 3.1464662924408913,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 238715904
+    },
+    "regression_fresh": {
+      "exit_code": 0,
+      "wall_s": 17.997732870280743,
+      "remaining": [],
+      "timeout": false,
+      "resource_abort": null,
+      "peak_aggregate_pss_observed_bytes": 113252352
+    }
+  },
+  "retained_attempts": {
+    "initial_pressure_reference": "Initial overly strict cross-fit enthalpy anchor rejected. Final scope records the cross-fit allowance and exact comparison.",
+    "exo_link": "Template selected a full-ocean coupling object. Recovered with the archived serial stub in the same private build before traced invocations.",
+    "aspect_audit": "Offline first calculation paired velocity with traction in the trace metric. Corrected to compare replica and native traction, and replayed the historical full mechanical audit. Exactly one native ASPECT run."
+  },
+  "fair": {
+    "root": "R6_T0_P1R26_20261211_NEW01",
+    "manifest_sha256": "17635f002e2a811ae3e43b2c685c4fe15141c2a7813ad5e4d21c5483e05000de",
+    "files": 387,
+    "bytes": 258651583,
+    "exact_inventory_and_every_sha256": true,
+    "archive_sha256": "a574f0861ac092105239870c0dd5cf035503e00631d4174341be0b1f81af325f",
+    "archive_bytes": 66927564,
+    "archive": "r26-fair.tar.zst",
+    "custody": "R6_T0_P1R26_20261211_NEW01",
+    "raw_native_evidence": true
+  },
+  "github": {
+    "root": "R6_T0_P1R26_20261211_NEW01",
+    "manifest_sha256": "8e72ab6c555914d1e0e12e7f416f305194fb68edcc3d350d914d2e1770bbbc5a",
+    "files": 17,
+    "bytes": 258636,
+    "exact_inventory_and_every_sha256": true,
+    "commit": "e8fe7dfd8ea2ec8a9710d2ae88c761868218f6bd",
+    "archive_sha256": "585a92cfa301ae3c357801ee82291e8d36c292fb86f4ec9c534660c5454ad758",
+    "archive_bytes": 37974,
+    "fresh_empty_LFS_restore": "PASS",
+    "reports_byte_identical": [
+      "GSW",
+      "T0 energy",
+      "NEMO identity",
+      "ASPECT audit from FAIR",
+      "ExoPlaSim audit from FAIR"
+    ],
+    "restore_log_sha256": "0e5dd315d048f939176701503446836d9a0a7fe9a9098f804eb09962b11f761a",
+    "restored_history_log_sha256": "e240444657d0e8c098840a4e305fe5b47652c75e9f9c0e22b4e8faf67dc85524"
+  },
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": "CLOSED_1_OF_8",
+  "M01": 0,
+  "WORLD_HISTORY_advances": 0,
+  "canonical_mutations": 0
+}

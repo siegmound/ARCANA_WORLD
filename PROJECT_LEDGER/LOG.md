@@ -1,3 +1,11 @@
+# R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
+
+R26 lega la ratifica autoriale corrente, esegue un caso ASPECT e quattro ExoPlaSim e registra la sostituzione di spm durante surfini. Qualifica il sottodominio GSW, chiude le sei radici liquide A fredde, inventaria le energie e recupera i binari NEMO/XIOS R21. Conserva setup e tentativi falliti, tutti gli invarianti e i precedenti FAIL. Zero stato canonico o avanzamento WORLD_HISTORY.
+
+[Chiusura](../docs/arcana/R6_NATIVE_DISCRIMINATORS_T0_R26_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r26/receipt.json) · [Ripristino](../experiments/r6_t0_r26/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/e8fe7dfd8ea2ec8a9710d2ae88c761868218f6bd)
+
+---
+
 # R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
 
 R25 verifica entrambi gli archivi parent R24. Calcola i due percorsi T0, verifica offline sorgente e schema NEMO e riproduce il report RAW-FIRST e lineage R24. Conserva due tentativi offline falliti e i verdetti storici. Zero nuove ratifiche, integrazioni native, allocazioni o avanzamenti WORLD_HISTORY.

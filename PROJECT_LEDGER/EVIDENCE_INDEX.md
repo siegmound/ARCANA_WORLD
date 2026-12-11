@@ -1,3 +1,11 @@
+# R26 — Discriminatori nativi e termodinamica T0 — 2026-12-11
+
+Nuova custodia FAIR di 387 file e GitHub LFS di 17 file. Manifest FAIR `17635f002e2a811ae3e43b2c685c4fe15141c2a7813ad5e4d21c5483e05000de`, GitHub `8e72ab6c555914d1e0e12e7f416f305194fb68edcc3d350d914d2e1770bbbc5a`.
+
+[Chiusura](../docs/arcana/R6_NATIVE_DISCRIMINATORS_T0_R26_CLOSURE_20261211.md) · [Receipt](../experiments/r6_t0_r26/receipt.json) · [Ripristino](../experiments/r6_t0_r26/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/e8fe7dfd8ea2ec8a9710d2ae88c761868218f6bd)
+
+---
+
 # R25 — Fattibilità T0 e qualificazione provider — 2026-12-11
 
 I 77 file FAIR e i 14 file dell’estratto GitHub sono verificati per inventario e SHA256. L’estratto è ripristinato da clone fresco Git LFS. Manifest FAIR `166b8b2d9bba27d706e4d92d84c0ad487fb02d1d4b878ff4a78caeb201c0d967`, GitHub `d8161b48d1f76937d3e8f5348b1d85285165bf41bb7b818f33bf43896b04ebad`.

@@ -1,0 +1,29 @@
+{
+  "status": "PROPOSED_C1D_ASICS_CLOSED_COLUMN_NATIVE_NOT_RATIFIED",
+  "from": "experiments/r6_t0_r25/nemo_run_proposal.json",
+  "configuration": {"remove_cpp_key": "key_linssh", "ln_linssh": false, "ln_glo_trd": false,
+                    "ln_TEOS10": true, "ln_EOS80": false, "nn_fsbc": 1, "mpi_ranks": 1, "GPU": false},
+  "geometry": {"wet_T_columns": 1, "horiz_area_m2": 25, "vertical_layers_m": [5, 5, 5],
+               "boundaries": "Closed lateral/bottom, top only; no ice, shelf, runoff other than designated pulse owner, restoration or assimilation"},
+  "proposed_clock": {"step_s": 60, "snapshots": ["Euler input", "before/now/after", "post-filter accepted", "next matched accepted phase"],
+                     "pulse_policy": "Independent binary64 forcing arrays with 60 s rectangular pulse; verify actual source stencil and effective time weights."},
+  "arms": [
+    {"name": "zero", "solution_input_kg_per_m2_s": 0, "source_solute_mass_fraction": 0},
+    {"name": "pure_water", "solution_input_kg_per_m2_s": 0.05, "source_solute_mass_fraction": 0},
+    {"name": "composition_bound_solution", "solution_input_kg_per_m2_s": 0.05, "source_solute_mass_fraction": 0.035}
+  ],
+  "A_native_volume_tracer": {
+    "quantity": ["Sum of native instantaneous wet e1t*e2t*e3t in m3", "Sum of native extensive salinity tracer in (g/kg)*m3 with bound reference composition"],
+    "source": "Signed applied emp, rnf, runoff salinity, top and lateral volume/tracer fluxes, actual metric and substep/filter weights. Compare independent forcing bytes with effective native fluxes.",
+    "gates": {"volume_absolute_m3": 1e-8, "tracer_absolute_g_kg_m3": 1e-7},
+    "gate_basis": "Manufactured numeric gates cover binary64 accumulation and standalone forcing discretization on a 375 m3 column; derive the actual forward-error bound and validate forcing interpretation before ratification. Preserve a failing result if residual exceeds gates.",
+    "scope": "A certificate covers geometric variable-volume and native tracer only. Require new binary, ELF identity, exact first and final binary64 metrics and per-phase audit."
+  },
+  "B_physical_components": {
+    "status": "BLOCKED",
+    "quantity": ["Prognostic solvent kg", "Independently prognostic dissolved species kg with composition and partial densities"],
+    "required": "Use same signed masses and face geometry with independent source inventories, matched pressure and density convention, actual component mass transport and endpoints at native phase. Freeze physical tolerances from declared metrology and numerical roundoff only after provider selection.",
+    "evaluation": "Standard Boussinesq NEMO evolves geometry and concentration. TOP can supply transported manufactured concentration tracers, but prescribing kg per reference-volume still does not establish physical solvent and species mass for a density-varying free surface. A separate mass-conservative storage provider or an independently conserved component-mass finite-volume ledger with exact applied face mass fluxes would need its own suitability and qualification. None selected."
+  },
+  "native_ratification": null
+}
