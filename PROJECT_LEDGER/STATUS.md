@@ -1,3 +1,11 @@
+# R23 — Pubblicazione GitHub verificata — 2026-12-11
+
+R23 è pubblicato su GitHub LFS. Il ripristino indipendente ha verificato 52 file, con 155 test passati. Il gate ASPECT post-datum resta FAIL, il PASS SP resta circoscritto al PAPA ricostruito e T0-R-D è CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_DIAGNOSTICS_T0_R23_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r23/receipt.json) · [Ripristino](../experiments/r6_t0_r23/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3725746cec00eb9b98bbb57dd814f21bc2bf54b3)
+
+---
+
 # R23 — Diagnostica provider e review T0 — 2026-12-10
 
 ASPECT passa il residuo originale prima della normalizzazione di pressione e fallisce dopo il datum di superficie. NEMO chiude SP nel solo audit ricostruito PAPA. ExoPlaSim mantiene FAIL segmentato e UNBOUNDED. T0 conserva dodici testimoni, nessuna selezione.

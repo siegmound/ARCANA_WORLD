@@ -1,3 +1,11 @@
+# R23 — Pubblicazione GitHub verificata — 2026-12-11
+
+Pubblicato l’estratto scientifico autorizzato. Clone GitHub LFS e inventario esatto verificati. Rapporto R23 ASPECT, NEMO e T0 ricostruito byte per byte, 155 test passati. Nessun nuovo run fisico, nessuna variazione dei verdetti o di WORLD_HISTORY.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_DIAGNOSTICS_T0_R23_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r23/receipt.json) · [Ripristino](../experiments/r6_t0_r23/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3725746cec00eb9b98bbb57dd814f21bc2bf54b3)
+
+---
+
 # R23 — Diagnostica provider e review T0 — 2026-12-10
 
 R23 registra un controllo nativo ASPECT read-only, ripristina le identità R20/R21/R22, chiude l’offset SP PAPA tramite interpolazione iniziale, documenta il limite del restart ExoPlaSim e integra i due profili T0 su dodici testimoni. Zero avanzamenti WORLD_HISTORY.

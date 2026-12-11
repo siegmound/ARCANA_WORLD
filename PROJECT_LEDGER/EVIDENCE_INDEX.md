@@ -1,3 +1,11 @@
+# R23 — Pubblicazione GitHub verificata — 2026-12-11
+
+Estratto pubblico R23 su GitHub LFS, commit 3725746cec00eb9b98bbb57dd814f21bc2bf54b3. Manifest SHA256 c9de5b343a2b6a16bf566490e3e6f13662f1bfc7362035cbfd0fdf97b3109277. Archivio SHA256 7f99938d47d6d583a6777d4ad8e75b1f588c54aa4ceb0c758d4ab8b789893093. Custodia FAIR separata.
+
+[Chiusura](../docs/arcana/R6_PROVIDER_DIAGNOSTICS_T0_R23_CLOSURE_20261210.md) · [Receipt](../experiments/r6_t0_r23/receipt.json) · [Ripristino](../experiments/r6_t0_r23/RESTORE.md) · [GitHub LFS](https://github.com/siegmound/ARCANA_WORLD/tree/3725746cec00eb9b98bbb57dd814f21bc2bf54b3)
+
+---
+
 # R23 — Diagnostica provider e review T0 — 2026-12-10
 
 Campagna R23 FAIR, archivio con 162 file e 155 test passati. Ripristino da un nuovo clone Git LFS locale verificato. Upload GitHub bloccato dalla revisione automatica del trasferimento.
