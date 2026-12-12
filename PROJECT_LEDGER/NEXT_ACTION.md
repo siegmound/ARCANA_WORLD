@@ -2,7 +2,7 @@
 
 Per l’AMR, dimostrare un mapping curvo comune sulle sottofacce prima di un nuovo caso seriale. Per il clima geografico, vincolare spettro, fase e profilo verticale. Per MOM6, qualificare geometria chiusa e applicazione dei due flussi. Per la conservazione fisica, servono gli endpoint indipendenti e le tendenze applicate mancanti.
 
-[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md)
+[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md) [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/edb69c100a8b1556832b264c037f78b350b6edd0) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/e00568e94581f2c13caa19df58d611c3b9e1c35a)
 
 ---
 

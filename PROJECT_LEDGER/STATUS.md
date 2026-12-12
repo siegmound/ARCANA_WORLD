@@ -2,7 +2,7 @@
 
 R30 riproduce il difetto del modo di pressione con la proiezione Q2 delle 180 sottofacce. ExoPlaSim annuale PASS_ANNUAL_TESTED_BOUNDARY, semestrale PASS_SEMIANNUAL_TESTED_BOUNDARIES. Coupon PASS. MOM6 e clima geografico restano ai gate. T0-R-D CLOSED_1_OF_8.
 
-[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md)
+[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md) [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/edb69c100a8b1556832b264c037f78b350b6edd0) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/e00568e94581f2c13caa19df58d611c3b9e1c35a)
 
 ---
 

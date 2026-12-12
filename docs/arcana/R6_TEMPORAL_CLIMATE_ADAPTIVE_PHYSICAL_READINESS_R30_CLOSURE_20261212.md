@@ -13,4 +13,4 @@ R30 riproduce il difetto del modo di pressione con la proiezione Q2 delle 180 so
 
 T0-R-D registra 1 PASS, 5 PARTIAL e 2 BLOCKED negli otto requisiti originali. CANON_R_G_SCOPE PASS. Zero T0 canonico, M01, ammissioni fisiche P3, anchor storici o avanzamenti di WORLD_HISTORY.
 
-Custodia FAIR con 797 file e archivio GitHub con 20 file revisionati. Le query coprono 26 rami ereditati e 12 nuovi rami. I 156 test passano prima e dopo il ripristino FAIR. [Receipt](../../experiments/r6_t0_r30/receipt.json) · [Ripristino](../../experiments/r6_t0_r30/RESTORE.md)
+Custodia FAIR con 797 file e archivio GitHub con 20 file revisionati. Le query coprono 26 rami ereditati e 12 nuovi rami. I 156 test passano prima e dopo il ripristino FAIR. [Receipt](../../experiments/r6_t0_r30/receipt.json) · [Ripristino](../../experiments/r6_t0_r30/RESTORE.md) [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/edb69c100a8b1556832b264c037f78b350b6edd0) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/e00568e94581f2c13caa19df58d611c3b9e1c35a)
