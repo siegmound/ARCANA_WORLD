@@ -1,3 +1,11 @@
+# R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
+
+R30 riproduce il difetto del modo di pressione con la proiezione Q2 delle 180 sottofacce. ExoPlaSim annuale PASS_ANNUAL_TESTED_BOUNDARY, semestrale PASS_SEMIANNUAL_TESTED_BOUNDARIES. Coupon PASS. MOM6 e clima geografico restano ai gate. T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md)
+
+---
+
 # R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
 
 ExoPlaSim passa il restart segmentato nella finestra corta esterna dopo la correzione di drhs. ASPECT AMR seriale fallisce sui gate di pressione e interfaccia. MOM6 resta al preflight. T0-R-D registra 1 PASS, 5 PARTIAL e 2 BLOCKED. FAIR verificato nella custodia locale. Estratto GitHub ripristinato da un clone con cache LFS vuota.

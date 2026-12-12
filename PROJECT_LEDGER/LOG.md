@@ -1,3 +1,11 @@
+# R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
+
+R30 ha completato la riproduzione dei risultati, 156 regressioni e la verifica di 26 storie ereditate e 12 nuove.
+
+[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md)
+
+---
+
 # R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
 
 Verificati baseline, vincoli e trasferimento ASPECT, attribuzione ed endpoint ExoPlaSim, ipotesi MOM6, proprietà locali e gli otto gate R12. Riprodotti sei rifiuti R22, 17 rami parentali, nove rami sperimentali e 156 test dopo il ripristino locale. I dieci rapporti scientifici sono stati riprodotti dai dati FAIR e coincidono byte per byte con l’estratto remoto.

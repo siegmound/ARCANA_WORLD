@@ -1,0 +1,30 @@
+{
+  "campaign": "R6_T0_P1R30_20261212_NEW01",
+  "parent": {
+    "scientific_commit": "101b07f02a75e8a3e56d9c0dc7a456ae3a3ba791",
+    "scientific_head": "4259b221855015a4e6068f0d0434a117cdfe0b53",
+    "evidence_commit": "0798fd977acf27085cb56ce8a72eef52b20191d1",
+    "fair": ["619be51029e81a3a1ade7c7c2dc82f7bf7a331babb21c00a0f19467cf032af7a", "c749d3dac28e73210191f691942c29314802fa1117c6dc139132bffd3cdf825b", 945, 1252719733, 452802377],
+    "github": ["d85c8b69168948cc687223890c9035d84d7c367a6875041748c4761dc2d2c39a", "b433efc67e3c9cdf22befc754ad641c4aa763d421b2f32525805896767b4fa76", 19, 1104638, 63899]
+  },
+  "budget": {
+    "strict_global_bytes": 500000000000,
+    "build": {"physical_cores": 16, "wall_s": 1800, "PSS_bytes": 34359738368, "scratch_bytes": 80000000000},
+    "adaptive": {"attempts": 1, "wall_s": 600, "PSS_bytes": 17179869184, "dependent_ranks": [2, 4, 8]},
+    "coupon": {"attempts": 1, "wall_s": 180, "PSS_bytes": 2147483648, "ranks": 1},
+    "temporal": {"attempts": 1, "wall_s": 1800, "PSS_bytes": 4294967296, "CPU": 1, "GPU": false, "trace_max": 3},
+    "MOM6": {"attempts": 1, "wall_s": 600, "PSS_bytes": 17179869184, "ranks_max": 4},
+    "geographic": {"attempts": 1, "families_max": 2, "wall_s": 1800, "PSS_bytes": 4294967296}
+  },
+  "gates": {"aggregate": 1e-6, "matrix_pressure_rhs": 1e-10, "interface_weak": 1e-4, "coupon_absolute": 1e-12, "temporal_relative": 1e-10, "temporal_near_zero_absolute": 1e-14},
+  "temporal": {
+    "calendar_days": 360, "minutes": 45, "steps_per_year": 11520, "native_start": 23040, "end": 46080,
+    "windows": {"continuous": [23040, 46080], "annual1": [23040, 34560], "annual2": [34560, 46080], "semi1": [23040, 28800], "semi2": [28800, 34560], "semi3": [34560, 40320], "semi4": [40320, 46080]},
+    "diagnostics": {"period_steps": 160, "same_support": "Exact native step and field identity, then historical relative or near-zero absolute norm. Schedule-dependent accumulators retain their actual support and are not compared when supports differ.", "interval_authority": "Each regular post follows the source-exact output/reset loop on boundaries divisible from the common start. No application-integral inference from output diagnostics."},
+    "binary_sha256": "c9022b565ee74238bc9e8f64777c11c0a6d325191cfb0a203ecc3b8a3ecbd3f3",
+    "wrapper_sha256": "07ea85554ef45172eee24d68c0e8be61b98db86ac276cc6f246ad5c161183903",
+    "model_main_sha256": "04fd8941a51b9b70cf07791b54bcde33d40deebf7e19d0e60c5eb053748b9129",
+    "calendar_source_sha256": "06600aec95c39d402d698d6a7cfc03d029ba3c0e828ef8363bc0a02031d1e938"
+  },
+  "canonical": false
+}

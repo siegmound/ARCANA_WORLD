@@ -1,3 +1,11 @@
+# R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
+
+R30 contiene 797 file FAIR e 20 file nell’estratto GitHub, con manifesti e SHA256 nel receipt.
+
+[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md)
+
+---
+
 # R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
 
 La custodia R29 ripristinata contiene 945 file FAIR e 19 file nell’estratto GitHub revisionato. Il receipt registra manifesti, archivi, verifiche e ripristino LFS da cache vuota.

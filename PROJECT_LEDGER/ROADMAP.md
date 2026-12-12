@@ -1,3 +1,11 @@
+# R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
+
+R30 aggiorna la matrice degli otto domini, con storie naturali e RESOURCE_HISTORY autonome. Parità temporale, bilanci fisici e idoneità alla raffinazione storica sono gate indipendenti.
+
+[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md)
+
+---
+
 # R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
 
 R29 vincola le qualificazioni a consumer espliciti del programma a 210 Ma. Il confronto AMR resta sperimentale, il restart ExoPlaSim è qualificato nella finestra corta e il preflight oceanico è parziale. Le dipendenze aperte sono conservate per gli otto domini, con zero anchor e zero avanzamenti storici.

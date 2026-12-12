@@ -1,3 +1,11 @@
+# R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
+
+Per l’AMR, dimostrare un mapping curvo comune sulle sottofacce prima di un nuovo caso seriale. Per il clima geografico, vincolare spettro, fase e profilo verticale. Per MOM6, qualificare geometria chiusa e applicazione dei due flussi. Per la conservazione fisica, servono gli endpoint indipendenti e le tendenze applicate mancanti.
+
+[Chiusura](../docs/arcana/R6_TEMPORAL_CLIMATE_ADAPTIVE_PHYSICAL_READINESS_R30_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r30/receipt.json) · [Ripristino](../experiments/r6_t0_r30/RESTORE.md)
+
+---
+
 # R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
 
 Per l’AMR, occorre spiegare il difetto del modo di pressione e la trazione debole sulle sottofacce prima della matrice MPI. Per ExoPlaSim restano i gate annuali e di massa/energia. Per MOM6 occorre vincolare sorgenti native indipendenti e supporto chiuso. Per T0 serve l’autorità sulle forzanti datate e sulle proprietà mancanti.
