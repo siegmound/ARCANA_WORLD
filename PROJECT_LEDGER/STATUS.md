@@ -2,7 +2,7 @@
 
 Il coupon Q4 passa sulle 180 sottofacce. ASPECT AMR seriale resta FAIL per il termine noto con lift affine e il residuo. MOM6 e clima geografico restano BLOCKED. T0-R-D CLOSED_1_OF_8.
 
-[Chiusura](../docs/arcana/R6_CONFORMING_GEOMETRY_NATIVE_MASS_GEOGRAPHIC_CLIMATE_R31_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r31/receipt.json) · [Ripristino](../experiments/r6_t0_r31/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/220ceb2bdcc94e1312418943944a17ebae34a42c)
+[Chiusura](../docs/arcana/R6_CONFORMING_GEOMETRY_NATIVE_MASS_GEOGRAPHIC_CLIMATE_R31_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r31/receipt.json) · [Ripristino](../experiments/r6_t0_r31/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/220ceb2bdcc94e1312418943944a17ebae34a42c) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/3abdf98e5b8b0c5ef5ea444b4f70c7f2f7fea1eb)
 
 ---
 
