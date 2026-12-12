@@ -2,7 +2,7 @@
 
 Per l’AMR, occorre spiegare il difetto del modo di pressione e la trazione debole sulle sottofacce prima della matrice MPI. Per ExoPlaSim restano i gate annuali e di massa/energia. Per MOM6 occorre vincolare sorgenti native indipendenti e supporto chiuso. Per T0 serve l’autorità sulle forzanti datate e sulle proprietà mancanti.
 
-[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md)
+[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/101b07f02a75e8a3e56d9c0dc7a456ae3a3ba791) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/0798fd977acf27085cb56ce8a72eef52b20191d1)
 
 ---
 

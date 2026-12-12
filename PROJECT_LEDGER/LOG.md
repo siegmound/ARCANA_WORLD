@@ -1,8 +1,8 @@
 # R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
 
-Verificati baseline, vincoli e trasferimento ASPECT, attribuzione ed endpoint ExoPlaSim, ipotesi MOM6, proprietà locali e gli otto gate R12. Riprodotti sei rifiuti R22, 17 rami parentali, nove rami sperimentali e 156 test dopo ripristino.
+Verificati baseline, vincoli e trasferimento ASPECT, attribuzione ed endpoint ExoPlaSim, ipotesi MOM6, proprietà locali e gli otto gate R12. Riprodotti sei rifiuti R22, 17 rami parentali, nove rami sperimentali e 156 test dopo il ripristino locale. I dieci rapporti scientifici sono stati riprodotti dai dati FAIR e coincidono byte per byte con l’estratto remoto.
 
-[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md)
+[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/101b07f02a75e8a3e56d9c0dc7a456ae3a3ba791) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/0798fd977acf27085cb56ce8a72eef52b20191d1)
 
 ---
 

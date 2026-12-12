@@ -1,8 +1,8 @@
 # R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
 
-ExoPlaSim passa il restart segmentato nella finestra corta esterna dopo la correzione di drhs. ASPECT AMR seriale fallisce sui gate di pressione e interfaccia. MOM6 resta al preflight. T0-R-D registra 1 PASS, 5 PARTIAL e 2 BLOCKED. FAIR verificato localmente. La pubblicazione GitHub attende autorizzazione esplicita.
+ExoPlaSim passa il restart segmentato nella finestra corta esterna dopo la correzione di drhs. ASPECT AMR seriale fallisce sui gate di pressione e interfaccia. MOM6 resta al preflight. T0-R-D registra 1 PASS, 5 PARTIAL e 2 BLOCKED. FAIR verificato nella custodia locale. Estratto GitHub ripristinato da un clone con cache LFS vuota.
 
-[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md)
+[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/101b07f02a75e8a3e56d9c0dc7a456ae3a3ba791) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/0798fd977acf27085cb56ce8a72eef52b20191d1)
 
 ---
 

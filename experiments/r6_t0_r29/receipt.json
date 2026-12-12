@@ -55,8 +55,16 @@
   },
   "evidence_branch": "evidence/r6-t0-p1r29-20261212-new01",
   "local_evidence_commit": "0798fd977acf27085cb56ce8a72eef52b20191d1",
-  "remote_publication": "PENDING_EXPLICIT_APPROVAL",
-  "fresh_remote_Git_LFS": "PENDING_EXPLICIT_APPROVAL",
+  "remote_publication": "PASS",
+  "fresh_remote_Git_LFS": {
+    "verdict": "PASS",
+    "initial_object_cache_empty": true,
+    "fsck": "PASS",
+    "verified_files": 19,
+    "every_sha256_verified": true,
+    "pointer_payload_sha256": "b433efc67e3c9cdf22befc754ad641c4aa763d421b2f32525805896767b4fa76",
+    "inventory_receipt_sha256": "cf6336648b3a3e31cc5e09b60116718335f953631673805763465def3941fd9b"
+  },
   "offline_replays": {
     "ASPECT_AMR_report_byte_identical": true,
     "R22_rejections": 6,
@@ -100,5 +108,35 @@
     "historical_refinement_anchors": 0,
     "physical_P3": "BLOCKED",
     "effective_core_active": false
+  },
+  "scientific_commit": "101b07f02a75e8a3e56d9c0dc7a456ae3a3ba791",
+  "GitHub_evidence_commit": "0798fd977acf27085cb56ce8a72eef52b20191d1",
+  "scientific_branch": "r6/g36r2-fair-repair-20261127",
+  "publication_offline_replay": {
+    "byte_identical_reports": {
+      "aspect_1.json": "b195c46ac9fcb91fe76e757bb6f94978ed4377def3ac5bbd2688e5112c7ae983",
+      "climate.json": "c8a972df014cc7cb0a5f97f356921961a88a6557f6b9d949d59be2cbb0091b18",
+      "common_support.json": "69148bf7cfdd3a71bf364c1321f66e127823a29ecac78f46e64fc718e689a8b8",
+      "deep.json": "beadd680fc8b47789ebcab59ec90fa9ff896abafeb4ffc05376f4402cc2f862e",
+      "energy.json": "50d85b6bad3cfd09eebee3d170cef17106fd1865d9df2e33c621f372205d3bd9",
+      "exo_attribution.json": "502df13e0a2b1b9970c8532b6fb049be2dd54f5025e95b9b5d25069aab4ee615",
+      "exo_corrected.json": "7374bd88316ab7963e7e9f0e9799a6175aee860ab3badcb44a39d62fe04d040c",
+      "exo_mixed.json": "29183c0d8991019f7521a12967bb1993a26d5f43ec1b3bc4ced3a842e52ef5d8",
+      "mom6.json": "3c60f79303cd9819765dc7fce16e53114810d3a905b884522a9b8716416985be",
+      "t0_gate.json": "9353938baf780d176ff1f1dd330583b0960b825ad72143d6a3feff77e2260020"
+    },
+    "historical_query_and_lineage": {
+      "public_index_identical_to_FAIR": true,
+      "public_RAW_FIRST_available": false,
+      "combined_public_index_local_FAIR_query_and_lineage": "PASS",
+      "inherited_R27_R28": 17,
+      "new_R29": 9,
+      "historical_refinement_anchors": 0
+    }
+  },
+  "post_publication_regressions": {
+    "fresh_scientific_checkout": "101b07f02a75e8a3e56d9c0dc7a456ae3a3ba791",
+    "passed": 156,
+    "test_log_sha256": "ccf910f2d8490574aa9b5d85a3a9d75fc763116506a632706dbd9b7610907899"
   }
 }

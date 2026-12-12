@@ -19,3 +19,5 @@ Gli otto requisiti R12 restano a **1 PASS, 5 PARTIAL e 2 BLOCKED**. Il test indi
 ## Custodia
 
 L’archivio FAIR è ripristinato con 945 file verificati. L’estratto GitHub revisionato contiene 19 file. Il replay ASPECT dà un report identico e i test di regressione passano 156/156 sia prima sia dopo il ripristino locale. Gli SHA256 completi, lo stato della pubblicazione e le istruzioni sono nel [receipt](../../experiments/r6_t0_r29/receipt.json) e nel [ripristino](../../experiments/r6_t0_r29/RESTORE.md).
+
+Il commit scientifico preparato e l’estratto LFS sono pubblicati. Il clone LFS da cache vuota ripristina i 19 file e i dieci rapporti riprodotti coincidono byte per byte. Le query e il lineage sono verificati sull’indice remoto e sui dati della custodia FAIR. [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/101b07f02a75e8a3e56d9c0dc7a456ae3a3ba791) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/0798fd977acf27085cb56ce8a72eef52b20191d1).
