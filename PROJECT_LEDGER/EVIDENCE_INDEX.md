@@ -1,3 +1,11 @@
+# R31 — Geometria conforme, massa nativa e ammissione climatica geografica — 2026-12-12
+
+R31 conserva 637 file FAIR e 19 nell’estratto GitHub. I quattro digest e le identità pubblicate sono nel receipt.
+
+[Chiusura](../docs/arcana/R6_CONFORMING_GEOMETRY_NATIVE_MASS_GEOGRAPHIC_CLIMATE_R31_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r31/receipt.json) · [Ripristino](../experiments/r6_t0_r31/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/220ceb2bdcc94e1312418943944a17ebae34a42c)
+
+---
+
 # R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
 
 R30 contiene 797 file FAIR e 20 file nell’estratto GitHub, con manifesti e SHA256 nel receipt.

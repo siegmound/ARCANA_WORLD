@@ -1,3 +1,11 @@
+# R31 — Geometria conforme, massa nativa e ammissione climatica geografica — 2026-12-12
+
+R31 aggiorna i consumer senza avanzare il WORLD_HISTORY. Le storie delle risorse restano prime classi. Mesh, checkpoint e coupon hanno autorità distinte dalla raffinazione storica.
+
+[Chiusura](../docs/arcana/R6_CONFORMING_GEOMETRY_NATIVE_MASS_GEOGRAPHIC_CLIMATE_R31_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r31/receipt.json) · [Ripristino](../experiments/r6_t0_r31/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/220ceb2bdcc94e1312418943944a17ebae34a42c)
+
+---
+
 # R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
 
 R30 aggiorna la matrice degli otto domini, con storie naturali e RESOURCE_HISTORY autonome. Parità temporale, bilanci fisici e idoneità alla raffinazione storica sono gate indipendenti.

@@ -1,3 +1,11 @@
+# R31 — Geometria conforme, massa nativa e ammissione climatica geografica — 2026-12-12
+
+R31 verifica 38 storie ereditate, 6 nuove, 11 rapporti riprodotti e 156 regressioni prima e dopo il ripristino FAIR.
+
+[Chiusura](../docs/arcana/R6_CONFORMING_GEOMETRY_NATIVE_MASS_GEOGRAPHIC_CLIMATE_R31_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r31/receipt.json) · [Ripristino](../experiments/r6_t0_r31/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/220ceb2bdcc94e1312418943944a17ebae34a42c)
+
+---
+
 # R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
 
 R30 ha completato la riproduzione dei risultati, 156 regressioni e la verifica di 26 storie ereditate e 12 nuove.

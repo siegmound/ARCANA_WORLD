@@ -1,3 +1,11 @@
+# R31 — Geometria conforme, massa nativa e ammissione climatica geografica — 2026-12-12
+
+Il prossimo discriminatore ASPECT riguarda il lift affine e il residuo. Per MOM6, validare il file parametri prima dello smoke. Per SOURCE, qualificare proprietà costiera e importazione nativa prima delle due diagnostiche. I gate R31 restano sovraordinati.
+
+[Chiusura](../docs/arcana/R6_CONFORMING_GEOMETRY_NATIVE_MASS_GEOGRAPHIC_CLIMATE_R31_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r31/receipt.json) · [Ripristino](../experiments/r6_t0_r31/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/220ceb2bdcc94e1312418943944a17ebae34a42c)
+
+---
+
 # R30 — Clima temporale, geometria adattiva e consumer fisici — 2026-12-12
 
 Per l’AMR, dimostrare un mapping curvo comune sulle sottofacce prima di un nuovo caso seriale. Per il clima geografico, vincolare spettro, fase e profilo verticale. Per MOM6, qualificare geometria chiusa e applicazione dei due flussi. Per la conservazione fisica, servono gli endpoint indipendenti e le tendenze applicate mancanti.

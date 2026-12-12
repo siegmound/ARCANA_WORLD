@@ -1,0 +1,30 @@
+{
+  "campaign": "R6_T0_P1R31_20261212_NEW01",
+  "parent": {
+    "scientific_commit": "edb69c100a8b1556832b264c037f78b350b6edd0",
+    "scientific_head": "5c53203a4117db9414ef9a971cb8d6dc1fba23d4",
+    "evidence_commit": "e00568e94581f2c13caa19df58d611c3b9e1c35a",
+    "fair": ["f003c742e3208685eb45571e741fae09d57717e731e25307e95d763e1b157b33", "ef670c9f25fe153bf9d92bc52ef5bc8dd5b3cc2c678708f58508f5715e95d326", 797, 4921018646, 2505174121],
+    "github": ["dff5e1c2674635398a8893aa10f6b0727158df08de79c4711da07f168bbaa69d", "342ca7d9f391f72c0c0404ca700c4a598c931011bd56705b687b7ecc85e3f2a9", 20, 329473, 50876]
+  },
+  "budget": {
+    "strict_global_bytes": 500000000000,
+    "build": {"physical_cores": 16, "wall_s": 1800, "PSS_bytes": 34359738368, "scratch_bytes": 80000000000},
+    "geometry_coupon": {"ranks":1, "attempts":1, "wall_s":180, "PSS_bytes":2147483648},
+    "adaptive": {"attempts": 1, "wall_s": 600, "PSS_bytes": 17179869184, "dependent_ranks": [2, 4, 8]},
+    "MOM6": {"attempts": 1, "wall_s": 600, "PSS_bytes": 17179869184, "ranks_max": 4},
+    "geographic": {"attempts": 1, "families_max": 2, "wall_s": 1800, "PSS_bytes": 4294967296, "CPU":1,"GPU":false}
+  },
+  "gates": {
+    "aggregate": 1e-6,
+    "matrix_pressure_rhs": 1e-10,
+    "interface_weak": 1e-4,
+    "geometry_face_absolute_m": 1e-10,
+    "geometry_normal_absolute": 1e-9,
+    "geometry_measure_relative": 1e-9,
+    "boundary_radial_max_increase_m": 1e-6,
+    "shell_relative_volume_and_area_change": 1e-6
+  },
+  "geometry_tolerance_basis": "Face bounds resolve conformity separately from residual judgements on a unit-radius analytic shell. Exterior radial and integral changes are limited to the inherited manufactured aggregate accuracy scale, without changing its gate.",
+  "canonical": false
+}
