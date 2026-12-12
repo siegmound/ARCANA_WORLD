@@ -1,0 +1,68 @@
+{
+  "objective": "Persistent, causal and selectively refinable planetary history over 210 million years.",
+  "core_reconciliation": "docs/strategy/R6_WORLD_HISTORY_CORE_CAPABILITY_RECONCILIATION.json",
+  "historical_engine": "ProviderRegistry, DomainStateEnvelope, HistoryStore, HistoryQueryService, provenance, events and existing refinement interfaces",
+  "histories": [
+    {
+      "domain": "Geology and terrain",
+      "query": "Which owned parent and child cells support the elevation and mechanical state at this date, and what topological or constitutive change explains it?",
+      "qualified_support": ["R28 uniform Q5/Q7 shell and MPI", "R29 complete affine projection and state/face observations"],
+      "depends_on": ["AMR weak and gauge gates", "Physical pressure", "Governed material calibration", "Dated boundary and geometry"],
+      "admission": "Manufactured comparisons and mesh evidence only"
+    },
+    {
+      "domain": "Climate and hydrology",
+      "query": "Which dated changes in snow, rainfall, soil moisture and runoff occurred upstream of this basin, and can restart reproduce the transfer?",
+      "qualified_support": ["ExoPlaSim short external restart", "Mixed wet/land endpoint and cold control", "Dry energy diagnostic and cap gravity bounds"],
+      "depends_on": ["Dated SOURCE forcing and mapped atmosphere/ocean fields", "Water and energy endpoints", "Regional and annual physical validation"],
+      "admission": "External checkpoint and analytic candidate diagnostics only"
+    },
+    {
+      "domain": "Parent material and soils",
+      "query": "Which lithology and exposure history conditioned soil formation in this cell, and which dated water flux removed sediment?",
+      "qualified_support": ["Owned SOURCE geography", "ExoPlaSim mixed land hydrology test"],
+      "depends_on": ["Weathering and parent-material law", "Dated climate", "Erosion and sediment posts", "Qualified soil state"],
+      "admission": "Geometry and provider fixture support only"
+    },
+    {
+      "domain": "Deep",
+      "query": "Which phase or EOS observations support density and heat at the specified P-T-X point and what is missing along the CMB path?",
+      "qualified_support": ["Same-composition local 300 K hcp density", "Independent hot phase-boundary XRD fit"],
+      "depends_on": ["Hot phase partition, densities and common thermodynamic reference", "Dry/hydrous mantle joins", "Canonical Deep authority"],
+      "admission": "Local source comparisons only"
+    },
+    {
+      "domain": "Flora and fauna",
+      "query": "Which source-linked climate and substrate events altered habitat or connectivity for an eligible population during an interval?",
+      "qualified_support": ["History support, querying and lineage"],
+      "depends_on": ["Admitted climate, soils and terrain", "Biotic trait and dispersal laws", "Independent habitat and realized presence"],
+      "admission": "Synthetic history query fixtures"
+    },
+    {
+      "domain": "Freshwater and marine ecology",
+      "query": "Which watershed and ocean exchanges changed salinity, thermal refuge and habitat connectivity, with independent signed posts?",
+      "qualified_support": ["NEMO Contract A volume/tracer", "R22 common support and rejection replay"],
+      "depends_on": ["Physical solvent/solute, heat and impulse endpoints", "Dated mixing, catchment and habitat support"],
+      "admission": "Scoped conservation fixture; physical P3 blocked"
+    },
+    {
+      "domain": "Material and biological resources",
+      "query": "Where did a mineral, water or biotic stock form, accumulate, move or become depleted, and what physical owner and uncertainty attend each dated stock?",
+      "qualified_support": ["Manufactured double-entry ledger", "R22 ownership rules", "Deep cold and hot-onset comparators"],
+      "depends_on": ["Source material phase and isotope/volatile stocks", "Physical transfer posts", "Deposition and accessibility law", "Independent biological regeneration"],
+      "admission": "Independent resource history receipts and synthetic stocks only"
+    },
+    {
+      "domain": "Human populations and civilizations",
+      "query": "Which dated resource, accessibility and ecological changes bound migration, settlement or trade and which transitions have independent population evidence?",
+      "qualified_support": ["Shared temporal queries and provenance"],
+      "depends_on": ["Admissible resources and ecology", "Distinct population and institutional laws and authority", "Emergent causal outcomes"],
+      "admission": "Readiness only"
+    }
+  ],
+  "P3_independently_admissible": ["Replay R22 shared support with six rejections", "Test disjoint SOURCE face ownership", "Replay manufactured component bookkeeping", "Audit atmospheric source-term observations"],
+  "physical_P3": "BLOCKED_PHYSICAL_ENDPOINT_INVENTORIES",
+  "historical_refinement_anchors": 0,
+  "WORLD_HISTORY_advances": 0,
+  "M01": 0
+}

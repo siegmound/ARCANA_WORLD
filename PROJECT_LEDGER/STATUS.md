@@ -1,3 +1,11 @@
+# R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
+
+ExoPlaSim passa il restart segmentato nella finestra corta esterna dopo la correzione di drhs. ASPECT AMR seriale fallisce sui gate di pressione e interfaccia. MOM6 resta al preflight. T0-R-D registra 1 PASS, 5 PARTIAL e 2 BLOCKED. FAIR verificato localmente. La pubblicazione GitHub attende autorizzazione esplicita.
+
+[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md)
+
+---
+
 # R28 — Scalabilità provider e ammissione fisica — 2026-12-11
 
 ASPECT uniforme Gauss‑5/Gauss‑7 PASS a 1/2/4/8 rank su 768 celle. AMR si ferma al gate di evidenza su 187 celle. ExoPlaSim localizza in drhs il primo input divergente e conserva il FAIL segmentato. Il coupon fisico-manufactured di massa passa nel ledger isolato. NEMO Contract B e P3 restano bloccati. Otto requisiti T0-R-D e un PASS.

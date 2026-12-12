@@ -1,0 +1,18 @@
+# ARCANA R29 scientific admission
+
+The exact R29 authorial reply “Tutte e tre, entro i limiti e i gate R29” binds WP1–WP3 within their predecessor gates and budgets. R28 evidence is independently hashed and referenced by its original manifests. The scoped Newtonian certificate remains valid. T0-R-D is CLOSED_1_OF_8, with one PASS, five PARTIAL and two BLOCKED.
+
+| Scope | R29 adjudication |
+| --- | --- |
+| ASPECT uniform | R28 Q5/Q7 pass at 1/2/4/8 ranks on 768 cells. Historical surface normalization FAIL retained. |
+| ASPECT AMR rank 1 | Full affine projection on 187 cells and 13 refined parents. All 147 native pressure rows reconstructed. Aggregate residual passes. Constant-pressure mode, RHS compatibility and integrated coarse/fine force and work exceed their gates. |
+| ASPECT transfer | Native pre-transfer, post-transfer and reinitialization moments captured. Dry static prognostic conservation is N/A. The independent coupon launcher lost executable permission when staging the binary. OpenMPI stopped before entry. The one attempt is accounted for and the launcher copy corrected offline. |
+| ASPECT AMR MPI | Ranks 2/4/8 gated by rank one. |
+| ExoPlaSim | A direct typed observation matches the R27 control and locates the aquaplanet wet-cell overwrite in landini. The experimental patch guards the update by physical land ownership. Six matched short arms pass at 1e-10. Four mixed/cold cases support wet/land endpoints and cold equality. The inner initializer in mixed mode remained outside the probe clock. Annual, arbitrary segmentation and whole-system mass/energy remain unqualified. |
+| Ocean | MOM6 source supports the non-Boussinesq mass-coordinate hypothesis. Binding of independent applied saline increments on the exact closed support is missing. Build, smoke and three mass arms remain gated. NEMO Contract A retains volume/tracer scope. The isolated double-entry ledger retains manufactured scope. |
+| Thermodynamics | Eighteen conditional profiles retain the R27 water reference and R28 cross virials. R29 adds a fixed-profile dry residual diagnostic and a Newtonian bound on top-cap gravitational energy. Full internal cap, coupled humid residual, condensate, geographic ice, and boundary heat/work remain open. |
+| Climate and ice | The dated SOURCE-mapped contract retains both forcing alternatives for review and all eighteen conditional supports. Stellar forcing and the dated region/column join remain unbound. Floating, grounded and geographically unassigned ice alternatives remain independently represented. |
+| Deep | Local 300 K hcp density matches alloy composition and pressure. The 3113.9 ± 58 K fitted hot XRD phase onset remains separate. Hot coexisting EOS and caloric authority, exact dry mantle joins and KLB-1 run data remain open. |
+| History and P3 | R22 six rejections replay independently. The 17 parent branches are retained, and new experimental branches preserve raw support and causal checkpoints. Physical P3, canonical T0, effective core, historical anchors, M01 and WORLD_HISTORY advancement remain gated. |
+
+Supporting thermodynamic source comparisons use the [Morrison cold alloy EOS](https://doi.org/10.1029/2017JB015343), [IAPWS humid-air release](https://iapws.org/technical-guidance/release/SeaAir), [Lemmon et al. dry-air EOS](https://trc.nist.gov/refprop/Documents/Air.pdf) and [CoolProp ideal-gas properties](https://coolprop.org/coolprop/IdealGas.html). The MOM6 preflight references the [governing equations](https://mom6.readthedocs.io/en/main/equations.html) and [forcing API](https://mom6.readthedocs.io/en/main/mom_forcing_type.html).

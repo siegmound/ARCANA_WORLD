@@ -1,3 +1,11 @@
+# R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
+
+La custodia R29 ripristinata contiene 945 file FAIR e 19 file nell’estratto GitHub revisionato. Il receipt registra manifesti, archivi, verifiche e stato LFS.
+
+[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md)
+
+---
+
 # R28 — Scalabilità provider e ammissione fisica — 2026-12-11
 
 Custodia FAIR di 1429 file ed estratto GitHub LFS di 18 file. Manifest FAIR `fcde38d8516de3a1b7ae1f87bb7ffdd24f4f3479bd20901eb2b991311c22abc2`, GitHub `7fc46f131d5f7352514964252a9676439d5c8e7769b9aec3cfde996a83dd6785`. Dodici report coincidono. Il ripristino LFS da cache vuota ha verificato ogni SHA256. Replay scientifico offline registrato nel receipt.

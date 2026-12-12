@@ -1,3 +1,11 @@
+# R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
+
+Verificati baseline, vincoli e trasferimento ASPECT, attribuzione ed endpoint ExoPlaSim, ipotesi MOM6, proprietà locali e gli otto gate R12. Riprodotti sei rifiuti R22, 17 rami parentali, nove rami sperimentali e 156 test dopo ripristino.
+
+[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md)
+
+---
+
 # R28 — Scalabilità provider e ammissione fisica — 2026-12-11
 
 R28 conserva quattro casi ASPECT uniformi, un AMR e due invocazioni ExoPlaSim con parità strumentale esatta. Registra i tentativi di build e audit falliti. Il ledger di massa respinge sei casi negativi e il fixture R22 respinge i suoi sei casi precedenti. Undici storie sperimentali nuove ricercabili e 156 regressioni confermate dopo il ripristino.

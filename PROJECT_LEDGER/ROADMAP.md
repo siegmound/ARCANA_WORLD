@@ -1,3 +1,11 @@
+# R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
+
+R29 vincola le qualificazioni a consumer espliciti del programma a 210 Ma. Il confronto AMR resta sperimentale, il restart ExoPlaSim è qualificato nella finestra corta e il preflight oceanico è parziale. Le dipendenze aperte sono conservate per gli otto domini, con zero anchor e zero avanzamenti storici.
+
+[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md)
+
+---
+
 # R28 — Scalabilità provider e ammissione fisica — 2026-12-11
 
 La matrice uniforme qualifica scalabilità sul dominio manufactured. La cattura AMR completa e l’ammissione fisica restano gate distinti. La chiusura T0 richiede cap, criosfera, termini di miscela e scambi fisici. Deep mantiene autorità separata. Il prodotto resta WORLD_HISTORY causale, interrogabile e selettivamente raffinabile.

@@ -1,3 +1,11 @@
+# R29 — Meccanica adattiva, parità di restart e consumer fisici — 2026-12-12
+
+Per l’AMR, occorre spiegare il difetto del modo di pressione e la trazione debole sulle sottofacce prima della matrice MPI. Per ExoPlaSim restano i gate annuali e di massa/energia. Per MOM6 occorre vincolare sorgenti native indipendenti e supporto chiuso. Per T0 serve l’autorità sulle forzanti datate e sulle proprietà mancanti.
+
+[Chiusura](../docs/arcana/R6_ADAPTIVE_MECHANICS_RESTART_PHYSICAL_READINESS_R29_CLOSURE_20261212.md) · [Receipt](../experiments/r6_t0_r29/receipt.json) · [Ripristino](../experiments/r6_t0_r29/RESTORE.md)
+
+---
+
 # R28 — Scalabilità provider e ammissione fisica — 2026-12-11
 
 Per il prossimo AMR raccogliere vincoli completi di pressione, stati prima e dopo il trasferimento, e trazioni alle sottofacce prima della matrice MPI AMR. Sottoporre a review un contratto circoscritto per l’overwrite di drhs su restart. Per Contract B e P3 servono stati e flussi di massa indipendenti e bilanci fisici simmetrici. Per T0 serve la diagnosi geografica fredda vincolata a SOURCE e la chiusura dei termini energetici mancanti.
