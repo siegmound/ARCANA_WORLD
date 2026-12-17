@@ -1,3 +1,11 @@
+# R32 — Primo avanzamento fisico regionale — 2026-12-18
+
+Per il ritaglio placca 5, vincolare una legge costitutiva di crosta e mantello e i carichi laterali/basali con fonte, intervallo e incertezza. Collegare i campi meccanici a geometria, massa e lavoro, poi congelare il passo a partire dai limiti fisici. Il ramo C028/C029 richiede anche il contatto.
+
+[Chiusura](../docs/arcana/R6_FIRST_WORLD_EVOLUTION_READINESS_R32_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r32/receipt.json) · [Ripristino](../experiments/r6_t0_r32/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/5f99c4498704b2fced92b66b22af0a125d236cc4)
+
+---
+
 # R31 — Geometria conforme, massa nativa e ammissione climatica geografica — 2026-12-12
 
 Il prossimo discriminatore ASPECT riguarda il lift affine e il residuo. Per MOM6, validare il file parametri prima dello smoke. Per SOURCE, qualificare proprietà costiera e importazione nativa prima delle due diagnostiche. I gate R31 restano sovraordinati.

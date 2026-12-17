@@ -1,3 +1,11 @@
+# R32 — Primo avanzamento fisico regionale — 2026-12-18
+
+R32 conserva 174 file FAIR e 13 in GitHub LFS. Il receipt vincola gli SHA256 degli archivi e le identità pubblicate.
+
+[Chiusura](../docs/arcana/R6_FIRST_WORLD_EVOLUTION_READINESS_R32_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r32/receipt.json) · [Ripristino](../experiments/r6_t0_r32/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/5f99c4498704b2fced92b66b22af0a125d236cc4)
+
+---
+
 # R31 — Geometria conforme, massa nativa e ammissione climatica geografica — 2026-12-12
 
 R31 conserva 637 file FAIR e 19 nell’estratto GitHub. I quattro digest e le identità pubblicate sono nel receipt.

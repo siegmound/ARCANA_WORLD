@@ -1,3 +1,11 @@
+# R32 — Primo avanzamento fisico regionale — 2026-12-18
+
+D-024 e P3 mantengono il cammino regionale ShellSet indipendente dai provider estranei ai suoi input. T0 globale B e A_FULL_MANTLE_ADAPTIVE seguono i propri gate. Snapshot e checkpoint regionali dipendono da un T1 accettato.
+
+[Chiusura](../docs/arcana/R6_FIRST_WORLD_EVOLUTION_READINESS_R32_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r32/receipt.json) · [Ripristino](../experiments/r6_t0_r32/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/5f99c4498704b2fced92b66b22af0a125d236cc4)
+
+---
+
 # R31 — Geometria conforme, massa nativa e ammissione climatica geografica — 2026-12-12
 
 R31 aggiorna i consumer senza avanzare il WORLD_HISTORY. Le storie delle risorse restano prime classi. Mesh, checkpoint e coupon hanno autorità distinte dalla raffinazione storica.
