@@ -2,7 +2,7 @@
 
 D-024 e P3 mantengono il cammino regionale indipendente. Il nuovo G4 è qualificato in scope FIXTURE_ONLY con geometria, volumi, stock, lavoro e continuation. Inizializzazione globale B e A_FULL_MANTLE_ADAPTIVE seguono i propri gate.
 
-[Chiusura](../docs/arcana/R6_FIRST_REGIONAL_PHYSICAL_EVOLUTION_R33_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r33/receipt.json) · [Ripristino](../experiments/r6_t0_r33/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/9fd8e48ab8a54ee63cbaa3c7d5d9b99034c98bd2)
+[Chiusura](../docs/arcana/R6_FIRST_REGIONAL_PHYSICAL_EVOLUTION_R33_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r33/receipt.json) · [Ripristino](../experiments/r6_t0_r33/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/9fd8e48ab8a54ee63cbaa3c7d5d9b99034c98bd2) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/4a50fd87689fe5a4d4bc9be97b5f73159bfaa6c4)
 
 ---
 
