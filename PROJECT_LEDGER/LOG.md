@@ -1,3 +1,11 @@
+# R33 — Primo avanzamento fisico regionale — 2026-12-18
+
+R33 ha verificato 44 storie ereditate, sette rapporti offline e la traccia ASPECT ricalcolata. Superate 156 regressioni prima e dopo il ripristino FAIR. Lo stato iniziale MOM6 è stato scritto a tempo zero.
+
+[Chiusura](../docs/arcana/R6_FIRST_REGIONAL_PHYSICAL_EVOLUTION_R33_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r33/receipt.json) · [Ripristino](../experiments/r6_t0_r33/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/9fd8e48ab8a54ee63cbaa3c7d5d9b99034c98bd2)
+
+---
+
 # R32 — Primo avanzamento fisico regionale — 2026-12-18
 
 R32 ha verificato 44 storie ereditate, sette rapporti offline e le matrici costiere. Superate 156 regressioni prima e dopo il ripristino FAIR. Due smoke MOM6 hanno prodotto due esiti distinti senza avviare Contract B.

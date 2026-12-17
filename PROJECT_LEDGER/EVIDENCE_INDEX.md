@@ -1,3 +1,11 @@
+# R33 — Primo avanzamento fisico regionale — 2026-12-18
+
+R33 conserva 217 file FAIR e 13 in GitHub LFS. Il receipt vincola gli SHA256 degli archivi, i tentativi e le identità pubblicate.
+
+[Chiusura](../docs/arcana/R6_FIRST_REGIONAL_PHYSICAL_EVOLUTION_R33_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r33/receipt.json) · [Ripristino](../experiments/r6_t0_r33/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/9fd8e48ab8a54ee63cbaa3c7d5d9b99034c98bd2)
+
+---
+
 # R32 — Primo avanzamento fisico regionale — 2026-12-18
 
 R32 conserva 174 file FAIR e 13 in GitHub LFS. Il receipt vincola gli SHA256 degli archivi e le identità pubblicate.

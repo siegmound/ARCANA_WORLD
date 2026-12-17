@@ -1,3 +1,11 @@
+# R33 — Primo avanzamento fisico regionale — 2026-12-18
+
+R33 seleziona il ritaglio interno della placca 5. G4 manufactured e restart passano; i carichi e la reologia G2/G3 tengono il primo T1 fisico al gate. Traccia ASPECT a flusso compatibile, MOM6 nativo a t=0 verificato. T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_FIRST_REGIONAL_PHYSICAL_EVOLUTION_R33_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r33/receipt.json) · [Ripristino](../experiments/r6_t0_r33/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/9fd8e48ab8a54ee63cbaa3c7d5d9b99034c98bd2)
+
+---
+
 # R32 — Primo avanzamento fisico regionale — 2026-12-18
 
 G1 passa per il ritaglio autentico della placca 5. Il T1 deformante resta bloccato su G2–G4. ASPECT attribuisce il difetto alla traccia affine; MOM6 osserva la geometria orizzontale chiusa a 5×5 e si ferma su HBBL. T0-R-D CLOSED_1_OF_8.

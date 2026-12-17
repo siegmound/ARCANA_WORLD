@@ -1,0 +1,118 @@
+{
+  "campaign": "R6_T0_P1R33_20261218_NEW01",
+  "baseline": {
+    "R32_scientific": "ba8ba8e78d26c684c163bc670d4b46bc2e40dc43",
+    "R32_evidence": "5f99c4498704b2fced92b66b22af0a125d236cc4",
+    "R32_final": "3a0ef4c71da988e008b4475d844fef6956c69cc5",
+    "R32_receipt_sha256": "677ee5e5e8e0a36431a2b63e4181aef765d695046c2bbaab35df8e63a8ff329f",
+    "R32_archives": {
+      "fair": {
+        "root": "R6_T0_P1R32_20261218_NEW01",
+        "manifest_sha256": "1c588b792e7e68cabe63a6a00e20f39343cf4aef3e2d282d7a15f3b08f4ad897",
+        "files": 174,
+        "bytes": 8840621,
+        "exact_inventory_and_every_sha256": true,
+        "archive_sha256": "42a3653548ee89edc28981be32ac32ab6ee8e203ab3506cda6d2ab88804f6e99",
+        "archive_bytes": 4070832
+      },
+      "github": {
+        "root": "R6_T0_P1R32_20261218_NEW01",
+        "manifest_sha256": "286822ec0b1a80e12c71de6ce5f6c1d93db783c07974ab01f4ba4ae046b7e179",
+        "files": 13,
+        "bytes": 61388,
+        "exact_inventory_and_every_sha256": true,
+        "archive_sha256": "9d0fac0179311ec9b66fba5ed79fcb65184d505b81c3ed78999d57ba3ead652b",
+        "archive_bytes": 23481
+      }
+    },
+    "inherited_histories": 44,
+    "inherited_WORLD_HISTORY_advancements": 0
+  },
+  "actual_verdicts": {
+    "regional": "BLOCKED_PHYSICAL_G2_G3_INPUTS",
+    "g4": "PASS_MANUFACTURED_CONSERVATIVE_STEP_AND_RESTART",
+    "ASPECT_offline": "PASS_OFFLINE_ADMISSIBLE_Q2_TRACE",
+    "ASPECT_native": {
+      "serial": null,
+      "mpi": {},
+      "isolated_boundary_plugin": {
+        "driver_sha256": "c18258cf1c9940872ee80aeaaaf847bd84e1ae21146814796566ccd63096ab56",
+        "isolated_source_sha256": "2c23c3d7c747d6cd52cfd818ea543b9af5f86c2b3b0e33c6f518bd9f148b1c12",
+        "parent_boundary_source_sha256": "8a00239745dbdc23aaa207ca40d8813d1085aee8abdf96f0a6e221d10d98d38f",
+        "table_rows": 608,
+        "implementation": "Only the benchmark boundary callback on the 187-cell target changes."
+      },
+      "serial_authority_bound": false
+    },
+    "MOM6_initial": "PASS_R33_NATIVE_ZERO_EVOLUTION_INITIAL_STATE",
+    "MOM6_Contract_B": "BLOCKED_OR_FAILED",
+    "climate": "PASS_CONSERVATIVE_TILE_COUPON__NATIVE_GEOGRAPHIC_IMPORT_BLOCKED"
+  },
+  "initial_eligible_regional_T0": null,
+  "dt_s": null,
+  "physical_T1": null,
+  "continuation": "BLOCKED_NO_ACCEPTED_T1",
+  "scoped_regressions": {
+    "before_restore": 156,
+    "after_FAIR_restore": 156,
+    "restored_log_sha256": "dea9ea723e4b70661cf488daa56b9413f2f32325887e108c5e08737b70f1bc2b"
+  },
+  "resource_and_attempts_sha256": "0f08610848cea0c0de6e08a01ad09a4b3cf26856d38f2f9b81eb1808742d69e3",
+  "retained_delivery_allocated_bytes_at_receipt": 215642112,
+  "replay": {
+    "inventory": {
+      "root": "R6_T0_P1R33_20261218_NEW01",
+      "manifest_sha256": "685a272c7b287820106c10119acea5a1a0456b90ef8bc92d91c14ba63a29988e",
+      "files": 217,
+      "bytes": 33833808,
+      "exact_inventory_and_every_sha256": true
+    },
+    "byte_identical_reports": 7,
+    "trace_independently_recomputed": true,
+    "matches": {
+      "baseline.json": "a841d5dda6426c5dcc358118ec289e8985f5a44d83a5a89399078fc98f00c9dd",
+      "physical_inputs.json": "c868f9a240acc6ef664eca96c457e00da15ed23610929f1e815419f05a787d6b",
+      "launch.json": "ffa12a97906d1e6325dbcf295b9086d03b3f7b0c1a775da04d14fa0d0a5d442a",
+      "material_fixture.json": "9b659bbb69db40b8c46401d8d16069189876d99fc3f73a4087d8b8e9e1927c72",
+      "coastal.json": "7557e99b9139ce24a6d6df0f6a17048e4af266636a1cfbc62a2dbd5968d83742",
+      "history.json": "77ae4a1d797b94cf9a09f11f6eb013ff199d39282a1f6a5ba1f242da8496497a",
+      "mom6.json": "9dd066c1ece305f436d1b9192c77b9744120af963482bfb5d245ff69dcf646b4",
+      "aspect.json": "c8e722f960c79f1b513b053e34dd32afe5c2dcca16d3fae23a48170ac64f473d"
+    },
+    "histories": 44
+  },
+  "archives": {
+    "fair": {
+      "root": "R6_T0_P1R33_20261218_NEW01",
+      "manifest_sha256": "685a272c7b287820106c10119acea5a1a0456b90ef8bc92d91c14ba63a29988e",
+      "files": 217,
+      "bytes": 33833808,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "10a792501bda179d07f74b950a943ffb16edcbdcc33b02d2ebb780df353d6ce3",
+      "archive_bytes": 9161874
+    },
+    "github": {
+      "root": "R6_T0_P1R33_20261218_NEW01",
+      "manifest_sha256": "3c737d4d8348a2084835bcd4839b979ef7d373c67b157f759fc5e1964b3f78c1",
+      "files": 13,
+      "bytes": 34460,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "02add687025ee67342096174ddbe6f5ccd7b703fe37b2e3924b8aa5a57508985",
+      "archive_bytes": 13571
+    }
+  },
+  "evidence_commit": "9fd8e48ab8a54ee63cbaa3c7d5d9b99034c98bd2",
+  "publication_authority": {
+    "user_instruction": "Publish actual scientific results, runtime identities, evidence, replay commands and updated ledger.",
+    "repository": "siegmound/ARCANA_WORLD",
+    "evidence_branch": "evidence/r6-t0-p1r33-20261218-new01",
+    "scientific_branch": "r6/g36r2-fair-repair-20261127",
+    "exact_public_members": 13,
+    "FAIR_local_only": true
+  },
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": "CLOSED_1_OF_8",
+  "M01": 0,
+  "WORLD_HISTORY_advances": 0,
+  "remote_publication": "AWAITING_REMOTE_VERIFICATION"
+}

@@ -1,3 +1,11 @@
+# R33 — Primo avanzamento fisico regionale — 2026-12-18
+
+Vincolare una legge di resistenza locale crosta/mantello e i carichi al taglio e alla base, con proprietà fisica del termine GPE, incertezza e scadenza. Derivare il passo fisico dall'intervallo ammesso e riusare l'aggiornamento e il checkpoint R33.
+
+[Chiusura](../docs/arcana/R6_FIRST_REGIONAL_PHYSICAL_EVOLUTION_R33_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r33/receipt.json) · [Ripristino](../experiments/r6_t0_r33/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/9fd8e48ab8a54ee63cbaa3c7d5d9b99034c98bd2)
+
+---
+
 # R32 — Primo avanzamento fisico regionale — 2026-12-18
 
 Per il ritaglio placca 5, vincolare una legge costitutiva di crosta e mantello e i carichi laterali/basali con fonte, intervallo e incertezza. Collegare i campi meccanici a geometria, massa e lavoro, poi congelare il passo a partire dai limiti fisici. Il ramo C028/C029 richiede anche il contatto.
