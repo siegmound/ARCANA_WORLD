@@ -2,7 +2,7 @@
 
 G1 passa per il ritaglio autentico della placca 5. Il T1 deformante resta bloccato su G2–G4. ASPECT attribuisce il difetto alla traccia affine; MOM6 osserva la geometria orizzontale chiusa a 5×5 e si ferma su HBBL. T0-R-D CLOSED_1_OF_8.
 
-[Chiusura](../docs/arcana/R6_FIRST_WORLD_EVOLUTION_READINESS_R32_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r32/receipt.json) · [Ripristino](../experiments/r6_t0_r32/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/5f99c4498704b2fced92b66b22af0a125d236cc4)
+[Chiusura](../docs/arcana/R6_FIRST_WORLD_EVOLUTION_READINESS_R32_CLOSURE_20261218.md) · [Receipt](../experiments/r6_t0_r32/receipt.json) · [Ripristino](../experiments/r6_t0_r32/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/5f99c4498704b2fced92b66b22af0a125d236cc4) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/ba8ba8e78d26c684c163bc670d4b46bc2e40dc43)
 
 ---
 
