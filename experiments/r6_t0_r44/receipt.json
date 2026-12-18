@@ -18,11 +18,39 @@
   "verification_sha256": "9e4e937fc412286376ea61ae98e46814276aaf65509d12f7715117bb8655a93b",
   "regression": {
     "local": 156,
-    "writer": 3
+    "writer": 3,
+    "remote": 156,
+    "writer_remote": 3
   },
-  "remote_publication": "AWAITING_EVIDENCE_SEAL",
+  "remote_publication": "PASS_INDEPENDENT_RESTORE",
   "CANON_R_G_SCOPE": "PASS",
   "T0-R-D": "CLOSED_1_OF_8",
   "WORLD_HISTORY_advances": 0,
-  "M01": 0
+  "M01": 0,
+  "scientific_commit": "541a281dfdfda3c02c8518921230e791a9adabfb",
+  "evidence_commit": "a6375c9c44945235fed96b69b187f4bc15be5b3c",
+  "archives": {
+    "fair": {
+      "root": "R6_T0_P1R44_20261218_NEW01",
+      "manifest_sha256": "5936facc6221b2a1d2d2ef0ed3d44c07ae1f68f9b19bdb0aaddbc9fadf6e1c9c",
+      "files": 11509,
+      "bytes": 36138741933,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "25b5d877e9d18e661b0b41cdfe43eb62849f2ec218766549579013f8a35fb7b9",
+      "archive_bytes": 36057115331
+    },
+    "github": {
+      "root": "R6_T0_P1R44_20261218_NEW01",
+      "manifest_sha256": "c3ab1fcc1d8c549b3d029d3a48f0e88a99b7b19bc8e71399eb5f89743e71cac2",
+      "files": 43,
+      "bytes": 11807139,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "aaa11f836d71a199efb16910145972b113987deb8cd490e0c946c372c6166db4",
+      "archive_bytes": 2717821
+    }
+  },
+  "custody_allocated_bytes": 403375050752,
+  "physical_archive_allocated_bytes": 32788049920,
+  "publication_recovery": "Initial clean clone lacked local Git LFS filters; a second fresh clone verified empty cache, installed local LFS filters, pulled and checked out, then passed all SHA, replay and regression checks. Original published evidence unchanged.",
+  "user_requested_stop": true
 }

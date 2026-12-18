@@ -21,3 +21,5 @@ viewer_delivery_manifest.json and provider_r44.py with common commit markers.
 Data on an unavailable clock has UNKNOWN authority. Restore does not advance
 physical time or promote canonical WORLD_HISTORY. The recorded final
 checkpoint is the starting point for a future, independently authorized continuation.
+
+For a fresh GitHub evidence clone, verify the initially empty LFS object cache, then run git lfs install --local, git lfs pull, git lfs checkout and git lfs fsck before checking SHA256SUMS and the exact archive manifest. The first remote clone without local LFS filters retained the pointer. The corrected fresh clone passed all checks.

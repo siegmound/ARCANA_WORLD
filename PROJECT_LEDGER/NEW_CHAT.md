@@ -1,8 +1,9 @@
-# R44 — Conditional SOURCE continuation — 2026-12-18
+# R44 — Chiusura e pubblicazione verificata — 2026-12-19
 
-PARTIAL_SUCCESSOR_QUALIFIED_LAST_ACCEPTED_ANCHOR, 33191.195442764991 Julian years, 44 new anchors, three viscosity modes, stop TIME_OR_RESOURCE_STOP. Real final checkpoint r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be. SOURCE renewal and shared continuum authorized conditionally. Physical rift state UNKNOWN. All inherited 105 anchors and 44 histories preserved, exact R43-S causal storage and independent replay verified. CANON_R_G_SCOPE PASS, T0-R-D CLOSED_1_OF_8, WORLD_HISTORY/M01 = 0. Scientific closure pending evidence publication.
+PARTIAL_SUCCESSOR_QUALIFIED_LAST_ACCEPTED_ANCHOR; 33191.195442764991 anni cumulativi. Arresto sicuro su richiesta dell'autore. Checkpoint r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be, 44 nuovi checkpoint, 149 complessivi, tre rami conservati. P03/P09 continuum condizionale e precedenti crossing preservati, modello per coppia ratificato e qualificato. Risultati scientifici 541a281dfdfda3c02c8518921230e791a9adabfb, evidenza Git LFS a6375c9c44945235fed96b69b187f4bc15be5b3c, FAIR locale 11509 file, estratto GitHub 43 file. Ripristino indipendente PASS e 156 regressioni remote. Nessuna ulteriore esecuzione fisica in corso o autorizzata dalla richiesta di arresto. CANON_R_G_SCOPE PASS, T0-R-D CLOSED_1_OF_8, WORLD_HISTORY/M01 = 0.
 
 - docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R44_20261218.md
+- docs/arcana/R6_R44_PERFORMANCE_DIAGNOSIS_20261218.md
 - experiments/r6_t0_r44/receipt.json
 - experiments/r6_t0_r44/RESTORE.md
 
