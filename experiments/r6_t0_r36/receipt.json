@@ -1,0 +1,86 @@
+{
+  "campaign": "R6_T0_P1R36_20261218_NEW01",
+  "baseline": {
+    "R35_local_commit": "27c8727fe1b8c0018f376cd24778c79323c59a24",
+    "archive": {
+      "root": "R6_T0_P1R35_20261218_NEW01",
+      "manifest_sha256": "83f6d260d9802be0d2e685462d203ac130eb371ba0efbfa3f2de33efa08c9f8c",
+      "files": 207,
+      "bytes": 39468975,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "3857db71b7e56ae523a1c2eea5923c85b25993768cca1e28eb5da87ba0f0d600",
+      "archive_bytes": 5639369
+    }
+  },
+  "verdicts": {
+    "mechanical": "PASS_6_OF_6_CONDITIONAL_NONLINEAR",
+    "R35_bounded_constitutive": "FAIL_5_PERCENT_GATE",
+    "raw_alternative": "PASS_MATHEMATICAL_5_PERCENT_GATE",
+    "physical_material_domain": "FAIL_SOURCE_BACKED_CONSTITUTIVE_DOMAIN",
+    "physical_T0": "BLOCKED",
+    "ASPECT": "R35_FAIL_PRESERVED",
+    "MOM6": "R34_CONTRACT_B_PASS_PRESERVED",
+    "ExoPlaSim": "R35_2_OF_2_MANUFACTURED_PASS_PRESERVED"
+  },
+  "actual_executions": {
+    "nonlinear_diagnostic": 6,
+    "independent_numerical_replay": 6,
+    "manufactured": 2,
+    "native_provider_invocations": 0,
+    "physical_T0_T1": 0,
+    "physical_T1_T2": 0
+  },
+  "reports": {
+    "contract": "d192052a3420817f60a03dc70ad5b2dec83f3755caafd18e4175fe4518276234",
+    "authority": "49ac88113119f28edd73c285ba6e839621818bb0eea590034c0f3f714295999d",
+    "nonlinear": "4e328a4cc098b7fe51c79c53a9484c285161a819423d5e3c43b0192c227828bf",
+    "adjudication": "aeb18fc3fba2aecbc7be12b558f97723242f7ed95e3cf17a2670d91b9a604910",
+    "transfer": "d1342db661c536866f0c356708d19ac44a8b1735420cf5ec22fa134b6a38201a",
+    "history": "77ae4a1d797b94cf9a09f11f6eb013ff199d39282a1f6a5ba1f242da8496497a",
+    "replay_contract": "26d92e7137f1dfecafaa3f2ba4754e6379ae65697e9aacf1bc532552e0249bcb",
+    "iteration_independent": "19268654444c9ac301487f4a3136d4b4cdf5e9f5401452364fa7bfc19acad13e"
+  },
+  "runtime": {
+    "solver_sha256": "f5f76b86197eb50528b55464d7d1863f7a2772b0082e3ed13c92ec2f106aa30a",
+    "python_sha256": "5eba938ac367a3d37b143678b0e8c3fe867aa4e83118529a4e037ed514f0b00f",
+    "numpy": "2.5.3",
+    "budget": {
+      "parent_cases": 6,
+      "manufactured_cases": 1,
+      "wall_s": 600,
+      "virtual_memory_GiB": 16,
+      "CPU": 1
+    }
+  },
+  "replay": {
+    "offline_byte_identical_reports": 2,
+    "all_iteration_mechanical_residuals_identical": true,
+    "source_snapshot": "PASS",
+    "R35_parent": "PASS",
+    "numerical_results_exactly_replayed": true,
+    "inherited_histories": 44
+  },
+  "regressions": {
+    "before_restore": 156,
+    "after_restore": 156,
+    "restored_log_sha256": "bdaa17052317edfc4c96bf9125bf94bcfd9a3f4f5d8e755cf64829a3c64c4fe7"
+  },
+  "archive": {
+    "root": "R6_T0_P1R36_20261218_NEW01",
+    "manifest_sha256": "44c6e77d6b9f450e1c6f22190db53df0a6fcc47ce7536e1d5209c076d88eca95",
+    "files": 23,
+    "bytes": 14422643,
+    "exact_inventory_and_every_sha256": true,
+    "archive_sha256": "2af498e42b084b44fb5bfcff1d70d019ae7c0601c76f39738886efd7faf94529",
+    "archive_bytes": 698712
+  },
+  "publication": "LOCAL_ONLY",
+  "physical_T0_admitted": false,
+  "physical_dt_s": null,
+  "physical_T1": null,
+  "physical_T2": null,
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": "CLOSED_1_OF_8",
+  "M01": 0,
+  "WORLD_HISTORY_advances": 0
+}

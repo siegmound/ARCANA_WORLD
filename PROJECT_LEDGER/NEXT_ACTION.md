@@ -1,3 +1,11 @@
+# R36 — Qualifica costitutiva nonlineare — 2026-12-18
+
+Conservare il forcing isostatico ratificato. Calibrare inviluppo quarzo freddo e transizione 560–700 MPa, fugacità e fasi, più meccanismo olivina-portante al tasso risultante con granulometria. Dichiarare la massa di riferimento iniziale. Ripetere l'operatore ammesso entro il gate 5% e derivare il passo fisico.
+
+[Chiusura](../docs/arcana/R6_NONLINEAR_CONSTITUTIVE_CLOSURE_R36_20261218.md) · [Receipt](../experiments/r6_t0_r36/receipt.json)
+
+---
+
 # R35 — Inizializzazione fisica originale — 2026-12-18
 
 Decisione sul modello isostatico con mantello fermo, quarzo-portante umido e olivina-portante secco. Qualificare la legge nonlineare, la fugacità e le fasi sulla finestra osservata; derivare il passo fisico. Integrare gli stock climatici nel restart e nei processi superficiali nativi.

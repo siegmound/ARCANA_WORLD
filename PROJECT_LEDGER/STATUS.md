@@ -1,3 +1,11 @@
+# R36 — Qualifica costitutiva nonlineare — 2026-12-18
+
+R36 qualifica sei soluzioni nonlineari diagnostiche e i rispettivi replay. Meccanica PASS, limite R35 FAIL costitutivo, raw PASS matematico con dominio fisico FAIL. T0 fisico, Δt, T1/T2 assenti. T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_NONLINEAR_CONSTITUTIVE_CLOSURE_R36_20261218.md) · [Receipt](../experiments/r6_t0_r36/receipt.json)
+
+---
+
 # R35 — Inizializzazione fisica originale — 2026-12-18
 
 R35 esegue quattro soluzioni meccaniche condizionali sul padre 4×4 della placca 5. Bilanci PASS, fit costitutivo nonlineare FAIL. ExoPlaSim due prove native manufactured PASS sui post; T1 fisico assente. T0-R-D CLOSED_1_OF_8.

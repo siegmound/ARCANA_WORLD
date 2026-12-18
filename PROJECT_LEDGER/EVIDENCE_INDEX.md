@@ -1,3 +1,11 @@
+# R36 — Qualifica costitutiva nonlineare — 2026-12-18
+
+R36 conserva 23 file FAIR in custodia locale, manifest 44c6e77d6b9f450e1c6f22190db53df0a6fcc47ce7536e1d5209c076d88eca95. Receipt con SHA256, esiti, identità e replay locale.
+
+[Chiusura](../docs/arcana/R6_NONLINEAR_CONSTITUTIVE_CLOSURE_R36_20261218.md) · [Receipt](../experiments/r6_t0_r36/receipt.json)
+
+---
+
 # R35 — Inizializzazione fisica originale — 2026-12-18
 
 R35 conserva 207 file FAIR in custodia locale, manifest 83f6d260d9802be0d2e685462d203ac130eb371ba0efbfa3f2de33efa08c9f8c. Receipt con SHA256, esiti e identità. Nessuna pubblicazione R35.

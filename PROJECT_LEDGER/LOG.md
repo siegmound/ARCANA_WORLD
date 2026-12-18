@@ -1,3 +1,11 @@
+# R36 — Qualifica costitutiva nonlineare — 2026-12-18
+
+Sei casi nonlineari e sei replay, due manufactured, zero invocazioni fisiche e zero nuovi provider. Verificati 44 storie ereditate, storie iterative identiche, due report offline da FAIR e 156 regressioni prima e dopo ripristino.
+
+[Chiusura](../docs/arcana/R6_NONLINEAR_CONSTITUTIVE_CLOSURE_R36_20261218.md) · [Receipt](../experiments/r6_t0_r36/receipt.json)
+
+---
+
 # R35 — Inizializzazione fisica originale — 2026-12-18
 
 Quattro soluzioni diagnostiche, un build ExoPlaSim e due run manufactured. 44 storie ereditate, sei replay byte-identici e 156 regressioni prima e dopo ripristino. Zero T1, M01 e WORLD_HISTORY.

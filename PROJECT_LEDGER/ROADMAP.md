@@ -1,3 +1,11 @@
+# R36 — Qualifica costitutiva nonlineare — 2026-12-18
+
+Il padre R35 fornisce condizioni meccaniche nonlineari condizionali al patch centrale. L'ammissione fisica richiede validità P–T–stress–tasso. D-024 e P1-B attivi. MOM6 Contract B e clima manufactured PASS preservati, ASPECT FAIL preservato.
+
+[Chiusura](../docs/arcana/R6_NONLINEAR_CONSTITUTIVE_CLOSURE_R36_20261218.md) · [Receipt](../experiments/r6_t0_r36/receipt.json)
+
+---
+
 # R35 — Inizializzazione fisica originale — 2026-12-18
 
 Il padre ridotto fornisce condizioni meccaniche condizionali al ritaglio centrale. D-024 e P1-B restano in vigore. ASPECT FAIL attribuito al contributo viscoso, MOM6 Contract B R34 PASS preservato.
