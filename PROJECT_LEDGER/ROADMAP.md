@@ -1,3 +1,11 @@
+# R37 — Primo T2 regionale — 2026-12-18
+
+Primo cammino regionale P1-B fisico di breve durata nella costruzione SOURCE_CALIBRATED_ORIGINAL_ARCANA. Elasticità analoga, creep composito, memoria di stress e coordinate co-moventi. D-024 resta attivo, gate globali indipendenti.
+
+[Chiusura](../docs/arcana/R6_PHYSICAL_REGIME_AND_FIRST_REGIONAL_T2_R37_20261218.md) · [Receipt](../experiments/r6_t0_r37/receipt.json) · [Evidenze Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/147104ff05bb3f948dbec645df085422d38f1a45)
+
+---
+
 # R36 — Qualifica costitutiva nonlineare — 2026-12-18
 
 Il padre R35 fornisce condizioni meccaniche nonlineari condizionali al patch centrale. L'ammissione fisica richiede validità P–T–stress–tasso. D-024 e P1-B attivi. MOM6 Contract B e clima manufactured PASS preservati, ASPECT FAIL preservato.

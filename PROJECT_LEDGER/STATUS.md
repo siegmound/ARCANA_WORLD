@@ -1,3 +1,11 @@
+# R37 — Primo T2 regionale — 2026-12-18
+
+R37 PASS primo T0→T1→T2 fisico regionale del modello viscoelastico ratificato. Due passi da 6,66824868967026 s, T2 a 13,33649737934052 s. Riavvio effettivo identico alla continuazione. R36 viscoso FAIL fisico preservato. T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_PHYSICAL_REGIME_AND_FIRST_REGIONAL_T2_R37_20261218.md) · [Receipt](../experiments/r6_t0_r37/receipt.json) · [Evidenze Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/147104ff05bb3f948dbec645df085422d38f1a45)
+
+---
+
 # R36 — Qualifica costitutiva nonlineare — 2026-12-18
 
 R36 qualifica sei soluzioni nonlineari diagnostiche e i rispettivi replay. Meccanica PASS, limite R35 FAIL costitutivo, raw PASS matematico con dominio fisico FAIL. T0 fisico, Δt, T1/T2 assenti. T0-R-D CLOSED_1_OF_8.

@@ -1,3 +1,11 @@
+# R37 — Primo T2 regionale — 2026-12-18
+
+R37 conserva 61 file FAIR e 13 rapporti di estratto Git LFS. Receipt vincola SHA256, storia, T0/T1/T2 e verifica indipendente.
+
+[Chiusura](../docs/arcana/R6_PHYSICAL_REGIME_AND_FIRST_REGIONAL_T2_R37_20261218.md) · [Receipt](../experiments/r6_t0_r37/receipt.json) · [Evidenze Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/147104ff05bb3f948dbec645df085422d38f1a45)
+
+---
+
 # R36 — Qualifica costitutiva nonlineare — 2026-12-18
 
 R36 conserva 23 file FAIR in custodia locale, manifest 44c6e77d6b9f450e1c6f22190db53df0a6fcc47ce7536e1d5209c076d88eca95. Receipt con SHA256, esiti, identità e replay locale.

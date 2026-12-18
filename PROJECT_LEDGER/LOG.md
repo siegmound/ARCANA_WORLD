@@ -1,3 +1,11 @@
+# R37 — Primo T2 regionale — 2026-12-18
+
+R37 ha verificato l'attribuzione R36, eseguito prestress elastico, due transizioni fisiche isolate, replay continuo, quattro mezzi passi e due passi di inviluppo superiore. 44 storie ereditate, nuova storia regionale e tre checkpoint, 156 regressioni prima e dopo FAIR.
+
+[Chiusura](../docs/arcana/R6_PHYSICAL_REGIME_AND_FIRST_REGIONAL_T2_R37_20261218.md) · [Receipt](../experiments/r6_t0_r37/receipt.json) · [Evidenze Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/147104ff05bb3f948dbec645df085422d38f1a45)
+
+---
+
 # R36 — Qualifica costitutiva nonlineare — 2026-12-18
 
 Sei casi nonlineari e sei replay, due manufactured, zero invocazioni fisiche e zero nuovi provider. Verificati 44 storie ereditate, storie iterative identiche, due report offline da FAIR e 156 regressioni prima e dopo ripristino.

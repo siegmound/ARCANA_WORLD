@@ -1,3 +1,11 @@
+# R37 — Primo T2 regionale — 2026-12-18
+
+Conservare T2 isolato e i tre checkpoint. Prima di ampliare il dominio temporale occorre ricalcolare proprietà, meccanismi, validità, forcing ed errori. Nessuna promozione WORLD_HISTORY o M01.
+
+[Chiusura](../docs/arcana/R6_PHYSICAL_REGIME_AND_FIRST_REGIONAL_T2_R37_20261218.md) · [Receipt](../experiments/r6_t0_r37/receipt.json) · [Evidenze Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/147104ff05bb3f948dbec645df085422d38f1a45)
+
+---
+
 # R36 — Qualifica costitutiva nonlineare — 2026-12-18
 
 Conservare il forcing isostatico ratificato. Calibrare inviluppo quarzo freddo e transizione 560–700 MPa, fugacità e fasi, più meccanismo olivina-portante al tasso risultante con granulometria. Dichiarare la massa di riferimento iniziale. Ripetere l'operatore ammesso entro il gate 5% e derivare il passo fisico.

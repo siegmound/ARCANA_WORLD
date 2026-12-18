@@ -1,0 +1,87 @@
+{
+  "campaign": "R6_T0_P1R37_20261218_NEW01",
+  "baseline": "36a034dad2738a6f33f6ea7b46c08d40a8d46012",
+  "physical_status": "PASS_REGIONAL_AUTHORIAL_MODEL_T2",
+  "physical_model": "ratified short-time regional viscoelastic",
+  "T0": "r6checkpoint_12d0f58af54b6151f287a5d65bc0d59b71741df0196411d5874d304138406b90",
+  "T1": "r6checkpoint_16d766c470e2fbfe34abac4cdd783fbc286438a8242fa4427359a9096c5c6839",
+  "T2": "r6checkpoint_99d530077bb531e5c92e8988bd4e044d339dccbb9603ffd3356e422b102b468c",
+  "timestep_s": 6.66824868967026,
+  "final_clock_s": 13.33649737934052,
+  "new_history_id": "r6hist_74a727260b5eee581ebff0d1ef76b1c7728ebf20145f1dda24b157f6d8390a4e",
+  "new_branch_id": "r6branch_3221ca9048b8eb8e7b4c410fd29fb670f4e7bb2588c7ab662595c415cb2653eb",
+  "continuous_vs_restart_exact": true,
+  "R36_negative_physical_result_preserved": true,
+  "physical_admission": "SHORT_TIME_REGIONAL_ONLY",
+  "actual_executions": {
+    "nonlinear_R36_repetition": 0,
+    "elastic_diagnostic": 1,
+    "T0_T1": 1,
+    "T1_T2": 1,
+    "continuous_replay_steps": 2,
+    "half_steps": 4,
+    "upper_envelope_steps": 2,
+    "pre_T0_setup_failure": 1,
+    "new_ASPECT_MOM6_ExoPlaSim": 0
+  },
+  "reports": {
+    "regimes": "baef41cd5e298977ba8b907ef1fe0b13af70a1579bf7bda8a2199a0d3c27e0d7",
+    "composite_map": "1ee27c5f39fd3c4e5803ded45d74c291c7c9de9f74c10d4b650356b9d4709d71",
+    "elastic_diagnostic": "01e2be698c2d74d146274f9245bcece9c18c974569135be78b3a787300ff16c0",
+    "physical_contract": "e10c54f976bdde2d177f9ace46fa2e2680664259ab29567b6a23b200ba0d7a82",
+    "launch_contract": "ba086ec056be03195f1eae35562abdd2a5d7098cbd3d50e919a8b1ee1e87ed6b",
+    "physical_result": "71d1072c2888fefa8715e65badca4bcc8c1f70f8e17f4151aad8d5cf56fdf154",
+    "physical_independent": "327d93c5c6e60784feffda357e742621281292b894849e7c78864db97a6c5c74",
+    "fixture": "4f48870a97eebc763b34c65d167b4f60b8e7c00aaec4568c756870b3a765f8ec",
+    "history": "6fd915eeb50e2635f7967fd33e5dd0182cafe2973890e494ec240e2fd2601082",
+    "authority": "38bf7823b4ee1c34b91949d9e7d12a28111e255609730906a824d5ff51508648"
+  },
+  "replay": {
+    "inventory": {
+      "root": "R6_T0_P1R37_20261218_NEW01",
+      "manifest_sha256": "52a2935da6de6dd287882ae3b71ff4676c4e733f96e3da309a6a2a77a65372ee",
+      "files": 13,
+      "bytes": 29680,
+      "exact_inventory_and_every_sha256": true
+    },
+    "physical_T2_independent_reproduced": true,
+    "physical_report_byte_identical": true,
+    "inherited_histories": 44,
+    "new_regional_histories": 1,
+    "new_checkpoint_count": 3,
+    "canonical": false,
+    "continuous_vs_restart_exact": true,
+    "physical_T2": "r6checkpoint_99d530077bb531e5c92e8988bd4e044d339dccbb9603ffd3356e422b102b468c"
+  },
+  "regressions": {
+    "before_restore": 156,
+    "after_FAIR_restore": 156,
+    "restored_log_sha256": "5f75f7ac7f8d87ffa62ae1e174597f7b8662e6c83523934bd1b89bacd95cc504"
+  },
+  "archives": {
+    "fair": {
+      "root": "R6_T0_P1R37_20261218_NEW01",
+      "manifest_sha256": "158ee270e1d3b56a18ea784be7c618ac987338ab9f5cd4ec2d14eb7df3952010",
+      "files": 61,
+      "bytes": 30262914,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "dcd013af3ec0b625ab9c6d219ed86c27050851cefbd2eb0ee019aba1e27222ad",
+      "archive_bytes": 3891313
+    },
+    "github": {
+      "root": "R6_T0_P1R37_20261218_NEW01",
+      "manifest_sha256": "52a2935da6de6dd287882ae3b71ff4676c4e733f96e3da309a6a2a77a65372ee",
+      "files": 13,
+      "bytes": 29680,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "0491bf38aa59c219f59e8d91ce03d665a7da42382a99d117aa5d4dd973ec95b5",
+      "archive_bytes": 13034
+    }
+  },
+  "evidence_commit": "147104ff05bb3f948dbec645df085422d38f1a45",
+  "remote_publication": "AWAITING_REMOTE_VERIFICATION",
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": "CLOSED_1_OF_8",
+  "M01": 0,
+  "WORLD_HISTORY_advances": 0
+}
