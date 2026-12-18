@@ -15,7 +15,8 @@ BLOCK_BYTES = 8 * 1024 * 1024
 CODECS = (("raw", 1), ("shuffle", 6), ("xor_shuffle", 6))
 
 class RestartWriter:
-    def __init__(self, root, readonly=False):
+    def __init__(self, root, readonly=False, codecs=CODECS):
+        self.codecs=tuple(codecs)
         self.root = Path(root)
         self.archive = CausalArchive(self.root / "causal", max_depth=4, readonly=readonly)
 
@@ -74,10 +75,10 @@ class RestartWriter:
                         part = bytes(raw[offset:offset+stride])
                         parent_key = None
                         parent_raw = None
-                        if compatible and i < len(prior["chunks"]) and prior["chunks"][i]["bytes"] == len(part):
+                        if compatible and i < len(prior["chunks"]) and prior["chunks"][i]["bytes"] == len(part) and self.archive.db.execute("select 1 from objects where digest=?",(digest(part),)).fetchone() is None:
                             parent_key = prior["chunks"][i]["sha256"]
                             parent_raw = self.archive.read_block(parent_key)
-                        key, _ = self.archive.put(part, width, CODECS, parent_key, parent_raw)
+                        key, _ = self.archive.put(part, width, self.codecs, parent_key, parent_raw)
                         if self.archive.read_block(key) != part:
                             raise ValueError("restart readback bytes differ")
                         blocks.append({"sha256": key, "bytes": len(part)})
