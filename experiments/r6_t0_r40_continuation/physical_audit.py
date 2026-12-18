@@ -106,7 +106,7 @@ def main(work,out,index=None):
     previous=records[0];record=records[index]
     # Audit source R40 and R39 archive identities before reading the new
     # isolated physical history.
-    base=work.parent.parent
+    base=Path(__file__).resolve().parents[2].parent
     r40=base/"ARCANA_R6_T0_R40_DELIVERY_NEW01/fair-fresh-restore/R6_T0_P1R40_20261218_NEW01"
     receipt=read(Path(__file__).resolve().parents[1]/"r6_t0_r40/receipt.json")
     assert archive_verify(r40)["manifest_sha256"]==receipt["archives"]["fair"]["manifest_sha256"]

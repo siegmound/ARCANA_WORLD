@@ -1,3 +1,11 @@
+# R40 — Dieci anni fisici globali — 2026-12-18
+
+Prima evoluzione fisica globale sperimentale di dieci anni su SOURCE e operatore Maxwell-plastico a LAB termica. Proiezioni computazionali condizionali 100/1000/10000 anni e architettura a payload verificati. Modello globale canonico ancora aperto.
+
+[Chiusura](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md) · [Receipt](../experiments/r6_t0_r40_continuation/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/6e9e7b013b93cfb360ba3ce0aca029e061b30370)
+
+---
+
 # R40 — Primo anno fisico globale — 2026-12-18
 
 Modello globale di membrana Maxwell-plastica con LAB termica, GPE conservativa e supporto basale diffuso. Evoluzione fisica sperimentale di un anno verificata, obiettivo dieci anni in corso.

@@ -1,3 +1,11 @@
+# R40 — Dieci anni fisici globali — 2026-12-18
+
+Conservare il checkpoint decennale e le incertezze cumulative. Qualificazione predittiva globale, contatti discreti, trasporto di fusione e regimi oltre il decennio richiedono estensione governata. Nessuna promozione WORLD_HISTORY o M01.
+
+[Chiusura](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md) · [Receipt](../experiments/r6_t0_r40_continuation/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/6e9e7b013b93cfb360ba3ce0aca029e061b30370)
+
+---
+
 # R40 — Primo anno fisico globale — 2026-12-18
 
 Proseguire dal checkpoint annuale effettivo con rivalutazione termica al midpoint, rami di sensibilità e verifica cumulativa. Nessuna promozione WORLD_HISTORY o M01.
