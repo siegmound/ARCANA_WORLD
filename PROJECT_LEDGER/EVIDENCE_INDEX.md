@@ -2,7 +2,7 @@
 
 R38 conserva 109 file FAIR e 13 file revisionati via Git LFS. Receipt vincola gli SHA256, le identità e lo stato della pubblicazione.
 
-[Chiusura](../docs/arcana/R6_ADAPTIVE_TEMPORAL_CONTINUATION_R38_20261218.md) · [Receipt](../experiments/r6_t0_r38/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/05189abf8029ccf59f0c68d6414f3f40d84a2648)
+[Chiusura](../docs/arcana/R6_ADAPTIVE_TEMPORAL_CONTINUATION_R38_20261218.md) · [Receipt](../experiments/r6_t0_r38/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/05189abf8029ccf59f0c68d6414f3f40d84a2648) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/1ba66cceb9704e164d8cf3ae0fb77e3295595608)
 
 ---
 
