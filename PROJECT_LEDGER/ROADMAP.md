@@ -1,3 +1,11 @@
+# R34 — Chiusura fisica accoppiata — 2026-12-18
+
+Preservare P1-B e SOURCE_CALIBRATED_ORIGINAL_ARCANA. G4 manufactured e restart ripetuti. Il PASS MOM6 è locale alla colonna di Contract B. Il clima geografico e l'evoluzione regionale hanno gate propri.
+
+[Chiusura](../docs/arcana/R6_COUPLED_PHYSICAL_CLOSURE_R34_20261218.md) · [Receipt](../experiments/r6_t0_r34/receipt.json) · [Ripristino](../experiments/r6_t0_r34/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c1a0192148298a5ba2bd7ad2cb86a311a8fcd9dd)
+
+---
+
 # R33 — Primo avanzamento fisico regionale — 2026-12-18
 
 D-024 e P3 mantengono il cammino regionale indipendente. Il nuovo G4 è qualificato in scope FIXTURE_ONLY con geometria, volumi, stock, lavoro e continuation. Inizializzazione globale B e A_FULL_MANTLE_ADAPTIVE seguono i propri gate.

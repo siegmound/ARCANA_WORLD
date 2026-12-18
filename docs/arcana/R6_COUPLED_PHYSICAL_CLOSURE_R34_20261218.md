@@ -1,0 +1,37 @@
+# ARCANA R34 — Chiusura fisica accoppiata e prove native
+
+18 dicembre 2026, Europe/Rome. R34 parte dai commit R33 scientifico `4a50fd87689fe5a4d4bc9be97b5f73159bfaa6c4`, evidenze `9fd8e48ab8a54ee63cbaa3c7d5d9b99034c98bd2` e chiusura `4e71874384598a848e8e4d0e4a08f6ad70e7db58`. Verificati 217 file FAIR e 13 di pubblicazione R33 con i rispettivi SHA256. Confermati P1-B, `SOURCE_CALIBRATED_ORIGINAL_ARCANA`, `CANON_R_G_SCOPE=PASS` e `T0-R-D=CLOSED_1_OF_8`.
+
+## G2 e G3 — Primo T1 fisico ancora bloccato
+
+Il patch selezionato ha 9 nodi, 8 triangoli e 8 spigoli al taglio. PRE specifica livelli da 28 e 52 km con densità di riferimento di 2800 e 3300 kg/m³ e una geoterma a 280 K in superficie, 1051,56 K al Moho e 1671,77 K alla LAB. Con gravità di riferimento 9,82 m/s², i carichi litostatici di Moho e LAB sono 0,770 e 2,455 GPa. Sono riferimenti termofisici PRE. La ricerca C06 in 16×16 incontra due nodi, con zero assegnazioni di materiale. La libreria M04 offre solo stati esatti di ricerca e interdice l’interpolazione. Fasi, litologia, granulometria, attività dell’acqua e pressione interstiziale restano aperte sul patch.
+
+Il profilo condizionale di attrito usa la tensione normale efficace. A 15 km, per un piano con normale sotto carico litostatico, la resistenza di scorrimento passa da 209 a 297 MPa fra i casi di pressione dei pori idrostatica e nulla. L’inviluppo duttile distingue quarzo umido, diabase secca e olivina secca. La calibrazione naturale del quarzo toglie l’obbligo di limitarsi al benchmark caldo R33, ma richiede quarzo portante e acqua. Nell’olivina, a 1373 K la colonna è a 50,59 km e 1,502 GPa, sotto l’inizio a 1,8 GPa del test di volume di attivazione a quella temperatura. Gli intervalli P e T proiettati si sovrappongono singolarmente e manca un punto comune per quella calibrazione. La transizione fragile-duttile non è assegnata. [Attrito di Byerlee](https://doi.org/10.1007/BF00876528) · [Quarzo umido, esperimenti e terreno](https://doi.org/10.1029/2020JB021302) · [Diabase secca](https://doi.org/10.1029/97JB02671) · [Olivina secca](https://doi.org/10.1029/2018JB015853)
+
+L’esponente comune SHELLS è stato valutato in log-tensione dopo il miglior allineamento degli intercetti per strato. Con quarzo e olivina entrambi nominalmente a n=3,5 il limite per la sola pendenza è unitario. Includendo l’intervallo 3,3–3,7 del quarzo cresce a circa 1,078 su 4 decadi di tasso. Diabase secca a n=4,7 e olivina a n=3,5 danno un limite ottimistico di circa 1,183 sulle stesse 4 decadi. Sono limiti inferiori che precedono l’incertezza del prefattore, del regime e del tasso effettivo. Il fit completo e l’esponente R34 rimangono non assegnati.
+
+Il primo supporto esterno di 4×4 celle appartiene tutto alla placca 5. Il quadrato 8×8 incontra anche le placche 4 e 11. Il 16×16 incontra inoltre la placca 8. Il checkpoint CSR G15-R verificato ha 81 nodi e 128 elementi, con zero intersezioni sul patch R34. Le sue velocità, tensioni relative e reazioni conservano la propria autorità sperimentale.
+
+Le quote FEG hanno autorità `NUMERICAL_DERIVED_SUPPORT`, con 853,217–967,616 m sul patch. I livelli condizionali di −200, −150 e −100 km producono uno span della pressione idrostatica di 3,707 MPa sul 2×2. A −200 km gli span sul 4×4 e sull’intersezione della placca 5 con 8×8 sono 7,353 e 45,371 MPa. La sensibilità GPE include risultanti e momenti cartesiani e il limite inferiore di un carico lineare massimo se il solo taglio equilibrasse l’intero residuo. Per il 2×2 il limite varia da 6,46×10¹⁰ a 1,31×10¹¹ N/m fra i tre riferimenti. Il GPE del calcolo è esterno e unico. Un futuro uso di Fixed/Squeez richiederebbe l’esclusione di quel termine esterno. Il bilancio pubblicato lascia aperti il supporto basale normale, la velocità relativa del mantello, il campo laterale e la loro scadenza. La sensibilità Couette è 31,69 kPa per 1 mm/anno e coefficiente viscosità/spessore pari a 10¹⁵ Pa s/m, con segno opposto al moto relativo.
+
+## G4 — Stato numerico e decisione fisica minima
+
+Il pacchetto `physical.json` contiene gli ID, i lati, le aree sferiche, gli inventari radiali per triangolo, i riferimenti meccanici e gli hash. Le masse di riferimento PRE integrate sui settori sono circa 3,856×10¹⁸ kg per la crosta e 8,334×10¹⁸ kg per il mantello. R34 riusa il passo conservativo e il checkpoint R33, con ripresa identica nel test manufactured e rapporto dell’errore dopo dimezzamento 0,49953. Il T1 fisico richiede i dati di ammissione che seguono.
+
+1. Sul solo padre 4×4 già identificato, fornire o ratificare una chiusura normale e tangenziale con riferimento verticale fisico, flusso relativo del mantello, valori e incertezza. Sul taglio centrale fornire trazioni con segno oppure velocità differenziali con reazioni osservabili. Congelare supporto, frame, convenzione, proprietario del GPE e scadenza.
+2. Sui livelli PRE da 28 e 52 km, fornire l’identità mineralogica e le finestre di fase, tasso, pressione dei pori e acqua. Ratificare la legge per strato dopo la verifica della finestra comune, con l’opzione di un operatore a due leggi già qualificato.
+3. Derivare il limite dal minimo positivo fra validità del forcing, legge, geometria, stabilità, eventi, troncamento e autorizzazione. Il tetto storico di 10 anni è un solo vincolo. Il passo rimane nullo nel contratto, insieme al checkpoint fisico. La proposta di budget per la prima prova futura è 1 CPU, 600 s e 16 GiB PSS. Le tolleranze fisiche di bilancio e troncamento richiedono gli errori degli input ammessi.
+
+Una transizione ammessa dovrà registrare i bilanci indipendenti di massa, energia e lavoro al taglio/base e verificare la continuazione dal checkpoint fisico. Nessuna invocazione regionale fisica, M01, ammissione P3 o avanzamento WORLD_HISTORY in R34.
+
+## Prove native
+
+| Prova | Tentativi | Evidenza |
+|---|---:|---|
+| ASPECT seriale | 1 | La traccia Q2 coincide su 1.824 DOF. Operatore PASS. I residui integrati di forza e lavoro sono 6,55223×10⁻⁴ e 3,01599×10⁻³, sopra 10⁻⁴. Serial FAIL e MPI 2/4/8 fermo. |
+| MOM6 zero, puro, salino | 3 | PASS Contract B sul singolo volume bagnato ALE, 25 m² e 60 s. Masse di solvente/sale 0/0, 75/0, 72,375/2,625 kg. Massimo errore indipendente 1,819×10⁻¹² kg contro 8,756×10⁻⁸ kg. |
+| Fortran frazionario | 1 fixture con negativo | 377 celle miste su 64×128. Stato distinto di terra, oceano e atmosfera. Errore massimo per proprietario 1,81×10⁻¹⁶ relativo. Errata assegnazione minima della maschera binaria 5,57×10¹² m². Zero invocazioni ExoPlaSim. |
+
+MOM6 conserva le fasi pre-diabatiche, pre-ALE e il restart finale per ciascun braccio. Le facce asciutte hanno metriche e velocità native nulle. Il primo decoder scambiava il fill dichiarato 10²⁰ per un flusso e il suo report è conservato. Il decoder finale usa il valore dichiarato nel NetCDF e verifica separatamente maschera, geometria e velocità, con le soglie originali. Nel clima il Fortran originale R34 dimostra l’applicazione e la verifica dei flussi per proprietario, compreso il limite alla massa disponibile. ExoPlaSim resta al gate per la maschera binaria ereditata e il collegamento dei due stati alle tendenze effettive del provider.
+
+Il FAIR rimane in custodia locale con sorgenti originali R34, ricevute, log, arresti, restart, prove fallite ed evidenze riproducibili. L’estratto Git LFS pubblica rapporti e identità, con prova di ripristino nel receipt. Verificate 44 storie ereditate senza alterarle. I comandi di replay sono in [RESTORE.md](../../experiments/r6_t0_r34/RESTORE.md).

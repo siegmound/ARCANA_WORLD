@@ -1,3 +1,11 @@
+# R34 — Chiusura fisica accoppiata — 2026-12-18
+
+R34 conserva 272 file FAIR e 13 di estratto Git LFS. Il receipt vincola gli hash, le identità native, i tentativi e il ripristino.
+
+[Chiusura](../docs/arcana/R6_COUPLED_PHYSICAL_CLOSURE_R34_20261218.md) · [Receipt](../experiments/r6_t0_r34/receipt.json) · [Ripristino](../experiments/r6_t0_r34/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c1a0192148298a5ba2bd7ad2cb86a311a8fcd9dd)
+
+---
+
 # R33 — Primo avanzamento fisico regionale — 2026-12-18
 
 R33 conserva 217 file FAIR e 13 in GitHub LFS. Il receipt vincola gli SHA256 degli archivi, i tentativi e le identità pubblicate.
