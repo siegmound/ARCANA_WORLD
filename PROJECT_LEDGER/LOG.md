@@ -2,7 +2,7 @@
 
 R39 attribuisce i rifiuti fisici al GPE del ramo superiore, con verifica a 55/85 cifre, nuovo checkpoint, 44 storie ereditate, 12 checkpoint regionali. Global manufactured a 3600 s con convergenza di secondo ordine, restart esatto e 156 regressioni.
 
-[Chiusura](../docs/arcana/R6_SPATIAL_TEMPORAL_SCALABILITY_R39_20261218.md) · [Receipt](../experiments/r6_t0_r39/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/15f3263b4dcc2ba85c3b34ac632a7115d8e1db03)
+[Chiusura](../docs/arcana/R6_SPATIAL_TEMPORAL_SCALABILITY_R39_20261218.md) · [Receipt](../experiments/r6_t0_r39/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/15f3263b4dcc2ba85c3b34ac632a7115d8e1db03) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/963b36de936da1537685819c2d2feac15b509141)
 
 ---
 

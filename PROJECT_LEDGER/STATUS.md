@@ -2,7 +2,7 @@
 
 R39 PASS estensione regionale di 0,0002 s fino a 16,691298790960253 s. Guard GPE del ramo superiore limita il margine residuo a 0,0000607434 s. Nove benchmark spaziali manufactured e tre benchmark globali temporali fino a 3600 s PASS. T0-R-D CLOSED_1_OF_8.
 
-[Chiusura](../docs/arcana/R6_SPATIAL_TEMPORAL_SCALABILITY_R39_20261218.md) · [Receipt](../experiments/r6_t0_r39/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/15f3263b4dcc2ba85c3b34ac632a7115d8e1db03)
+[Chiusura](../docs/arcana/R6_SPATIAL_TEMPORAL_SCALABILITY_R39_20261218.md) · [Receipt](../experiments/r6_t0_r39/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/15f3263b4dcc2ba85c3b34ac632a7115d8e1db03) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/963b36de936da1537685819c2d2feac15b509141)
 
 ---
 
