@@ -14,7 +14,7 @@ The recorded native binary SHA256 and environment are the runtime authority.
 Run in the existing arcana-r6-linux environment with one BLAS thread and the
 R43-S Python paths. The verified historical replay command is:
 
-    python experiments/r6_t0_r44/verify_latest.py RESTORED/guard-transfer RESTORED/launch_contract_v7.json RESTORED/guard_audit.json NEW_VERIFICATION.json
+    python experiments/r6_t0_r44/verify_latest_cached.py RESTORED/guard-transfer RESTORED/launch_contract_v7.json RESTORED/guard_audit.json NEW_VERIFICATION.json
 
 The restored archive requires the original FAIR parent roots. The viewer uses
 viewer_delivery_manifest.json and provider_r44.py with common commit markers.

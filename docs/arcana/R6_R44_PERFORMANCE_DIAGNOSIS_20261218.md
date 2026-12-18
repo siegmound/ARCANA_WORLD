@@ -51,3 +51,26 @@ Il gate geometrico angolare R42 di 0,001 resta attivo. Alla pausa i tre rami son
 Il rapporto distingue i risultati calcolati dai target. R44 conserva la stessa storia sperimentale, il riferimento SOURCE e le tre traiettorie. Il driver è una forzante esterna condizionale e l'onset fisico resta UNKNOWN. CANON_R_G_SCOPE PASS, T0-R-D CLOSED_1_OF_8, WORLD_HISTORY/M01 = 0. Il modello per coppia è stato esplicitamente ratificato dall'autore dopo la pausa e sarà ammesso solo con whole/half, postflight e replay effettivi. Budget cumulativo precedente e diagnostico conservati.
 
 Evidenze FAIR: profile_current_R44.json, profile_current_R42.json, codec_performance.json, fast_writer_coupon.json, hybrid_probe.json, paused_verification.json, pair_preflight.json, msrs_coupon.json, msrs_actual_replay.json.
+
+## Risultato misurato dopo il fix e arresto finale
+
+L'autore ha richiesto la conclusione della campagna. Il trial corrente ha completato regolarmente la riconciliazione e il processo si è arrestato prima del limite di risorse. L'ultimo stato reale è **33191.195442764991 anni**, checkpoint r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be. R44 ha avanzato 6067.790286457529 anni rispetto a R42. I 44 checkpoint temporali nuovi contengono 132 stati di ramo. Sono conservati otto trial rifiutati, 163 crossing di eleggibilità e sei coppie SOURCE qualificate.
+
+| Misura | Per-edge alla pausa | Per-coppia dopo il fix |
+|---|---:|---:|
+| Anni simulati aggiuntivi | 758.047 | 5309.743 |
+| Tempo cumulativo della fase (s) | 5955.908 | 4881.559 |
+| Secondi per anno simulato | 7.856910 | 0.919359 |
+| Mediana passo fisico (anni) | 25.311 | 288.247 |
+| Checkpoint aggiunti | 25 | 19 |
+| Crossing registrate nella fase | 24 | 139 |
+
+Il fix ha prodotto un'accelerazione misurata di **8.546 volte** per anno fisico. Delle 139 nuove crossing, 135 sono state registrate analiticamente all'interno di un bracket temporale e quattro sono prime crossing di coppia localizzate. Il controllo indipendente del catalogo eventi e dei clock non materializzati è PASS. Nessun nuovo trial è stato rifiutato dopo la pausa.
+
+Il costo cumulativo registrato è 11386.946 s, comprensivo del budget diagnostico prudenziale di 549.478 s. Restavano 3013.054 s rispetto al limite hard. Il motivo di arresto è la richiesta dell'autore. Il target 100 ka non è raggiunto.
+
+L'ultimo stato conserva errore di massa massimo 2.132e-16, errore energetico cumulativo massimo 4.853e-11, margine minimo di fase 49.246837 K e deriva angolare massima 0.000713708 contro il limite 0,001. La rimozione delle crossing per-edge come scadenze obbligatorie non ha modificato le soglie. Il regime resta una storia condizionale sperimentale.
+
+La cache di verifica da 6 GB ha conservato 405 hash di campo e 6.265.602.447 byte esatti, riducendo il tempo del coupon da 68,44 a 23,67 s. Il risultato accelera le interrogazioni e la verifica indipendente senza ridurre l'autorità dei dati.
+
+La cache della vista storica immutabile ha restituito stati e provenance identici su cinque query reali, riducendo il tempo da 19,46 a 1,30 s (circa 15 volte). È utilizzata soltanto per la verifica di lettura, con invalidazione a ogni cambio di vista.
