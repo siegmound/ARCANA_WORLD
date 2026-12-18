@@ -40,7 +40,9 @@
   "scoped_regressions": {
     "before_restore": 156,
     "after_FAIR_restore": 156,
-    "restored_log_sha256": "7de0534c2991d4875d13fbd5a5b3332ffde95157b9d98576082721b74e39161e"
+    "restored_log_sha256": "7de0534c2991d4875d13fbd5a5b3332ffde95157b9d98576082721b74e39161e",
+    "after_remote_restore": 156,
+    "remote_log_sha256": "a7e93637abf34623c2bc83e131d97d2bcc12b8fda1755f4d7a286f95ae954781"
   },
   "resources_and_attempts_sha256": "2a7f56cc457b7f1b3b2a872d9e716a641c531eb55c13febf8245aa4a78ba5c5d",
   "frozen_native_contract_sha256": "5e7b9dcb2965da0895fba0fe9bf0c8239767eb349c27788c9e7605e5f9e89ba9",
@@ -88,14 +90,44 @@
   },
   "evidence_commit": "c1a0192148298a5ba2bd7ad2cb86a311a8fcd9dd",
   "publication_authority": {
-    "source": "R34 handoff section G",
+    "authority": "Explicit user approval after automated review rejected the first attempted publication",
     "repository": "siegmound/ARCANA_WORLD",
+    "evidence_branch": "evidence/r6-t0-p1r34-20261218-new01",
+    "scientific_branch": "r6/g36r2-fair-repair-20261127",
     "exact_public_members": 13,
-    "FAIR_local_only": true
+    "archive_sha256": "e616098cddce89e4a4be345c7aa8478c1456e50d990b83afb1ba27cf3e73f1aa",
+    "FAIR_local_only": true,
+    "FAIR_members": 272
   },
-  "remote_publication": "AWAITING_REMOTE_VERIFICATION",
+  "remote_publication": "PASS",
   "CANON_R_G_SCOPE": "PASS",
   "T0_R_D": "CLOSED_1_OF_8",
   "M01": 0,
-  "WORLD_HISTORY_advances": 0
+  "WORLD_HISTORY_advances": 0,
+  "scientific_commit": "2d71de118fd4648feaf8afa5288a6acb42a0cc2a",
+  "fresh_remote_lfs": {
+    "inventory": {
+      "root": "R6_T0_P1R34_20261218_NEW01",
+      "manifest_sha256": "7c012533c3392399d33f30455bf1d1fe2769561387f4aa30eecb4d5e9e6d2f06",
+      "files": 13,
+      "bytes": 107573,
+      "exact_inventory_and_every_sha256": true
+    },
+    "byte_identical_reports": 7,
+    "matches": {
+      "baseline.json": "c8b1287da477e8ff283f3030dd2ede7db1e663ba6a34dfaf60327b70d6c43fdf",
+      "physical.json": "05d9e2cf4faad0b1c20a825ca6f76af00e6bb1ede9b263769a25cc288df29c71",
+      "g4.json": "9b659bbb69db40b8c46401d8d16069189876d99fc3f73a4087d8b8e9e1927c72",
+      "history.json": "77ae4a1d797b94cf9a09f11f6eb013ff199d39282a1f6a5ba1f242da8496497a",
+      "aspect.json": "056b07e9170b4dbe280635637229e5f400052f1f375c1fd108da851d041c0699",
+      "mom6.json": "2c2d83d42f035bbc1dc36fc60ad7a788263ed0d81013360bdf2c560212cc6b1a",
+      "climate.json": "ec2d45283764462f099baee1f4ee6e0204f5f73609534553b77485c326687e50"
+    },
+    "histories": 44,
+    "R33_trace_recomputed": true,
+    "used_FAIR_raw": true,
+    "initial_cache_empty": true,
+    "fsck": "PASS",
+    "exact_sha256_inventory": "PASS"
+  }
 }

@@ -2,7 +2,7 @@
 
 R34 ha eseguito 1 ASPECT seriale e 3 MOM6, zero MPI ASPECT, zero ExoPlaSim, zero T1 fisici. Conservati gli errori e i checkpoint. Verificate 44 storie ereditate, sette rapporti e 156 regressioni prima e dopo il ripristino FAIR.
 
-[Chiusura](../docs/arcana/R6_COUPLED_PHYSICAL_CLOSURE_R34_20261218.md) · [Receipt](../experiments/r6_t0_r34/receipt.json) · [Ripristino](../experiments/r6_t0_r34/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c1a0192148298a5ba2bd7ad2cb86a311a8fcd9dd)
+[Chiusura](../docs/arcana/R6_COUPLED_PHYSICAL_CLOSURE_R34_20261218.md) · [Receipt](../experiments/r6_t0_r34/receipt.json) · [Ripristino](../experiments/r6_t0_r34/RESTORE.md) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/c1a0192148298a5ba2bd7ad2cb86a311a8fcd9dd) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/2d71de118fd4648feaf8afa5288a6acb42a0cc2a)
 
 ---
 
