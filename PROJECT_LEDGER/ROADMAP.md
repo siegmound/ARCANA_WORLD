@@ -1,3 +1,11 @@
+# R39 — Scalabilità spaziale e temporale — 2026-12-18
+
+P1 sparso manufactured su SOURCE completo, 128880 triangoli e 128884 DOF. Integratore adattivo regionale separato, assembly parallelo misurato e chunk durabili indicizzati. Proiezioni computazionali condizionali a 1/10/100 anni.
+
+[Chiusura](../docs/arcana/R6_SPATIAL_TEMPORAL_SCALABILITY_R39_20261218.md) · [Receipt](../experiments/r6_t0_r39/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/15f3263b4dcc2ba85c3b34ac632a7115d8e1db03)
+
+---
+
 # R38 — Continuazione temporale adattiva — 2026-12-18
 
 Continuazione adattiva regionale oltre T2, proprietà parent aggiornate, gate geometrici separati e limiti temporali fisici. Nessuna promozione WORLD_HISTORY o M01.

@@ -1,3 +1,11 @@
+# R39 — Scalabilità spaziale e temporale — 2026-12-18
+
+Conservare il checkpoint R39. Qualificare una legge di validità del forcing GPE evolutivo nel ramo reologico superiore prima di un nuovo passo fisico. L'architettura globale richiede autorità materiale e contatti indipendenti.
+
+[Chiusura](../docs/arcana/R6_SPATIAL_TEMPORAL_SCALABILITY_R39_20261218.md) · [Receipt](../experiments/r6_t0_r39/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/15f3263b4dcc2ba85c3b34ac632a7115d8e1db03)
+
+---
+
 # R38 — Continuazione temporale adattiva — 2026-12-18
 
 Ripartire dal checkpoint R38 conservato dopo attribuzione quantitativa del gate proprietà/forcing e nuova autorizzazione del budget. Preservare errori cumulativi e lineage.

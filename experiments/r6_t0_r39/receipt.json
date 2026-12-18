@@ -1,0 +1,95 @@
+{
+  "campaign": "R6_T0_P1R39_20261218_NEW01",
+  "baseline": "ac24c260bf81df170fea18522852a8692834807d",
+  "status": "PASS_REGIONAL_BOUNDED_EXTENSION_AND_MANUFACTURED_SCALABILITY",
+  "baseline_checkpoint": "r6checkpoint_9035288a1fb0e3888ffbb581a99688dc33d7a7d1132fe0d59f6feed8aa51c1c1",
+  "last_checkpoint": "r6checkpoint_9989bb84a7efdbc39e51cf438086e79cdbf0aadd4e84ed7351403b3788192958",
+  "clock_s": 16.691298790960253,
+  "extension_s": 0.00019999999999953388,
+  "accepted_steps": 1,
+  "rejected_steps": 0,
+  "ladder": [
+    {
+      "target_s": 60,
+      "status": "BLOCKED_UPPER_GPE_VALIDITY"
+    },
+    {
+      "target_s": 600,
+      "status": "BLOCKED_UPPER_GPE_VALIDITY"
+    },
+    {
+      "target_s": 3600,
+      "status": "BLOCKED_UPPER_GPE_VALIDITY"
+    }
+  ],
+  "upper_GPE_final": 9.999963626283327e-07,
+  "remaining_GPE_estimate_s": 6.074341602404357e-05,
+  "cumulative": {
+    "bound": 0.0023191768415251174,
+    "component_abs_errors": {
+      "creep_dissipation_J": 0.0023197926679479957,
+      "creep_strain": 3.201439341503552e-20,
+      "elastic_energy_delta_J": 0.006098877674888856,
+      "heat_J": 0.0026960590742699923,
+      "stress": 8.627996020267692e-08,
+      "volume_log_change": 2.279222658786322e-23
+    },
+    "geometry_abs_error_m": 1.3243202141502724e-20,
+    "geometry_lte": 2.660691126055484e-07,
+    "rigid_projection_max": 0.0002734167108246804,
+    "state_lte": 6.179039260102916e-10,
+    "upper_actual": 0.001308580185668126
+  },
+  "continuous_vs_restart_exact": true,
+  "inherited_histories": 44,
+  "regional_checkpoint_count": 12,
+  "spatial_cases": 9,
+  "global_manufactured_temporal_cases": 3,
+  "global_manufactured_horizon_s": 3600,
+  "global_physical_admission": false,
+  "archives": {
+    "fair": {
+      "root": "R6_T0_P1R39_20261218_NEW01",
+      "manifest_sha256": "2ae74792378c62e6bf857abefcba3b81fa4e27e6bb3914dd6d81f4b48a01f0e0",
+      "files": 1007,
+      "bytes": 155073563,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "68918e4297f95ed8ac7ad1a26f00d71ddd4638cc1a5b2c9d989189baa829840e",
+      "archive_bytes": 70202480
+    },
+    "github": {
+      "root": "R6_T0_P1R39_20261218_NEW01",
+      "manifest_sha256": "224a7d17c03485219703accc7cb5d257345b3dffb040e64f52a3810e5c20ac81",
+      "files": 21,
+      "bytes": 461320,
+      "exact_inventory_and_every_sha256": true,
+      "archive_sha256": "2d38ba33727f7bd4e17995ece5fb6365eed70b1d8eb87efa6e902ad69ed6ba3a",
+      "archive_bytes": 289720
+    }
+  },
+  "evidence_commit": "15f3263b4dcc2ba85c3b34ac632a7115d8e1db03",
+  "remote_publication": "AWAITING_REMOTE_VERIFICATION",
+  "regression": {
+    "local": 156
+  },
+  "reports": {
+    "extension_contract": "4f399c428b5f2f64b90e7eba4ffc7d1308bb6109dd66370474c5a69ccbb57ab2",
+    "authority": "7a1e93af74b20798a2399fdeb0684eb25b8981ac2a6dbf9087e29cad71bcfb8e",
+    "launch_contract": "b679895cfd821c49f1549d1f5a6e4eb21a3bfd04cc9bdf7266dbbdbde8e03526",
+    "guard_trials": "c53ed582e0b9a0ba27a5da28e3138dddedf8a5c22079da9c1f0cd1e881480810",
+    "precision": "3ab4be5c928b285892d86050ad329033eee5eeb16f170e478923f3a79aa2d99e",
+    "regional_result": "c50d2e01e964f2dc6d04c693c865d0899ea88310850131c84a91bc8cba7477aa",
+    "scaling": "7abb5f134aaa3d0d04bc407fc61d7ff5f698331c6d5561ae37d7db84906a4e0e",
+    "temporal_scaling": "6eaeda438765640aebaed9fc3ad118e79e8d007ee714884560547356c6cf245b",
+    "weak_scaling": "78339a8ec3fb4b816478728e97d5f0a8bbb91bd12457dd06ae53fcef526e017d",
+    "history_scaling": "11863978cca4cef53606f2f4708f4dd072178af67e2a5976837b3cf1940bc03d",
+    "history_reconstruction": "dfdb0438a333a069fa9ec8fa0507ae9d8fa7bb7e94ba587b1458ea72bcaa9580",
+    "projections": "68c420860fbf08f67cd76ca9874087bfdda53e93e4bc5cbbc713e749d9b0ecc2",
+    "runtime": "08b9ae99f868d9cb9d7b2570674913004478fd68aebe4808bae3889b754a7822",
+    "independent": "759d0f4a57d289e38c3644d45842cf63652297a735d7671f5d2b95212272646d"
+  },
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": "CLOSED_1_OF_8",
+  "M01": 0,
+  "WORLD_HISTORY_advances": 0
+}

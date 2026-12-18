@@ -1,3 +1,11 @@
+# R39 — Scalabilità spaziale e temporale — 2026-12-18
+
+R39 conserva 1007 file FAIR e 21 file revisionati via Git LFS. Report e receipt vincolano SHA256, criteri, lineage e proiezioni.
+
+[Chiusura](../docs/arcana/R6_SPATIAL_TEMPORAL_SCALABILITY_R39_20261218.md) · [Receipt](../experiments/r6_t0_r39/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/15f3263b4dcc2ba85c3b34ac632a7115d8e1db03)
+
+---
+
 # R38 — Continuazione temporale adattiva — 2026-12-18
 
 R38 conserva 109 file FAIR e 13 file revisionati via Git LFS. Receipt vincola gli SHA256, le identità e lo stato della pubblicazione.
