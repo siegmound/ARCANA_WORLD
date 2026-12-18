@@ -2,7 +2,7 @@
 
 Primo cammino regionale P1-B fisico di breve durata nella costruzione SOURCE_CALIBRATED_ORIGINAL_ARCANA. Elasticità analoga, creep composito, memoria di stress e coordinate co-moventi. D-024 resta attivo, gate globali indipendenti.
 
-[Chiusura](../docs/arcana/R6_PHYSICAL_REGIME_AND_FIRST_REGIONAL_T2_R37_20261218.md) · [Receipt](../experiments/r6_t0_r37/receipt.json) · [Evidenze Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/147104ff05bb3f948dbec645df085422d38f1a45)
+[Chiusura](../docs/arcana/R6_PHYSICAL_REGIME_AND_FIRST_REGIONAL_T2_R37_20261218.md) · [Receipt](../experiments/r6_t0_r37/receipt.json) · [Evidenze Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/147104ff05bb3f948dbec645df085422d38f1a45) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/b2c04e6f0bdb7f7440a784a4f1c738705a644ea2)
 
 ---
 

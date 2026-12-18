@@ -56,7 +56,9 @@
   "regressions": {
     "before_restore": 156,
     "after_FAIR_restore": 156,
-    "restored_log_sha256": "5f75f7ac7f8d87ffa62ae1e174597f7b8662e6c83523934bd1b89bacd95cc504"
+    "restored_log_sha256": "5f75f7ac7f8d87ffa62ae1e174597f7b8662e6c83523934bd1b89bacd95cc504",
+    "after_remote_restore": 156,
+    "remote_log_sha256": "1ae6af17fa53cab5c96d602f121b10685846494d7e9cc8506c5d87e51a3b659f"
   },
   "archives": {
     "fair": {
@@ -79,9 +81,30 @@
     }
   },
   "evidence_commit": "147104ff05bb3f948dbec645df085422d38f1a45",
-  "remote_publication": "AWAITING_REMOTE_VERIFICATION",
+  "remote_publication": "PASS",
   "CANON_R_G_SCOPE": "PASS",
   "T0_R_D": "CLOSED_1_OF_8",
   "M01": 0,
-  "WORLD_HISTORY_advances": 0
+  "WORLD_HISTORY_advances": 0,
+  "scientific_commit": "b2c04e6f0bdb7f7440a784a4f1c738705a644ea2",
+  "fresh_remote_lfs": {
+    "inventory": {
+      "root": "R6_T0_P1R37_20261218_NEW01",
+      "manifest_sha256": "52a2935da6de6dd287882ae3b71ff4676c4e733f96e3da309a6a2a77a65372ee",
+      "files": 13,
+      "bytes": 29680,
+      "exact_inventory_and_every_sha256": true
+    },
+    "physical_T2_independent_reproduced": true,
+    "physical_report_byte_identical": true,
+    "inherited_histories": 44,
+    "new_regional_histories": 1,
+    "new_checkpoint_count": 3,
+    "canonical": false,
+    "continuous_vs_restart_exact": true,
+    "physical_T2": "r6checkpoint_99d530077bb531e5c92e8988bd4e044d339dccbb9603ffd3356e422b102b468c",
+    "initial_cache_empty": true,
+    "fsck": "PASS",
+    "exact_sha256_inventory": "PASS"
+  }
 }
