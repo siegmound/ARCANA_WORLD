@@ -1,3 +1,11 @@
+# R40 — Primo anno fisico globale — 2026-12-18
+
+R40 ha risolto la qualifica plastica e la delimitazione termica della litosfera attiva. Primo anno raggiunto a 31557600 s, replay del primo intervallo bitwise, verifica indipendente dei bilanci e della lineage PASS.
+
+[Rapporto in corso](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md)
+
+---
+
 # R40 — Qualifica fisica globale parziale — 2026-12-18
 
 R40 ha costruito sei compensazioni planari, una ricostruzione sferica conservativa, tre larghezze di contatto, due equilibri secanti e due recuperi nonlinear regolarizzati. Due raw scalati falliscono il residuo originale e il candidato elastico supera Coulomb. 156 regressioni e replay statico bitwise di sei payload PASS. Zero passi fisici globali.

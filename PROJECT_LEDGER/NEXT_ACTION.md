@@ -1,3 +1,11 @@
+# R40 — Primo anno fisico globale — 2026-12-18
+
+Proseguire dal checkpoint annuale effettivo con rivalutazione termica al midpoint, rami di sensibilità e verifica cumulativa. Nessuna promozione WORLD_HISTORY o M01.
+
+[Rapporto in corso](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md)
+
+---
+
 # R40 — Qualifica fisica globale parziale — 2026-12-18
 
 La ripresa scientifica richiede una legge costitutiva di lungo periodo che chiuda il gate raw sui domini P–T–tasso globali e una legge dissipativa di contatto con bilanci accoppiati. Usare il candidato sferico e i fallimenti R40 come basi sperimentali, con GPE evolutivo, bilancio energetico e verifica implicita indipendente prima di ammettere il primo anno. Nessun avanzamento canonico.

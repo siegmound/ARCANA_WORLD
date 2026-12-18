@@ -1,3 +1,11 @@
+# R40 — Primo anno fisico globale — 2026-12-18
+
+Prima evoluzione fisica globale del modello authorial R40: un anno raggiunto e audit indipendente PASS. Tre passi accettati, un rifiuto preservato. Continuazione automatica verso dieci anni in corso.
+
+[Rapporto in corso](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md)
+
+---
+
 # R40 — Qualifica fisica globale parziale — 2026-12-18
 
 R40 parziale. Candidato idrostatico sferico globale su 128880 triangoli SOURCE, quattro inventari conservati e pressione normale chiusa. Convergenza numerica secante regolarizzata, gate raw e Coulomb FAIL. Nessun tempo fisico globale ammesso. R39 e T0-R-D CLOSED_1_OF_8 preservati.

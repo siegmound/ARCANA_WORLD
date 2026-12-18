@@ -1,3 +1,11 @@
+# R40 — Primo anno fisico globale — 2026-12-18
+
+Modello globale di membrana Maxwell-plastica con LAB termica, GPE conservativa e supporto basale diffuso. Evoluzione fisica sperimentale di un anno verificata, obiettivo dieci anni in corso.
+
+[Rapporto in corso](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md)
+
+---
+
 # R40 — Qualifica fisica globale parziale — 2026-12-18
 
 R40 inizializzazione sferica condizionale e geometria diffusa di contatto verificate. I gate della reologia globale, contatto fisico, energia e integrazione temporale restano aperti. Il requisito di 1 e 10 anni di evoluzione globale rimane incompleto.

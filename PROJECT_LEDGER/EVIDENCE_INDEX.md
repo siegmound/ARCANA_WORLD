@@ -1,3 +1,11 @@
+# R40 — Primo anno fisico globale — 2026-12-18
+
+R40 originale pubblicato e ripristinato. La continuazione conserva lo storico globale sperimentale e i tre rami nel checkpoint annuale; evidenze complete in preparazione durante la continuazione.
+
+[Rapporto in corso](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md)
+
+---
+
 # R40 — Qualifica fisica globale parziale — 2026-12-18
 
 FAIR locale 65 file e estratto revisionato 14 file, inventari esatti verificati. Manifest FAIR b247c6c1bf21ce88f0235e29ed7cb2502ba4c72a7bae88437804fea5089c1e45. Receipt R40 con dati, esiti e hash.
