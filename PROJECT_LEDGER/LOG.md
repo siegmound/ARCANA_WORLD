@@ -1,3 +1,11 @@
+# R40 — Qualifica fisica globale parziale — 2026-12-18
+
+R40 ha costruito sei compensazioni planari, una ricostruzione sferica conservativa, tre larghezze di contatto, due equilibri secanti e due recuperi nonlinear regolarizzati. Due raw scalati falliscono il residuo originale e il candidato elastico supera Coulomb. 156 regressioni e replay statico bitwise di sei payload PASS. Zero passi fisici globali.
+
+[Rapporto](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_20261218.md) · [Receipt](../experiments/r6_t0_r40/receipt.json) · [Replay](../experiments/r6_t0_r40/RESTORE.md)
+
+---
+
 # R39 — Scalabilità spaziale e temporale — 2026-12-18
 
 R39 attribuisce i rifiuti fisici al GPE del ramo superiore, con verifica a 55/85 cifre, nuovo checkpoint, 44 storie ereditate, 12 checkpoint regionali. Global manufactured a 3600 s con convergenza di secondo ordine, restart esatto e 156 regressioni.

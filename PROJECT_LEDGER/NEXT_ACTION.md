@@ -1,3 +1,11 @@
+# R40 — Qualifica fisica globale parziale — 2026-12-18
+
+La ripresa scientifica richiede una legge costitutiva di lungo periodo che chiuda il gate raw sui domini P–T–tasso globali e una legge dissipativa di contatto con bilanci accoppiati. Usare il candidato sferico e i fallimenti R40 come basi sperimentali, con GPE evolutivo, bilancio energetico e verifica implicita indipendente prima di ammettere il primo anno. Nessun avanzamento canonico.
+
+[Rapporto](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_20261218.md) · [Receipt](../experiments/r6_t0_r40/receipt.json) · [Replay](../experiments/r6_t0_r40/RESTORE.md)
+
+---
+
 # R39 — Scalabilità spaziale e temporale — 2026-12-18
 
 Conservare il checkpoint R39. Qualificare una legge di validità del forcing GPE evolutivo nel ramo reologico superiore prima di un nuovo passo fisico. L'architettura globale richiede autorità materiale e contatti indipendenti.

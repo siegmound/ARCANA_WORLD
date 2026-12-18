@@ -1,3 +1,11 @@
+# R40 — Qualifica fisica globale parziale — 2026-12-18
+
+R40 inizializzazione sferica condizionale e geometria diffusa di contatto verificate. I gate della reologia globale, contatto fisico, energia e integrazione temporale restano aperti. Il requisito di 1 e 10 anni di evoluzione globale rimane incompleto.
+
+[Rapporto](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_20261218.md) · [Receipt](../experiments/r6_t0_r40/receipt.json) · [Replay](../experiments/r6_t0_r40/RESTORE.md)
+
+---
+
 # R39 — Scalabilità spaziale e temporale — 2026-12-18
 
 P1 sparso manufactured su SOURCE completo, 128880 triangoli e 128884 DOF. Integratore adattivo regionale separato, assembly parallelo misurato e chunk durabili indicizzati. Proiezioni computazionali condizionali a 1/10/100 anni.

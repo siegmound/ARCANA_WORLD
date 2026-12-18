@@ -1,0 +1,35 @@
+{
+  "baseline": "21d666d47b07aae96378f13aa3abff69200841db",
+  "authority": "R40 authorial handoff: original global experimental model",
+  "scope": "global SOURCE static column and contact qualification; subsequent mechanics subject to scientific validation",
+  "hard_RAM_bytes": 500000000000,
+  "hard_disk_bytes": 500000000000,
+  "wall_s_per_execution": 14400,
+  "preflight_single_process_virtual_memory_limit_KiB": 8388608,
+  "preflight_wall_s": 300,
+  "preflight_output_file_limit_KiB": 1048576,
+  "acceptance": {
+    "source_hashes": "exact R32 and normalized SOURCE mesh",
+    "area_relative": 1e-10,
+    "pressure_relative": 1e-12,
+    "water_stock_relative": 1e-10
+  },
+  "year_s": 31557600,
+  "canonical_history": false,
+  "M01": false,
+  "mechanical_diagnostic_wall_s": 600,
+  "mechanical_process_virtual_memory_limit_KiB": 16777216,
+  "mechanical_balance_relative": 1e-10,
+  "constitutive_relative": 0.05,
+  "raw_attempts": [
+    "unscaled spherical",
+    "diagonal_equilibrated stationary and 300km diffuse"
+  ],
+  "regime_candidates": [
+    "R35 regularized power-law",
+    "R35 raw positive-rate",
+    "R37 elastic analogue"
+  ],
+  "resource_scope": "direct bounded single process, fresh replay under existing tagged supervisor",
+  "global_physical_admission": false
+}

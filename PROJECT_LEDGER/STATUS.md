@@ -1,3 +1,11 @@
+# R40 — Qualifica fisica globale parziale — 2026-12-18
+
+R40 parziale. Candidato idrostatico sferico globale su 128880 triangoli SOURCE, quattro inventari conservati e pressione normale chiusa. Convergenza numerica secante regolarizzata, gate raw e Coulomb FAIL. Nessun tempo fisico globale ammesso. R39 e T0-R-D CLOSED_1_OF_8 preservati.
+
+[Rapporto](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_20261218.md) · [Receipt](../experiments/r6_t0_r40/receipt.json) · [Replay](../experiments/r6_t0_r40/RESTORE.md)
+
+---
+
 # R39 — Scalabilità spaziale e temporale — 2026-12-18
 
 R39 PASS estensione regionale di 0,0002 s fino a 16,691298790960253 s. Guard GPE del ramo superiore limita il margine residuo a 0,0000607434 s. Nove benchmark spaziali manufactured e tre benchmark globali temporali fino a 3600 s PASS. T0-R-D CLOSED_1_OF_8.

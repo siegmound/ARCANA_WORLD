@@ -1,3 +1,11 @@
+# R40 — Qualifica fisica globale parziale — 2026-12-18
+
+FAIR locale 65 file e estratto revisionato 14 file, inventari esatti verificati. Manifest FAIR b247c6c1bf21ce88f0235e29ed7cb2502ba4c72a7bae88437804fea5089c1e45. Receipt R40 con dati, esiti e hash.
+
+[Rapporto](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_20261218.md) · [Receipt](../experiments/r6_t0_r40/receipt.json) · [Replay](../experiments/r6_t0_r40/RESTORE.md)
+
+---
+
 # R39 — Scalabilità spaziale e temporale — 2026-12-18
 
 R39 conserva 1007 file FAIR e 21 file revisionati via Git LFS. Report e receipt vincolano SHA256, criteri, lineage e proiezioni.
