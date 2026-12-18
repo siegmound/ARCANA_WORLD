@@ -2,6 +2,8 @@
 
 R40 parziale. Candidato idrostatico sferico globale su 128880 triangoli SOURCE, quattro inventari conservati e pressione normale chiusa. Convergenza numerica secante regolarizzata, gate raw e Coulomb FAIL. Nessun tempo fisico globale ammesso. R39 e T0-R-D CLOSED_1_OF_8 preservati.
 
+Consegna locale sigillata. Il replay del codice committato conferma i sei payload statici bitwise. Il push è bloccato dal controllo automatico in attesa di autorizzazione esplicita per destinazione e payload.
+
 [Rapporto](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_20261218.md) · [Receipt](../experiments/r6_t0_r40/receipt.json) · [Replay](../experiments/r6_t0_r40/RESTORE.md)
 
 ---

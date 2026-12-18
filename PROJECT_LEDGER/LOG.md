@@ -2,6 +2,8 @@
 
 R40 ha costruito sei compensazioni planari, una ricostruzione sferica conservativa, tre larghezze di contatto, due equilibri secanti e due recuperi nonlinear regolarizzati. Due raw scalati falliscono il residuo originale e il candidato elastico supera Coulomb. 156 regressioni e replay statico bitwise di sei payload PASS. Zero passi fisici globali.
 
+Consegna locale sigillata. Il replay del codice committato conferma i sei payload statici bitwise. Il push è bloccato dal controllo automatico in attesa di autorizzazione esplicita per destinazione e payload.
+
 [Rapporto](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_20261218.md) · [Receipt](../experiments/r6_t0_r40/receipt.json) · [Replay](../experiments/r6_t0_r40/RESTORE.md)
 
 ---

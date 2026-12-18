@@ -33,7 +33,7 @@
     }
   },
   "evidence_commit": "f546ad12ead95baa6c890229192627534c7c8237",
-  "remote_publication": "PREPARED_LOCAL",
+  "remote_publication": "BLOCKED_PENDING_EXPLICIT_PAYLOAD_AND_DESTINATION_APPROVAL",
   "regression": {
     "passed": 156,
     "sha256": "60ae020b7afcdc486a2e38507caed89b6367662b8b827c84c5477f02b165c101"
@@ -77,5 +77,25 @@
   "CANON_R_G_SCOPE": "PASS",
   "T0_R_D": "CLOSED_1_OF_8",
   "M01": 0,
-  "WORLD_HISTORY_advances": 0
+  "WORLD_HISTORY_advances": 0,
+  "scientific_prepared_commit": "46c76fb1858d002379a9908074dcf996253c61e1",
+  "publication_blocker": "Automatic approval review rejected the external GitHub push because specific payload and destination authorization was not established. No push performed.",
+  "final_code_static_replay": {
+    "verdict": "PASS_BITWISE_ARRAY_REPLAY",
+    "state_files": [
+      "contact/width_100000.npz",
+      "contact/width_1000000.npz",
+      "contact/width_300000.npz",
+      "elastic/prestress.npz",
+      "spherical/spherical_columns.npz",
+      "stock_conserving/conditional_columns.npz"
+    ],
+    "peak_sampled_campaign_disk_bytes": 119600764,
+    "disk_samples": 32,
+    "exit_code": 0,
+    "wall_s": 17.23417827486992,
+    "peak_aggregate_rss_observed_bytes": 958615552,
+    "peak_aggregate_pss_observed_bytes": 939700224,
+    "sample_count": 58
+  }
 }

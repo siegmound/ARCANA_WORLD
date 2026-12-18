@@ -2,6 +2,8 @@
 
 FAIR locale 65 file e estratto revisionato 14 file, inventari esatti verificati. Manifest FAIR b247c6c1bf21ce88f0235e29ed7cb2502ba4c72a7bae88437804fea5089c1e45. Receipt R40 con dati, esiti e hash.
 
+Consegna locale sigillata. Il replay del codice committato conferma i sei payload statici bitwise. Il push è bloccato dal controllo automatico in attesa di autorizzazione esplicita per destinazione e payload.
+
 [Rapporto](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_20261218.md) · [Receipt](../experiments/r6_t0_r40/receipt.json) · [Replay](../experiments/r6_t0_r40/RESTORE.md)
 
 ---
