@@ -1,3 +1,11 @@
+# R38 — Continuazione temporale adattiva — 2026-12-18
+
+Continuazione adattiva regionale oltre T2, proprietà parent aggiornate, gate geometrici separati e limiti temporali fisici. Nessuna promozione WORLD_HISTORY o M01.
+
+[Chiusura](../docs/arcana/R6_ADAPTIVE_TEMPORAL_CONTINUATION_R38_20261218.md) · [Receipt](../experiments/r6_t0_r38/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/05189abf8029ccf59f0c68d6414f3f40d84a2648)
+
+---
+
 # R37 — Primo T2 regionale — 2026-12-18
 
 Primo cammino regionale P1-B fisico di breve durata nella costruzione SOURCE_CALIBRATED_ORIGINAL_ARCANA. Elasticità analoga, creep composito, memoria di stress e coordinate co-moventi. D-024 resta attivo, gate globali indipendenti.

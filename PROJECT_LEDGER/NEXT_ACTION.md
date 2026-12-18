@@ -1,3 +1,11 @@
+# R38 — Continuazione temporale adattiva — 2026-12-18
+
+Ripartire dal checkpoint R38 conservato dopo attribuzione quantitativa del gate proprietà/forcing e nuova autorizzazione del budget. Preservare errori cumulativi e lineage.
+
+[Chiusura](../docs/arcana/R6_ADAPTIVE_TEMPORAL_CONTINUATION_R38_20261218.md) · [Receipt](../experiments/r6_t0_r38/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/05189abf8029ccf59f0c68d6414f3f40d84a2648)
+
+---
+
 # R37 — Primo T2 regionale — 2026-12-18
 
 Conservare T2 isolato e i tre checkpoint. Prima di ampliare il dominio temporale occorre ricalcolare proprietà, meccanismi, validità, forcing ed errori. Nessuna promozione WORLD_HISTORY o M01.

@@ -1,3 +1,11 @@
+# R38 — Continuazione temporale adattiva — 2026-12-18
+
+R38 estensione regionale qualificata parziale fino a 16,691098790960254 s. Otto passi accettati, 32 rifiutati. Traguardo 60 s incompleto. T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_ADAPTIVE_TEMPORAL_CONTINUATION_R38_20261218.md) · [Receipt](../experiments/r6_t0_r38/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/05189abf8029ccf59f0c68d6414f3f40d84a2648)
+
+---
+
 # R37 — Primo T2 regionale — 2026-12-18
 
 R37 PASS primo T0→T1→T2 fisico regionale del modello viscoelastico ratificato. Due passi da 6,66824868967026 s, T2 a 13,33649737934052 s. Riavvio effettivo identico alla continuazione. R36 viscoso FAIL fisico preservato. T0-R-D CLOSED_1_OF_8.
