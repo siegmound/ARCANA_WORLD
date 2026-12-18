@@ -1,3 +1,14 @@
+# R41 — Continuazione fisica globale — 2026-12-18
+
+R41: continuazione della storia fisica globale sperimentale R40 fino a 1000.000000000 anni cumulativi. TARGET_COMPLETE. Checkpoint r6checkpoint_701bfb3ec87b77cb00bc996b637f5c805d4b187ebf0acd2a2edfb0bbc31c71ac. Tre rami conservati, 36 slab ammessi e 1 rifiutati, 156 regressioni locali. Evidenza 5e465d81f055be48ee3c28f2a02aef0f7858e05f, pubblicazione AWAITING_REMOTE_VERIFICATION. Archivio FAIR locale (560 file), estratto Git LFS revisionato (24 file). CANON_R_G_SCOPE PASS, T0-R-D CLOSED_1_OF_8, nessun avanzamento WORLD_HISTORY o M01.
+
+
+- docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R41_20261218.md
+- experiments/r6_t0_r41/receipt.json
+- experiments/r6_t0_r41/RESTORE.md
+
+---
+
 # R40 — Dieci anni fisici globali — 2026-12-18
 
 R40 obiettivo raggiunto: dieci anni fisici globali, 315576000 s, del modello originale authorial coerente a LAB termica. 13 passi accettati, un rifiuto produttivo preservato, 14 checkpoint a tre rami. Audit indipendente PASS. T0-R-D CLOSED_1_OF_8.
