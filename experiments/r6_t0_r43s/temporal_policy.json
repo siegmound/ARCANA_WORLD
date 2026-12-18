@@ -1,0 +1,55 @@
+{
+  "schema": "ARCANA_R43S_VARIABLE_HISTORICAL_RETENTION_V1",
+  "physical_target_years": 210000000,
+  "intermediate_design_horizon_years": 21000000,
+  "maximum_individual_execution_s": 14400,
+  "aggregate_disk_bytes": 500000000000,
+  "aggregate_RAM_bytes": 500000000000,
+  "storage_layers": {
+    "L0": "immutable SOURCE, mesh, material, provider and configuration authority, referenced by digest",
+    "L1": "minimum sufficient restart anchors and bounded exact temporal deltas",
+    "L2": "ordered accepted/rejected step schedule, physical events, operator identities, basic observed state and uncertainty summaries",
+    "L3": "indexed field and spatial query, deterministic replay, explicit new refinement requests"
+  },
+  "mandatory_exact_anchor": [
+    "initial admitted state",
+    "latest admitted restart state",
+    "forcing or boundary law transition",
+    "constitutive or operator transition",
+    "mesh, ownership or topology transition that changes restart semantics",
+    "irreversible physical event with required pre and post transfer state",
+    "explicit significant epoch with required exact physical evidence"
+  ],
+  "quiet_period": {
+    "policy": "retain lower-frequency exact restart anchors, preserve actual accepted step log and basic observed scalar summaries at the measured cadence, aggregate summaries into coarser historical windows on demand",
+    "solver_timestep": "numerical and physical acceptance determines the timestep independently of archive retention",
+    "information_required_to_continue": "last exact MSRS, source and forcing identities, material and thermodynamic memory, cumulative mass and energy, RNG lineage when used, numerical configuration and accepted step schedule",
+    "event_detection": "provider-specific physical guards and uncertainty; unknown significance remains unknown and cannot suppress a required physical anchor",
+    "replay_horizon": "a reconstruction requiring more than one authorized individual execution is returned as a bounded plan or UNKNOWN until a separately qualified mechanism exists"
+  },
+  "historical_authority": {
+    "EXACT_ACCEPTED_STATE": "original accepted state with exact raw manifest",
+    "EXACT_RECONSTRUCTED_STATE": "reconstructed and compared with original data using raw byte or explicitly defined numerical-bit identity",
+    "REPLAY_DERIVED_STATE": "replay result without a corresponding original reference at that instant",
+    "VISUAL_INTERPOLATION": "graphics only, no physical continuation authority",
+    "UNKNOWN": "field or time unsupported by an admitted state"
+  },
+  "future_domains": {
+    "geodynamics": "materialized experimental R42 history within SOURCE guard",
+    "geology": "requires admitted geological provider and composition",
+    "mineral_resources": "requires admitted geological processes and composition",
+    "Deep": "requires full mantle and transport authority",
+    "climate": "requires qualified radiative and geographic physical state",
+    "oceans": "requires native global state and conservative transfer contract",
+    "hydrology": "requires admitted climate, water flux and drainage",
+    "soils": "requires weathering and chemistry states",
+    "flora": "requires admitted biological state and habitat",
+    "fauna": "requires admitted ecological state and habitat",
+    "populations": "requires admitted population and resource models",
+    "civilizations": "requires admitted social and technological models"
+  },
+  "domain_key": ["history_id","branch_id","scenario","domain","support_id","resolution_level","time_key"],
+  "physical_scope": "R43-S storage qualification only; R42 physical SOURCE_EVENT_GATE remains",
+  "canonical_WORLD_HISTORY": false,
+  "M01": false
+}
