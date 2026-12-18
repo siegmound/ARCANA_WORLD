@@ -1,3 +1,11 @@
+# R35 — Inizializzazione fisica originale — 2026-12-18
+
+Quattro soluzioni diagnostiche, un build ExoPlaSim e due run manufactured. 44 storie ereditate, sei replay byte-identici e 156 regressioni prima e dopo ripristino. Zero T1, M01 e WORLD_HISTORY.
+
+[Chiusura](../docs/arcana/R6_ORIGINAL_PHYSICAL_INITIALIZATION_R35_20261218.md) · [Receipt](../experiments/r6_t0_r35/receipt.json)
+
+---
+
 # R34 — Chiusura fisica accoppiata — 2026-12-18
 
 R34 ha eseguito 1 ASPECT seriale e 3 MOM6, zero MPI ASPECT, zero ExoPlaSim, zero T1 fisici. Conservati gli errori e i checkpoint. Verificate 44 storie ereditate, sette rapporti e 156 regressioni prima e dopo il ripristino FAIR.

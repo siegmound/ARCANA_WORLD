@@ -1,3 +1,11 @@
+# R35 — Inizializzazione fisica originale — 2026-12-18
+
+Il padre ridotto fornisce condizioni meccaniche condizionali al ritaglio centrale. D-024 e P1-B restano in vigore. ASPECT FAIL attribuito al contributo viscoso, MOM6 Contract B R34 PASS preservato.
+
+[Chiusura](../docs/arcana/R6_ORIGINAL_PHYSICAL_INITIALIZATION_R35_20261218.md) · [Receipt](../experiments/r6_t0_r35/receipt.json)
+
+---
+
 # R34 — Chiusura fisica accoppiata — 2026-12-18
 
 Preservare P1-B e SOURCE_CALIBRATED_ORIGINAL_ARCANA. G4 manufactured e restart ripetuti. Il PASS MOM6 è locale alla colonna di Contract B. Il clima geografico e l'evoluzione regionale hanno gate propri.

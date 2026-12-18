@@ -1,0 +1,70 @@
+{
+  "campaign": "R6_T0_P1R35_20261218_NEW01",
+  "baseline": {
+    "scientific": "2d71de118fd4648feaf8afa5288a6acb42a0cc2a",
+    "evidence": "c1a0192148298a5ba2bd7ad2cb86a311a8fcd9dd",
+    "closure": "7b581402fcbf85330858295a644a4fa4a5e97303"
+  },
+  "verdicts": {
+    "mechanical": "PASS_CONDITIONAL_LINEARIZED_BALANCES",
+    "constitutive": "FAIL_COMPLETE_NONLINEAR_LAW_MATCH",
+    "ASPECT": "FAIL_R34_PRESERVED_VISCOSITY_RESIDUAL_ATTRIBUTED",
+    "MOM6": "PASS_R34_PRESERVED",
+    "climate": "PASS_MANUFACTURED_NATIVE_POST_ONLY",
+    "physical_T1": null
+  },
+  "actual_executions": {
+    "mechanical_diagnostic": 4,
+    "ExoPlaSim_manufactured": 2,
+    "ExoPlaSim_build": 1,
+    "ASPECT": 0,
+    "MOM6": 0,
+    "physical_T1": 0
+  },
+  "reports": {
+    "contract": "83609306173c046a4f0fcb9cdf710eccc7aa3a6648501f2c00dc7814683af3fa",
+    "mechanical": "8c68ed05f9218602b9ed3a731faf5527ee608e53ed922770eb552dba8907cfec",
+    "balance": "0ac257af74c538cdf30bb97603cbb40edf9268d79ad8afd6a36c9e63758d8688",
+    "constitutive": "cb8b8080f88b45359cf8373f057426ced23914c8be06fe98abf13ede8faca949",
+    "decision": "b5d44b61e7809ec8fcbbf9119f2625d4dfc64a7b74a4303b1b19db9d7d373e11",
+    "aspect": "a6d98eefbe137c30e5860046bce7a3b8f80ef18e4cfbfc5225941c82f7b4d757",
+    "climate_1": "e3411e5017666c96ef65a8c267a1cb934aa6b47491ba3d0a172c7803753ae8fe",
+    "climate_2": "5d46a95c0958f73372cefd26e141440283d6291851b72718b12aef3022faf53c"
+  },
+  "native_runtime": {
+    "climate_binary_sha256": "d486f8d9420e9f72ee8f8e46f667259489e3b704ba595fd0bc806f6130dbc757",
+    "analysis_python_sha256": "5eba938ac367a3d37b143678b0e8c3fe867aa4e83118529a4e037ed514f0b00f",
+    "numpy_version": "2.5.3"
+  },
+  "budget": {
+    "requested_600_s_per_test": true,
+    "climate_virtual_memory_limit_per_process_bytes": 17179869184,
+    "mechanical_solve_wall_timeout_s": 600,
+    "PSS_peak_measured": false
+  },
+  "replay": {
+    "byte_identical_reports": 6,
+    "inherited_histories": 44,
+    "raw_native_reexecution": false
+  },
+  "regressions": {
+    "before_restore": 156,
+    "after_restore": 156,
+    "restored_log_sha256": "8d3d4978103b87e5a0b64e26ac0edaadbf3e4edabf365a8fedf8afe3b1474a87"
+  },
+  "archive": {
+    "root": "R6_T0_P1R35_20261218_NEW01",
+    "manifest_sha256": "83f6d260d9802be0d2e685462d203ac130eb371ba0efbfa3f2de33efa08c9f8c",
+    "files": 207,
+    "bytes": 39468975,
+    "exact_inventory_and_every_sha256": true,
+    "archive_sha256": "3857db71b7e56ae523a1c2eea5923c85b25993768cca1e28eb5da87ba0f0d600",
+    "archive_bytes": 5639369
+  },
+  "publication": "LOCAL_ONLY",
+  "physical_dt_s": null,
+  "CANON_R_G_SCOPE": "PASS",
+  "T0_R_D": "CLOSED_1_OF_8",
+  "M01": 0,
+  "WORLD_HISTORY_advances": 0
+}

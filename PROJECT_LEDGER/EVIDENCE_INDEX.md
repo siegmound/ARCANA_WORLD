@@ -1,3 +1,11 @@
+# R35 — Inizializzazione fisica originale — 2026-12-18
+
+R35 conserva 207 file FAIR in custodia locale, manifest 83f6d260d9802be0d2e685462d203ac130eb371ba0efbfa3f2de33efa08c9f8c. Receipt con SHA256, esiti e identità. Nessuna pubblicazione R35.
+
+[Chiusura](../docs/arcana/R6_ORIGINAL_PHYSICAL_INITIALIZATION_R35_20261218.md) · [Receipt](../experiments/r6_t0_r35/receipt.json)
+
+---
+
 # R34 — Chiusura fisica accoppiata — 2026-12-18
 
 R34 conserva 272 file FAIR e 13 di estratto Git LFS. Il receipt vincola gli hash, le identità native, i tentativi e il ripristino.

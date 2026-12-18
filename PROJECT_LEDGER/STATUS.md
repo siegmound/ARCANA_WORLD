@@ -1,3 +1,11 @@
+# R35 — Inizializzazione fisica originale — 2026-12-18
+
+R35 esegue quattro soluzioni meccaniche condizionali sul padre 4×4 della placca 5. Bilanci PASS, fit costitutivo nonlineare FAIL. ExoPlaSim due prove native manufactured PASS sui post; T1 fisico assente. T0-R-D CLOSED_1_OF_8.
+
+[Chiusura](../docs/arcana/R6_ORIGINAL_PHYSICAL_INITIALIZATION_R35_20261218.md) · [Receipt](../experiments/r6_t0_r35/receipt.json)
+
+---
+
 # R34 — Chiusura fisica accoppiata — 2026-12-18
 
 R34 chiude MOM6 Contract B manufactured in tutte le tre varianti. ASPECT riproduce la traccia Q2 e fallisce forza/lavoro integrati. G2/G3 ancora aperti e T1 fisico assente. T0-R-D CLOSED_1_OF_8.

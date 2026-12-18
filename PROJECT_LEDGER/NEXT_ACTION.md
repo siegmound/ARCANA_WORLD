@@ -1,3 +1,11 @@
+# R35 — Inizializzazione fisica originale — 2026-12-18
+
+Decisione sul modello isostatico con mantello fermo, quarzo-portante umido e olivina-portante secco. Qualificare la legge nonlineare, la fugacità e le fasi sulla finestra osservata; derivare il passo fisico. Integrare gli stock climatici nel restart e nei processi superficiali nativi.
+
+[Chiusura](../docs/arcana/R6_ORIGINAL_PHYSICAL_INITIALIZATION_R35_20261218.md) · [Receipt](../experiments/r6_t0_r35/receipt.json)
+
+---
+
 # R34 — Chiusura fisica accoppiata — 2026-12-18
 
 Sul padre 4×4 della placca 5 vincolare supporto normale, legge tangenziale, moto relativo e trazioni o cinematica differenziale al taglio con bilanci e scadenza. Completare la legge per strato e la composizione fisica, derivare il passo. ASPECT richiede attribuzione delle trazioni e del lavoro. Il Fortran frazionario richiede il collegamento al provider ExoPlaSim.
