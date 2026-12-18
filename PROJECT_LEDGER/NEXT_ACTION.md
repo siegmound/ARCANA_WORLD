@@ -2,7 +2,7 @@
 
 Conservare il checkpoint decennale e le incertezze cumulative. Qualificazione predittiva globale, contatti discreti, trasporto di fusione e regimi oltre il decennio richiedono estensione governata. Nessuna promozione WORLD_HISTORY o M01.
 
-[Chiusura](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md) · [Receipt](../experiments/r6_t0_r40_continuation/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/6e9e7b013b93cfb360ba3ce0aca029e061b30370)
+[Chiusura](../docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R40_CONTINUATION_20261218.md) · [Receipt](../experiments/r6_t0_r40_continuation/receipt.json) · [Evidenza Git LFS](https://github.com/siegmound/ARCANA_WORLD/tree/6e9e7b013b93cfb360ba3ce0aca029e061b30370) · [Commit scientifico](https://github.com/siegmound/ARCANA_WORLD/commit/95fed5c8e1b213e1d20640e1a01fb5dfc7dbc851)
 
 ---
 
