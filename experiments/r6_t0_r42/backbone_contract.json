@@ -1,0 +1,47 @@
+{
+  "schema": "ARCANA_R42_PLANETARY_BACKBONE_INTERFACE_V1",
+  "architecture": ["A_FULL_MANTLE_ADAPTIVE", "P3_MINIMUM_CLOSED_SUBSYSTEM_CAUSAL_STORE"],
+  "authority": "EXPERIMENTAL_GEODYNAMIC_HISTORY",
+  "support": {
+    "geometry": "SOURCE global conforming triangular material owners",
+    "time": "physical seconds since authorial T0",
+    "identity": ["history_id", "branch_id", "checkpoint_id", "material_owner_id", "mesh_sha256", "clock_s", "payload_manifest_sha256"],
+    "temporal_query": "exact checkpoint or qualified replay from predecessor",
+    "spatial_query": "parent support or conservative restriction; child physics requires a provider solve",
+    "unknown": null
+  },
+  "outputs": {
+    "surface_geometry": {"unit": "m", "field": "geo.z"},
+    "moho_geometry": {"unit": "m", "field": "geo.a"},
+    "LAB_geometry": {"unit": "m", "field": "geo.b"},
+    "material_displacement": {"unit": "m", "field": "u"},
+    "material_velocity": {"unit": "m/s", "field": "v"},
+    "quadrature_stress": {"unit": "Pa", "field": "stress"},
+    "layer_heat": {"unit": "J", "field": "heat"},
+    "component_mass": {"unit": "kg", "field": "geo.mass"},
+    "mechanical_thermal_ledger": {"unit": "J", "field": "ledger"},
+    "sea_surface_equilibrium": {"unit": "m", "field": "geo.sea", "qualification": "hydrostatic reservoir equilibrium diagnostic"},
+    "ocean_salinity": null,
+    "atmospheric_state": null,
+    "precipitation": null,
+    "erosion_flux": null,
+    "sediment_flux": null,
+    "melt_transport": null,
+    "deep_mantle_flow": null,
+    "soil_chemistry": null,
+    "resource_grade": null
+  },
+  "layers": [
+    {"name":"climate","depends_on":["geodynamics"],"interface_version":"climate-geodynamics-v1","one_way_inputs":["surface elevation","land/ocean support","material motion"],"additional_inputs":["stellar spectral/radiative authority","atmosphere composition","surface thermodynamics"],"feedbacks":["ice/water mass loading","erosion","surface heat"],"admission":"conditional diagnostic only until omitted feedbacks are bounded; native geographical climate qualification open"},
+    {"name":"oceans","depends_on":["geodynamics","climate"],"interface_version":"ocean-geodynamics-v1","one_way_inputs":["bathymetry","water inventory","basal/topological motion"],"additional_inputs":["water temperature","salinity","wind stress","mass and heat flux"],"feedbacks":["water loading","ocean heat","sediment transport"],"admission":"R34 MOM6 Contract B coupon preserved; global initial state and exchange contracts open"},
+    {"name":"hydrology","depends_on":["geodynamics","climate","oceans"],"interface_version":"hydrology-geodynamics-v1","one_way_inputs":["topography","drainage support"],"additional_inputs":["precipitation","evaporation","permeability","water storage"],"feedbacks":["erosion","groundwater pressure","water load"],"admission":"routing geometry diagnostic available; physical water transfer requires conservative source closure"},
+    {"name":"soils","depends_on":["geodynamics","climate","hydrology"],"interface_version":"soil-geodynamics-v1","one_way_inputs":["terrain","parent material support"],"additional_inputs":["mineralogy","weathering chemistry","organic matter"],"feedbacks":["sediment","carbon","water"],"admission":"unknown soil fields remain null"},
+    {"name":"geological_resources","depends_on":["geodynamics","hydrology","soils"],"interface_version":"resource-geodynamics-v1","one_way_inputs":["strain","pressure","temperature","material support"],"additional_inputs":["composition","transport","reaction kinetics","enrichment"],"feedbacks":["fluid migration","chemical mass transfer"],"admission":"hypothesis catalog only; grade and deposits unknown"},
+    {"name":"Deep","depends_on":["geodynamics","geological_resources"],"interface_version":"deep-geodynamics-v1","one_way_inputs":["layer geometry","strain","pressure-temperature support"],"additional_inputs":["deep composition","full mantle circulation","melt and reaction models"],"feedbacks":["basal traction","heat","mass exchange"],"admission":"full mantle adaptive architecture retained; closed reduced reservoir only"},
+    {"name":"ecosystems","depends_on":["climate","oceans","hydrology","soils"],"interface_version":"ecosystem-geodynamics-v1","one_way_inputs":["habitat support","environmental history"],"additional_inputs":["biological initialization","nutrient and carbon states"],"feedbacks":["carbon","albedo","soil"],"admission":"conditional independent layer after its own state and feedback bounds"},
+    {"name":"civilizations","depends_on":["ecosystems","hydrology","geological_resources"],"interface_version":"civilization-geodynamics-v1","one_way_inputs":["terrain","hazard history","resource hypotheses"],"additional_inputs":["population","technology","social states"],"feedbacks":["land use","resource extraction","emissions"],"admission":"independent scenario layer after its own initialization"}
+  ],
+  "causal_reexecution": "If omitted feedback cannot be quantitatively bounded within the physical consumer tolerance, the downstream history remains conditional and any changed upstream forcing requires a new provenance branch and replay from the last unaffected checkpoint.",
+  "canonical_WORLD_HISTORY": false,
+  "M01": false
+}

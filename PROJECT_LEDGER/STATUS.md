@@ -1,3 +1,14 @@
+# R42 — Backbone fisico globale — 2026-12-18
+
+R42: continuazione della storia fisica globale sperimentale R41 fino a 27123.405156307 anni cumulativi. SOURCE_EVENT_GATE. Checkpoint r6checkpoint_e1a741fb020b79f9d85766ffaef19a1beb131487328b76a69caeb6fd2d9dfdd9. Tre rami conservati, 55 slab ammessi e 3 rifiutati, 156 regressioni locali. CPU multicore qualificata, archivio indicizzato content-addressed e contratto di trasferimento spaziale verificati. Evidenza 90c768860738c175ff608dbe4d1a3d281670c440, pubblicazione AWAITING_REMOTE_VERIFICATION. Archivio FAIR locale (9654 file), estratto Git LFS revisionato (53 file). CANON_R_G_SCOPE PASS, T0-R-D CLOSED_1_OF_8, nessun avanzamento WORLD_HISTORY o M01.
+
+
+- docs/arcana/R6_AUTONOMOUS_GLOBAL_PHYSICAL_EVOLUTION_R42_20261218.md
+- experiments/r6_t0_r42/receipt.json
+- experiments/r6_t0_r42/RESTORE.md
+
+---
+
 # R41 — Continuazione fisica globale — 2026-12-18
 
 R41: continuazione della storia fisica globale sperimentale R40 fino a 1000.000000000 anni cumulativi. TARGET_COMPLETE. Checkpoint r6checkpoint_701bfb3ec87b77cb00bc996b637f5c805d4b187ebf0acd2a2edfb0bbc31c71ac. Tre rami conservati, 36 slab ammessi e 1 rifiutati, 156 regressioni locali. Evidenza 5e465d81f055be48ee3c28f2a02aef0f7858e05f, pubblicazione PASS_INDEPENDENT_RESTORE. Archivio FAIR locale (560 file), estratto Git LFS revisionato (24 file). CANON_R_G_SCOPE PASS, T0-R-D CLOSED_1_OF_8, nessun avanzamento WORLD_HISTORY o M01. Commit scientifico pubblicato 05616fe21ee36fb38993dfc7addccae13a0d590d.
