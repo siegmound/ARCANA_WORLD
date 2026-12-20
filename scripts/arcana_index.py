@@ -185,6 +185,24 @@ def validate(db):
             dict(ACCEPTED=44, REJECTED=8, ELIGIBILITY=163), 'events')
     require(db.execute("SELECT count(*) FROM artifacts WHERE status='PIVOT'").fetchone()[0] == 9, 'pivots')
 
+
+def reconcile(db, meta):
+    # Compare object identities without reading scientific blobs.
+    previous = dict(db.execute('SELECT path,oid FROM tracked'))
+    for item in git('ls-tree', '-rlz', meta['head']).split(b'\0')[:-1]:
+        info, path = item.decode().split('\t', 1)
+        mode, _, oid, size = info.split()
+        if previous.pop(path, None) == oid:
+            continue
+        group = path.split('/')[0]
+        category = {'src':'runtime', 'scripts':'tools', 'docs':'documents',
+                    'tests':'tests', 'experiments':'historical', 'contracts':'authority',
+                    'PROJECT_LEDGER':'ledger'}.get(group, 'reference')
+        db.execute('INSERT OR REPLACE INTO tracked VALUES (?,?,?,?)',
+                   (path, oid, None if size == '-' else int(size), category))
+    db.executemany('DELETE FROM tracked WHERE path=?', [(k,) for k in previous])
+
+
 def snapshot(db, meta, inventory, no_fts):
     db.executescript("""
     PRAGMA user_version=1;
@@ -198,15 +216,7 @@ def snapshot(db, meta, inventory, no_fts):
     db.execute('INSERT INTO meta VALUES (?)', (encode(meta),))
     for table in TABLES:
         db.execute(f"CREATE VIEW {table} AS SELECT * FROM search_docs WHERE kind='{table}'")
-    for item in git('ls-tree', '-rlz', meta['head']).split(b'\0')[:-1]:
-        info, path = item.decode().split('\t', 1)
-        mode, _, oid, size = info.split()
-        group = path.split('/')[0]
-        category = {'src':'runtime', 'scripts':'tools', 'docs':'documents',
-                    'tests':'tests', 'experiments':'historical', 'contracts':'authority',
-                    'PROJECT_LEDGER':'ledger'}.get(group, 'reference')
-        db.execute('INSERT INTO tracked VALUES (?,?,?,?)',
-                   (path, oid, None if size == '-' else int(size), category))
+    reconcile(db, meta)
     records(db, meta['head'])
     if inventory:
         names = {json.loads(v)['filename']: k for k,v in db.execute(
@@ -235,6 +245,20 @@ def snapshot(db, meta, inventory, no_fts):
     validate(db)
 
 
+def update(old, db, meta):
+    """Reuse the immutable inventory and change only added, changed or absent paths."""
+    old.backup(db)
+    db.execute('UPDATE meta SET snapshot=?', (encode(meta),))
+    reconcile(db, meta)
+    db.execute('DELETE FROM edges')
+    db.execute('DELETE FROM search_docs')
+    records(db, meta['head'])
+    if db.execute("SELECT 1 FROM sqlite_master WHERE name='keywords'").fetchone():
+        db.execute('DELETE FROM keywords')
+        db.execute("INSERT INTO keywords(rowid,title) SELECT rowid,id||' '||phase||' '||domain||' '||status FROM search_docs")
+    validate(db)
+
+
 def build(args):
     db = args.db
     inventory = args.inventory
@@ -242,6 +266,7 @@ def build(args):
                 inventory=digest(inventory) if inventory else None, schema=1, no_fts=args.no_fts)
     with Path(str(db) + '.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
+        reuse = False
         if db.exists():
             old = sqlite3.connect(db.resolve().as_uri() + '?mode=ro', uri=True)
             before = json.loads(old.execute('SELECT snapshot FROM meta').fetchone()[0])
@@ -250,13 +275,21 @@ def build(args):
                 validate(old)
                 print('UNCHANGED')
                 return
-            old.close()
+            reuse = args.command == 'update' and dict(before, head=meta['head']) == meta
+            if reuse:
+                validate(old)
+            else:
+                old.close()
         with tempfile.NamedTemporaryFile(dir=db.parent, delete=False) as out:
             path = Path(out.name)
         try:
             conn = sqlite3.connect(path)
             with conn:
-                snapshot(conn, meta, inventory, args.no_fts)
+                if reuse:
+                    update(old, conn, meta)
+                    old.close()
+                else:
+                    snapshot(conn, meta, inventory, args.no_fts)
             conn.close()
             os.replace(path, db)
         finally:
@@ -293,7 +326,7 @@ def main():
             with expected:
                 snapshot(expected, meta, None, True)
             for table in ('tracked', 'search_docs', 'edges'):
-                sql = f'SELECT * FROM {table} ORDER BY rowid'
+                sql = f'SELECT * FROM {table} ORDER BY 1,2,3'
                 require([tuple(x) for x in db.execute(sql)] == expected.execute(sql).fetchall(), table)
             if args.inventory:
                 require(digest(args.inventory) == meta['inventory'], 'inventory')
@@ -313,7 +346,8 @@ def main():
         if writer:
             writer.writerow(['table', 'json'])
         for t in ['search_docs', 'edges'] + (['tracked', 'locations'] if args.private else []):
-            for row in db.execute(f'SELECT * FROM {t} ORDER BY rowid'):
+            order = 'path' if t == 'tracked' else 'rowid'
+            for row in db.execute(f'SELECT * FROM {t} ORDER BY {order}'):
                 data = dict(row)
                 if 'detail' in data:
                     data['detail'] = json.loads(data['detail'])
