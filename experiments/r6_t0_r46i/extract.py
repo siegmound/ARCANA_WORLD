@@ -16,9 +16,8 @@ def extract(work, result):
     freeze = read('freeze.json')
     if sha(result) != freeze['schedule'] or sha(work / 'catalog.json') != read('segment.json')['catalog']:
         raise ValueError('schedule or HCH catalog')
-    for key, name in [('oracle', 'oracle.jsonl')]:
-        if sha(work / name) != freeze[key]:
-            raise ValueError(name)
+    if sha(work / 'oracle.jsonl') != freeze['oracle']:
+        raise ValueError('oracle')
     checkpoints = read('catalog.json')
     pivots = read('pivots.json')['indices']
     oracle = {}
