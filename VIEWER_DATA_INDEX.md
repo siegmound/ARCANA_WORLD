@@ -1,3 +1,5 @@
+> Sospensione attiva. Fuori FAIR è verificata la fixture Git T0. Accesso ai frame storici subordinato alla disponibilità delle dipendenze. [Limiti](LOSS_AND_LIMITATIONS.md).
+
 # Viewer · dati R6
 
 [Ingresso](PROJECT_LEDGER/README.md) · [Ripristino](experiments/r6_t0_r46i/RESTORE.md)

@@ -1,173 +1,86 @@
 {
-  "R46H_gates": {
-    "G0": "PASS",
-    "GA": "PARTIAL_SHARED_HOLDS",
-    "GB": "PASS_SAME_ABI_NUMERIC",
-    "GC": "NO_GAIN_NATIVE_DELTA",
-    "GD": "PASS_RECORDED_SCHEDULE_PARTIAL_CONTROLLER",
-    "GE": "PASS_MEASURED_COVERAGE",
-    "GF": "CONDITIONAL_ONLY",
-    "GG": "PASS_LOCAL_AND_REMOTE_DERIVED_RESTORE"
-  },
-  "as_of": "2026-12-20",
-  "branch": "r6/g36r2-fair-repair-20261127",
-  "canonical_scope_state": {
-    "CANON_R_G_SCOPE": "PASS",
-    "M01": false,
-    "T0-R-D": "CLOSED_1_OF_8",
-    "WORLD_HISTORY_advances": 0
-  },
-  "checkpoint_id": "r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be",
-  "clock_s": 1047434469304.6006,
-  "custody": {
-    "campaign": 310164307968,
-    "r46i": 89669632,
-    "stage": "after independent restore and scratch release, before publication receipt",
-    "tree": 569553571840
-  },
-  "evidence_refs": {
-    "R44": "2e5e6344290a4f048a3c0719a9e2766695ad4fa8",
-    "R46H": "d64138f99340baafb80f35ada63409494278009c",
-    "R46I": {
-      "archive_bytes": 87788225,
-      "archive_sha256": "4cd606c180fe423b58699f68278947b748200be794e016ed241ac99e78bee14a",
-      "as_of": "2026-12-20T12:30:38.413931+00:00",
-      "before": {
-        "campaign": 310735437824,
-        "initial_staging_excluded": 10960896,
-        "tree": 573278851072
-      },
-      "campaign_freed_bytes": 660938752,
-      "custody": {
-        "campaign": 310157291520,
-        "stage": "after cleanup batch",
-        "tree": 569545293824
-      },
-      "exact_cold_restore": true,
-      "files": 73,
-      "freed_bytes": 3784871936,
-      "inventory_sha256": "032bc9a3a662f39a440f8c2d6278cfdcffd1c0595b678bd6c43937c4983739ce",
-      "manifest_sha256": "31d47bde8091216c83146c3a55bd7fa524b7eae1985edbf643c5994b7858ab32",
-      "parent": "277ea4fc0f919f2313a84ab12a77eb5f29dafe7d",
-      "parent_inventory": [
-        283,
-        22
-      ],
-      "phase": "R46-I",
-      "physical_advances": 0,
-      "production": "NOT_AUTHORIZED",
-      "pytest_caches": 13,
-      "python_caches": 389,
-      "release": "same-device, external backup UNKNOWN",
-      "review_unknown": 140,
-      "rollback": 0,
-      "science_admin_commit": "6e6ba278456bc2f53e3068b1779eaa7134e35848",
-      "scope": "Git plus private metadata, no new LFS",
-      "status": "PARTIAL_SHARED_HOLDS",
-      "tests": {
-        "format": 4,
-        "frames": 18,
-        "hch": 9,
-        "index": 5,
-        "physical_catalog": 149,
-        "regression": 156,
-        "viewer_catalog": 105,
-        "writer": 3
-      },
-      "type": "admin",
-      "verified_archives": 16,
-      "work": 31,
-      "worktrees": 13
-    },
-    "science": "ed640442dd16f03a19cdafbcc11a413f378b1496"
-  },
-  "history": {
-    "R44_states": 132,
-    "branches": 3,
-    "checkpoints": 149,
-    "eligibility": 163,
-    "inherited": 44,
-    "rejected": 8
-  },
-  "julian_years": 33191.19544276499,
-  "latest_physical_phase": "R44",
-  "latest_scientific_phase": "R46-H",
-  "latest_verified_phase": "R46-I",
-  "next_action": "R47-P proposta, previa autorizzazione distinta. R48 verso 100 ka solo dopo qualifica e nuovo mandato.",
-  "open_gates": [
-    "writer online",
-    "controller e 8 rifiuti",
-    "P03/P09 e irreversibilità",
-    "solver",
-    "replica indipendente",
-    "forcing a 33738.945771 anni, margine al limite 0.001"
-  ],
-  "parent_closure": "277ea4fc0f919f2313a84ab12a77eb5f29dafe7d",
-  "physical_advances": 0,
-  "production_authorization": "NOT_AUTHORIZED",
-  "publication": {
-    "authority": "D-R46I",
-    "commit": "4bff386e1afb33befd67a86d966125c4d2486a20",
-    "custody": {
-      "campaign": 310164307968,
-      "r46i": 89669632,
-      "stage": "after independent restore and scratch release, before publication receipt",
-      "tree": 569553571840
-    },
-    "date": "2026-12-20",
-    "export_sha256": "e4ec2bb1069e6d2cc537cc0cac02a45780332d3aa519b18e8538618f009b2cca",
-    "id": "R46I:PUBLISH:1",
-    "parent": "R46I:ADMIN:1",
-    "phase": "R46-I",
-    "physical_advances": 0,
-    "remote": {
-      "counts": {
-        "artifacts": 25,
-        "campaigns": 8,
-        "checkpoints": 149,
-        "cleanup_receipts": 1,
-        "decisions": 3,
-        "documents": 18,
-        "edges": 949,
-        "events": 215,
-        "gates": 15,
-        "holds": 5,
-        "locations": 0,
-        "tests": 14,
-        "tools": 2,
-        "tracked": 51141
-      },
-      "meta": {
-        "head": "4bff386e1afb33befd67a86d966125c4d2486a20",
-        "inventory": null,
-        "no_fts": false,
-        "schema": 1,
-        "scope": "campaign"
-      }
-    },
-    "result": "VERIFIED",
-    "tests": 177,
-    "type": "publication"
-  },
-  "repo": "siegmound/ARCANA_WORLD",
-  "schema": "ARCANA.continuation/1",
-  "status": "REMOTE_VERIFIED",
-  "status_by_lineage": {
-    "R3": "R3.26 bridge",
-    "R4": "R4.34 selector",
-    "R5": "R5.7 seal, R5.14 historical, R5.17 design",
-    "R6": "R44 conditional, stopped",
-    "authorial": "independent, unchanged"
-  },
-  "transaction": {
-    "authority": "D-R46I",
-    "checkpoint": "r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be",
-    "date": "2026-12-20",
-    "delta_s": 0,
-    "id": "R46I:ADMIN:1",
-    "manifest": "31d47bde8091216c83146c3a55bd7fa524b7eae1985edbf643c5994b7858ab32",
-    "parent": "277ea4fc0f919f2313a84ab12a77eb5f29dafe7d",
-    "phase": "R46-I",
-    "type": "admin"
-  }
+ "R46H_gates": {
+  "G0": "PASS",
+  "GA": "PARTIAL_SHARED_HOLDS",
+  "GB": "PASS_SAME_ABI_NUMERIC",
+  "GC": "NO_GAIN_NATIVE_DELTA",
+  "GD": "PASS_RECORDED_SCHEDULE_PARTIAL_CONTROLLER",
+  "GE": "PASS_MEASURED_COVERAGE",
+  "GF": "CONDITIONAL_ONLY",
+  "GG": "PASS_LOCAL_AND_REMOTE_DERIVED_RESTORE"
+ },
+ "administrative_phase": "PORTABLE_SURVIVAL_SEAL",
+ "as_of": "2026-12-20",
+ "availability": {
+  "CODE_AND_DOCS_VERIFIED": "GITHUB_BASELINE",
+  "DISASTER_RECOVERY": "PUBLIC_GIT_ONLY",
+  "FULL_HISTORY_RESTORE": "PARTIAL_OR_UNAVAILABLE",
+  "INPUT_CLOSURE": "PARTIAL",
+  "P0": "PARTIAL_LOCAL_DEPENDENCIES",
+  "RESTART_FROM_R44": "UNKNOWN_OR_BLOCKED",
+  "RESTART_R44_RAW": "VERIFIED_LOCAL_READ_ONLY",
+  "private_destination": "PENDING_OWNER_DECISION"
+ },
+ "branch": "r6/g36r2-fair-repair-20261127",
+ "canonical_scope_state": {
+  "CANON_R_G_SCOPE": "PASS",
+  "M01": false,
+  "T0-R-D": "CLOSED_1_OF_8",
+  "WORLD_HISTORY_advances": 0
+ },
+ "checkpoint_id": "r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be",
+ "clock_s": 1047434469304.6006,
+ "evidence_refs": {
+  "manifest": "PORTABLE_SEAL_MANIFEST.json",
+  "parent": "experiments/r6_t0_r46i/receipt.json",
+  "receipt": "SEAL_RECEIPT.json"
+ },
+ "history": {
+  "R44_states": 132,
+  "branches": 3,
+  "checkpoints": 149,
+  "eligibility": 163,
+  "inherited": 44,
+  "rejected": 8
+ },
+ "julian_years": 33191.19544276499,
+ "last_historical_physical_clock": 1047434469304.6006,
+ "last_restart_available": null,
+ "latest_physical_phase": "R44",
+ "latest_scientific_phase": "R46-H",
+ "latest_verified_phase": "R46-I",
+ "next_action": "Preserve private archives outside FAIR on explicit owner instructions. No production.",
+ "open_gates": [
+  "writer online",
+  "controller e 8 rifiuti",
+  "P03/P09 e irreversibilit\u00e0",
+  "solver",
+  "replica indipendente",
+  "forcing a 33738.945771 anni, margine al limite 0.001"
+ ],
+ "parent_closure": "1fdf8b86477d502318972ef73305e6ed611e17fa",
+ "physical_advances": 0,
+ "production_authorization": "NOT_AUTHORIZED",
+ "repo": "siegmound/ARCANA_WORLD",
+ "schema": "ARCANA.suspension/1",
+ "status": "SUSPENDED_BY_AUTHOR_RESOURCE_LIMIT",
+ "status_by_lineage": {
+  "R3": "R3.26 bridge",
+  "R4": "R4.34 selector",
+  "R5": "R5.7 seal, R5.14 historical, R5.17 design",
+  "R6": "R44 conditional, stopped",
+  "authorial": "independent, unchanged"
+ },
+ "transaction": {
+  "author": "ARCANA author mandate, executed by Codex",
+  "date": "2026-12-20",
+  "decision": "SUSPENDED_BY_AUTHOR_RESOURCE_LIMIT",
+  "delta_s": 0,
+  "id": "PORTABLE_SURVIVAL_SEAL:ADMIN:1",
+  "manifest_sha256": "ab376728ba54790fab70615e1d4facedb1f9e44f44f478938ef203180d8063b5",
+  "parent": "1fdf8b86477d502318972ef73305e6ed611e17fa",
+  "tag": "arcana-portable-seal-r46i-20261220",
+  "type": "administrative suspension",
+  "verified_public_commit": "587632a96fe723cc4bcd3a77c38cc111c48c0f66"
+ }
 }

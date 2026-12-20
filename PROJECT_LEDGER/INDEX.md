@@ -1,3 +1,5 @@
+> [Seal e stato corrente](../ARCANA_SUSPENDED_CURRENT_STATE.md) · [Manifest](../PORTABLE_SEAL_MANIFEST.json) · [Ripristino](../UNSEAL_AND_REBUILD.md). I comandi precedenti sono storici.
+
 # Indice ARCANA
 
 [Ingresso](README.md) · [Timeline](STATUS.md) · [Decisioni](DECISIONS.md) · [Gate](OPEN_GATES.md) · [Viewer](../VIEWER_DATA_INDEX.md) · [Indice e restore](../experiments/r6_t0_r46i/RESTORE.md)

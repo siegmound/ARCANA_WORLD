@@ -1,3 +1,5 @@
+> Fotografia storica del parent. [Usare il nuovo handoff di sospensione](ARCANA_SUSPENDED_CURRENT_STATE.md).
+
 # ARCANA WorldSim · R46-I · 2026-12-20
 
 **Fermo a R44. Produzione NOT_AUTHORIZED.** R46-I è amministrativa (REMOTE_VERIFIED). Ultima qualifica scientifica R46-H. Avanzamenti in questa fase 0. Un solo run operativo, inattivo.

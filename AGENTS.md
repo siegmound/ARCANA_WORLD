@@ -1,3 +1,5 @@
+> SUSPENDED_BY_AUTHOR_RESOURCE_LIMIT. Read PROJECT_LEDGER/README.md first. No production or transfer of private archives without new authorization.
+
 # ARCANA WORLD — Codex / AI agent entrypoint
 
 The **only maintained operational development handoff** is `PROJECT_LEDGER/`. Read in order:

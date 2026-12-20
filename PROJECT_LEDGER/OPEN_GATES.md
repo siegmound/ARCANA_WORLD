@@ -1,3 +1,5 @@
+> Sospensione attiva. Nessun gate di produzione riaperto.
+
 # R47-P · gate aperti
 
 - writer online

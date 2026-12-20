@@ -1,10 +1,7 @@
-# ARCANA WorldSim
+# ARCANA WorldSim · sospeso
 
-**[Inizia dal PROJECT_LEDGER](PROJECT_LEDGER/README.md)** sul ramo `r6/g36r2-fair-repair-20261127`. La storia fisica sperimentale è ferma a R44. La manutenzione degli indici non autorizza la produzione.
+**SUSPENDED_BY_AUTHOR_RESOURCE_LIMIT · PRODUCTION_NOT_AUTHORIZED**
 
-- [WorldSim e cronologia](PROJECT_LEDGER/STATUS.md)
-- [Autorità, canone e linee storiche](PROJECT_LEDGER/INDEX.md)
-- [Viewer e dati disponibili](VIEWER_DATA_INDEX.md)
-- [Ambiente Linux](environment-r6-linux.yml) e [installazione, ricerca e restore](experiments/r6_t0_r46i/RESTORE.md)
+[Aprire il registro operativo](PROJECT_LEDGER/README.md) prima di intervenire. Il progetto pubblico è recuperabile dal tag arcana-portable-seal-r46i-20261220. Il canone privato, lo starter e l'ultimo checkpoint richiedono un trasferimento distinto a cura del titolare.
 
-[Versione storica integrale](https://github.com/siegmound/ARCANA_WORLD/blob/277ea4fc0f919f2313a84ab12a77eb5f29dafe7d/README.md)
+[Stato](ARCANA_SUSPENDED_CURRENT_STATE.md) · [Recupero](UNSEAL_AND_REBUILD.md) · [Perdite e limiti](LOSS_AND_LIMITATIONS.md) · [Viewer](VIEWER_DATA_INDEX.md)

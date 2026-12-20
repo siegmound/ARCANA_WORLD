@@ -1,13 +1,9 @@
-# START HERE · ARCANA R6
+# START HERE · ARCANA sospeso
 
-Aprire [stato corrente](CURRENT_STATE.md) e [bitácora](STATUS.md), poi verificare il ramo e il commit con Git. Per le nuove chat trasferire [il documento esportabile](../ARCANA_WORLD_CURRENT_STATE_R46I.md) e [i dati strutturati](../CONTINUATION_STATE.json). Il vecchio handoff R15 è storico.
+**SUSPENDED_BY_AUTHOR_RESOURCE_LIMIT · PRODUCTION_NOT_AUTHORIZED**
 
-| Domanda | Riferimento |
-|---|---|
-| Quali atti governano la prossima scelta? | [Decisioni](DECISIONS.md) · [Gate aperti](OPEN_GATES.md) · [Roadmap proposta](ROADMAP.md) |
-| Dove sono evidenze, dati e strumenti? | [Indice](INDEX.md) · [Viewer](../VIEWER_DATA_INDEX.md) · [Restore](../experiments/r6_t0_r46i/RESTORE.md) |
-| Come aggiornare il registro? | [Protocollo](PROCEDURE.md) · [Policy storica](LEGACY_CLEANUP.md) |
+1. Leggere [handoff di sospensione](../ARCANA_SUSPENDED_CURRENT_STATE.md), [stato](CURRENT_STATE.md) e [bitácora](STATUS.md). Non riavviare la simulazione.
+2. Consultare [manifest](../PORTABLE_SEAL_MANIFEST.json), [ricevuta](../SEAL_RECEIPT.json), [limiti](../LOSS_AND_LIMITATIONS.md) e [recupero](../UNSEAL_AND_REBUILD.md).
+3. Per la sola consultazione usare [indice](INDEX.md), [decisioni](DECISIONS.md), [gate](OPEN_GATES.md), [roadmap](ROADMAP.md) e [protocollo](PROCEDURE.md).
 
-Su conflitto prevalgono contratti, ricevute e manifest del relativo ambito. Fermarsi davanti a identità incoerenti. Nessuna autorizzazione di avanzamento.
-
-[Versione storica integrale](https://github.com/siegmound/ARCANA_WORLD/blob/277ea4fc0f919f2313a84ab12a77eb5f29dafe7d/PROJECT_LEDGER/README.md)
+Lo stato R46-I precedente è storico. Prima della perdita dell'accesso resta da concordare il trasferimento dei due archivi privati. Contratti e manifest prevalgono entro il proprio ambito.

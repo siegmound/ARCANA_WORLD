@@ -1,3 +1,17 @@
+# PORTABLE_SURVIVAL_SEAL:ADMIN:1 · 2026-12-20 · sospensione amministrativa
+
+<!-- PORTABLE_SURVIVAL_SEAL:ADMIN:1
+{"author": "ARCANA author mandate, executed by Codex", "date": "2026-12-20", "decision": "SUSPENDED_BY_AUTHOR_RESOURCE_LIMIT", "delta_s": 0, "id": "PORTABLE_SURVIVAL_SEAL:ADMIN:1", "manifest_sha256": "ab376728ba54790fab70615e1d4facedb1f9e44f44f478938ef203180d8063b5", "parent": "1fdf8b86477d502318972ef73305e6ed611e17fa", "tag": "arcana-portable-seal-r46i-20261220", "type": "administrative suspension", "verified_public_commit": "587632a96fe723cc4bcd3a77c38cc111c48c0f66"}
+-->
+
+Mandato dell'autore per la prevista perdita di accesso a FAIR. Parent R46-I `1fdf8b86477d502318972ef73305e6ed611e17fa`. Delta 0 s, R44 a 1047434469304.6006 s. Nessun nuovo solver, nessuna evoluzione o modifica del canone. SUSPENDED_BY_AUTHOR_RESOURCE_LIMIT e PRODUCTION_NOT_AUTHORIZED.
+
+- P0 · [GitHub Actions](https://github.com/siegmound/ARCANA_WORLD/actions/runs/50650000902) ha verificato l'inventario Git R46-I, il catalogo, gli input fissati e la fixture T0. Verificati 53 oggetti LFS. Due bundle e materiali extra nel core privato. P0 esterno incompleto.
+- P1 · Input di costruzione parziali, starter locale controllato. Runtime e componenti upstream da riqualificare sulla macchina futura.
+- P2 · Cold restore locale del pacchetto opzionale con 319 oggetti e 78 campi sui tre rami. Autonomia di restart sconosciuta.
+- P3/P4 · Log causali e Viewer nel core, pivot e archivi originali a rischio alla perdita di accesso. Nessuna cancellazione degli originali. [Dettagli](../LOSS_AND_LIMITATIONS.md).
+- [Manifest](../PORTABLE_SEAL_MANIFEST.json) SHA256 `ab376728ba54790fab70615e1d4facedb1f9e44f44f478938ef203180d8063b5`. [Ricevuta](../SEAL_RECEIPT.json). Verificare il tag annotato arcana-portable-seal-r46i-20261220 esternamente. Trasferimento privato in attesa del titolare. [Condizioni di riapertura](../UNSEAL_AND_REBUILD.md).
+
 # R46-I · R46I:PUBLISH:1 · 2026-12-20 · verifica remota
 
 <!-- R46I:PUBLISH:1

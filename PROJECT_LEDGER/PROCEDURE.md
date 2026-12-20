@@ -1,3 +1,5 @@
+> Sospensione attiva. Non rigenerare le viste R46-I sul ramo sigillato. Le verifiche storiche usano il checkout isolato del parent.
+
 # Protocollo per la bitácora
 
 1. Confermare ramo, HEAD, worktree, autorizzazione e ricevute. Non attribuire a main lo stato R6. Verificare [decisioni](DECISIONS.md), sorgenti e manifest prima di riferire un PASS.
