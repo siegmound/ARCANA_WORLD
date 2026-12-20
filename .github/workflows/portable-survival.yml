@@ -1,0 +1,29 @@
+name: Portable survival checks
+on:
+  push:
+    branches: [r6/g36r2-fair-repair-20261127]
+    paths:
+      - 'experiments/portable_seal/**'
+      - '.github/workflows/portable-survival.yml'
+    tags: [arcana-portable-seal-r46i-20261220]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+      - name: Check Git, SOURCE geometry and historical catalog
+        run: python3 experiments/portable_seal/check.py
+      - name: Run isolated storage fixtures
+        run: |
+          python3 -m venv "$RUNNER_TEMP/qa"
+          source "$RUNNER_TEMP/qa/bin/activate"
+          python -m pip install --only-binary=:all: numpy==2.2.6 pytest==8.4.2
+          export PYTHONPATH="$PWD/experiments/r6_t0_r42:$PWD/experiments/r6_t0_r43s:$PWD/experiments/r6_t0_r45c:$PWD/experiments/r6_t0_r46h"
+          python -m pytest -q -p no:cacheprovider tests/test_r44_restart_writer.py experiments/r6_t0_r45c/test_pack.py experiments/r6_t0_r46h/test_history.py experiments/r6_t0_r46i/test_index.py
