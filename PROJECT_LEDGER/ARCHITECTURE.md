@@ -1,3 +1,5 @@
+> Documento storico. Le priorità e i nomi di fase qui sotto valgono alla data indicata. [Stato operativo R6](README.md).
+
 # Architettura di orchestrazione e retention
 
 ```text
@@ -31,4 +33,4 @@ Fonti: `docs/arcana/B6N4A_EVENT_IMPACT_AND_STATE_SIGNIFICANCE.md`, `docs/arcana/
 
 **Independently adaptive domain retention, causally consistent WORLD_HISTORY:** logical domain/region streams (geology/materials, hydrology, Deep, climate, biology, populations), each with domain-specific event, delta and state-significance rules, replay/checkpoint coverage and provenance. Calm reconstructible intervals retain sparse states; intense transitions/uncertainty/irreversible impacts retain dense event boundaries and PRE/POST when required. A change in one domain does not cause a redundant global state copy, but genuine cross-domain effects and coupling must be recorded. A global catalog binds compatible domain read views and solver-restart frontiers, with atomic coupling and explicit UNKNOWN. Logical separation does not require new uncoordinated DB servers or replace B0. Based on B6N4-A/B6N6; source contracts remain governing, no numerical thresholds invented.
 
-**Current priority:** eliminate repeated simulation JSON copies/serializations and measure real wall/CPU; requalify exact original oracles before 10k integrated synthetic benchmark. Only after that pursue 100k candidate and retrospective adaptive sampling; long-history B0 manifest/index optimization deferred. See `PROJECT_LEDGER/R6_INT10K_B2B3S_PASS_DOMAIN_RETENTION_RUNTIME_FIRST_20261030.md`. No production/science/solver authorization follows.
+**Historical priority (2026-10-30):** eliminate repeated simulation JSON copies/serializations and measure real wall/CPU; requalify exact original oracles before 10k integrated synthetic benchmark. Only after that pursue 100k candidate and retrospective adaptive sampling; long-history B0 manifest/index optimization deferred. See `PROJECT_LEDGER/R6_INT10K_B2B3S_PASS_DOMAIN_RETENTION_RUNTIME_FIRST_20261030.md`. No production/science/solver authorization follows.

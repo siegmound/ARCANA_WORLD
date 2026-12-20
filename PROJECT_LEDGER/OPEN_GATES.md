@@ -1,3 +1,10 @@
-# Gate aperti · proposta R47-P
+# R47-P · gate aperti
 
-Writer online, controller con otto rifiuti, P03/P09, solver, replica e revisione del forcing a 33738.945771 anni. Controllare il margine al limite 0.001. Nessuna autorizzazione di esecuzione o di evento irreversibile.
+- writer online
+- controller e 8 rifiuti
+- P03/P09 e irreversibilità
+- solver
+- replica indipendente
+- forcing a 33738.945771 anni, margine al limite 0.001
+
+Nessun evento irreversibile autorizzato. [Decisioni](DECISIONS.md)

@@ -1,6 +1,5 @@
-# ARCANA WorldSim — Current Development State Pointer
+# ARCANA · orientamento R6
 
-**Active, maintained development ledger:** [PROJECT_LEDGER/STATUS.md](PROJECT_LEDGER/STATUS.md).
-**New session procedure:** [PROJECT_LEDGER/NEW_CHAT.md](PROJECT_LEDGER/NEW_CHAT.md).
+[Aprire il riferimento mantenuto](PROJECT_LEDGER/README.md). Le indicazioni operative precedenti sono storiche.
 
-The earlier [docs/arcana/ARCANA_CURRENT_STATE.md](docs/arcana/ARCANA_CURRENT_STATE.md) is a historical PRE-B0 snapshot, **not** a current progress report. Consult scientific contracts and original immutable evidence for authority; a ledger update never rewrites a run verdict.
+[Versione storica integrale](https://github.com/siegmound/ARCANA_WORLD/blob/277ea4fc0f919f2313a84ab12a77eb5f29dafe7d/ARCANA_WORLD_CURRENT_STATE.md)

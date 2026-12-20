@@ -1,3 +1,16 @@
+# R46-I · R46I:ADMIN:1 · 2026-12-20 · chiusura amministrativa locale
+
+<!-- R46I:ADMIN:1
+{"authority": "D-R46I", "checkpoint": "r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be", "date": "2026-12-20", "delta_s": 0, "id": "R46I:ADMIN:1", "manifest": "31d47bde8091216c83146c3a55bd7fa524b7eae1985edbf643c5994b7858ab32", "parent": "277ea4fc0f919f2313a84ab12a77eb5f29dafe7d", "phase": "R46-I", "type": "admin"}
+-->
+
+Mandato D-R46I, parent R46-H. [Rapporto](../docs/arcana/R6_R46I_ORGANIZATION_INDEX_20261220.md) · [Receipt](../experiments/r6_t0_r46i/receipt.json) · [Indice](../experiments/r6_t0_r46i/index_validation.json). Commit di verifica amministrativa `6e6ba278456bc2f53e3068b1779eaa7134e35848`. GitHub in attesa di riscontro al momento di questa transazione.
+
+- Custodia del lotto in B, campagna 310735437824 più 10960896 iniziali di staging → 310157291520 e albero 573278851072 → 569545293824. Ritirati 2 checkout verificati e 15 directory di test. Zero rollback R46-I. R34 mantenuto. 13 checkout residui, 140 radici REVIEW_UNKNOWN al censimento. PARTIAL_SHARED_HOLDS.
+- Schema 1, 2321440 percorsi, 51132 file Git alla verifica amministrativa, 25 artefatti, 149 checkpoint, 215 eventi, 949 relazioni validate. Puntatori storici corretti e viste generate da questo registro.
+- Test 156 + 3 + 4 + 9 e 5 prove indice PASS. Due Viewer, 18 frame HTTP. Verificati 16 contenitori, ripristino amministrativo privato su radice distinta con 73 file oltre al manifest. SHA256 archivio `4cd606c180fe423b58699f68278947b748200be794e016ed241ac99e78bee14a`, manifest `31d47bde8091216c83146c3a55bd7fa524b7eae1985edbf643c5994b7858ab32`.
+- Clock e canone invariati. Zero avanzamenti. Conservati FAIL ASPECT, controller PARTIAL e NO_GAIN. Produzione NOT_AUTHORIZED. [Gate](OPEN_GATES.md) e [proposta successiva](ROADMAP.md) richiedono un mandato separato.
+
 # R46-H · Chiusura della pubblicazione · 2026-12-20
 
 Scienza ed640442dd16f03a19cdafbcc11a413f378b1496, pulizia e freeze 4db3d08d115135066242a09448f5b3e651e0398e, evidenza Git LFS d64138f99340baafb80f35ada63409494278009c. Chiusura sul ramo r6/g36r2-fair-repair-20261127. Verifiche indipendenti completate localmente sul FAIR e dal clone remoto sull'estratto pubblico.

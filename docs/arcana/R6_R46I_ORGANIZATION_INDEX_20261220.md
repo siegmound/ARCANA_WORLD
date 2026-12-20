@@ -71,3 +71,7 @@ Per la vista privata usare un DB distinto con build --scope tree --inventory FIL
 Prima, durante e dopo isolamento sono passate 156 regressioni, 3 writer, 4 formato, 9 HCH, il controllo eventi e 18 frame HTTP su due Viewer. Il [catalogo Viewer](../../VIEWER_DATA_INDEX.md) distingue 105 ancore esposte da 149 censite. I test indice coprono anche rinomina, rimozione, fallback, ambiguità, parità export, clock esatto, cicli e dangling. Nessuna modifica dell'operatore, della storia, dei pivot o dello schedule. Le due catene continue R46-H rimangono la prova di replay, senza una nuova esecuzione di due ore.
 
 [Restore e controlli locali](../../experiments/r6_t0_r46i/RESTORE.md). Il piano con allowlist, la ricevuta delle 17 operazioni, il grafo, le misure e gli inventari dettagliati sono privati. Il riscontro remoto riguarda solo Git e i metadati redatti. Nessun nuovo payload LFS.
+
+### Controprove
+
+Confrontati 149 record originali con HCH e con la vista redatta. Riscontrati contro SHA i 44 record di commit comuni e i 132 manifest dei tre rami. L'export pubblico dell'indice è identico partendo dai due perimetri privati a parità di commit. Il passaggio da 091052c6 a 59789c6c ha richiesto 1,21 s (campagna) e 5,28 s (albero) per l'aggiornamento. I file temporanei delle 156 regressioni hanno evidenziato contesa durante la rilettura degli archivi, con 200,70 s sul volume condiviso e 17,15 s con scratch separato. Entrambe le prove sono passate. I tempi dipendono dal carico concorrente.

@@ -10,8 +10,8 @@ The **only maintained operational development handoff** is `PROJECT_LEDGER/`. Re
 
 For a concrete task only, inspect the code, contracts, manifests and evidence explicitly cited there. These primary records **override** an outdated ledger; report conflicts, don't silently resolve them from old conversation memory. Do not use old PRE-B0 current-state notes or historical R3/R4/R5 continuation documents as R6 progress authority.
 
-ARCANA WorldSim is a scientific-tool orchestrator with candidate temporal windows, adaptive internal numerical steps and event/reconstruction-driven persistent states. Legacy simulations are not targets. ShellSet has already run parallel upstream tests; current F2A-V is a separate ARCANA global-matrix diagnostic.
+ARCANA WorldSim is a scientific-tool orchestrator with candidate temporal windows, adaptive internal numerical steps and event/reconstruction-driven persistent states. Legacy simulations are not targets. ShellSet has already run parallel upstream tests; historical F2A-V was a separate ARCANA global-matrix diagnostic.
 
 Before changes: check branch, HEAD, worktree and authorized scope. No Solver/factorization/forward evolution/canonical publication without explicit authorization. Keep immutable evidence and source locks unchanged, fail closed on UNKNOWN. At every **significant** gate update `STATUS.md`, `NEXT_ACTION.md`, `LOG.md`, `EVIDENCE_INDEX.md` and `ROADMAP.md` when affected, in one documented commit.
 
-See `PROJECT_LEDGER/NEW_CHAT.md` for the complete session protocol.
+See `PROJECT_LEDGER/NEW_CHAT.md` for the maintained session entry point.

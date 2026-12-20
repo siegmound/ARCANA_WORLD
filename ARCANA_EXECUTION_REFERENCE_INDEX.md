@@ -1,3 +1,5 @@
+> Documento storico. Le priorità e i nomi di fase qui sotto valgono alla data indicata. [Stato operativo R6](PROJECT_LEDGER/README.md).
+
 # ARCANA Execution & Reference Index
 
 Machine-readable companion: `ARCANA_EXECUTION_REFERENCE_INDEX.json`.
