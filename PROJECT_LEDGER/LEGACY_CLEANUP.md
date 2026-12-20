@@ -1,3 +1,9 @@
+# R45-C · Consolidamento verificato · 2026-12-20
+
+CLEANUP_PASS entro il perimetro R40–R44, due Viewer e worktree attivo. Confronto di sei archivi FAIR con ricevute, manifest e ripristini. Rimossi 18 duplicati, 17 directory di test e una cache dopo quarantena. Allocazione da 403550236672 a 393326727168 B, recupero 10223509504 B. I riferimenti Git e LFS condivisi, gli originali, le esecuzioni con evidenza unica e le dipendenze Viewer restano protetti. Piano e comandi di recupero in FAIR R45-C, file reviewed.json. I 156 test, tre fixture writer, 18 frame e replay finale su tre rami coincidono prima e dopo isolamento.
+
+Il checkpoint R44 ad7337d0 resta fermo a 33191,195 anni. CANON_R_G_SCOPE PASS, T0-R-D CLOSED_1_OF_8, WORLD_HISTORY e M01 invariati. Passo successivo limitato alla qualificazione dello storage. Nessuna autorizzazione di avanzamento. Vedere experiments/r6_t0_r45c/README.md.
+
 # Audit documenti legacy e proposta di pulizia
 **Stato:** prima ricognizione, non autorizza cancellazione indiscriminata. La precedente wave C0 ha già rimosso in sicurezza molte centinaia di entrypoint inutilizzati; vedere `docs/arcana/C0_E_CLEANUP_LEDGER.md`, `docs/arcana/CLEANUP_POLICY.md`, `docs/arcana/LEGACY_ARCHIVE_MAP.md`.
 
