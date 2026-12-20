@@ -1,0 +1,3 @@
+# NOT_AUTHORIZED
+
+The experiment qualifies archival mechanisms and replay of previously accepted physical times. The authoritative writer remains R44. No causal-only retention, canonical promotion, global continuation, change of forcing, M01 or destructive raw migration is admitted. No new physical clock exists. R44 controller rejections are preserved as evidence and have not been re-executed. Numeric padding and x87 ABI restrictions prevent raw substitution. Keep every historical authority, including provider failures, and restore the original R44 writer and input references if any candidate validation fails.

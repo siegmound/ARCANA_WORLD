@@ -1,0 +1,12 @@
+{
+  "schema":"HCH1",
+  "RAW_EXACT":"Original FAIR and native manifests only, including padding",
+  "NUMERIC_EXACT":"Same ABI, x87 first ten bytes in original order. Signed zero, NaN and payload preserved. Last six bytes canonical zero. No floating conversion.",
+  "CAUSAL_EXACT":"Recorded accepted schedule, two ordered half additions, original operators, significant bits and report comparison, no claim of rerunning rejected trials",
+  "DERIVED_VIEW":"Never a restart or canonical history",
+  "UNKNOWN":"No coverage or unqualified request",
+  "supported_domain":"geodynamics",
+  "support_id":"SOURCE_global",
+  "modes":["nominal","lower_viscosity","upper_viscosity"],
+  "physical_advances":0
+}

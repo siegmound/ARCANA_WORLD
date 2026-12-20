@@ -5,7 +5,7 @@ assert __debug__
 Q=BASE/'.arcana-r46h-quarantine'
 HOME=W
 batch=os.environ.get('BATCH','a')
-assert batch in ('a','b')
+assert batch in ('a','b','c')
 W=HOME/('batch-'+batch)
 def put(name,x):(W/name).write_text(json.dumps(x,indent=2))
 def hashfile(p):
@@ -39,15 +39,18 @@ def plan():
    if tree:clean(p,r['head'])
    sig,b=snapshot(p,tree)
    assert not any(p.is_relative_to(a['path']) or Path(a['path']).is_relative_to(p) for a in rows)
-   rows.append(dict(r,signature=sig,allocated=b,quarantine=str(Q/str(len(rows))),policy='DELETE_TEMPORARY' if p.name.startswith('pytest') else 'DELETE_OBSOLETE' if tree else 'DELETE_SUPERSEDED',risk='recoverable; on-demand legacy path restore',campaign=campaign(p.relative_to(BASE).parts[0])))
+   rows.append(dict(r,signature=sig,allocated=b,quarantine=str(Q/str(len(rows))),policy='DELETE_TEMPORARY' if p.name.startswith('pytest') or p.name=='__pycache__' else 'DELETE_OBSOLETE' if tree else 'DELETE_SUPERSEDED',risk='recoverable; on-demand legacy path restore',campaign=campaign(p.relative_to(BASE).parts[0])))
   except AssertionError as e:holds[str(p)]=str(e) or 'reference, link, protected or overlap'
  for f in sorted(HOME.glob('proof-*.json')):
+  if batch=='c':continue
   if (f.stem.split('-')[1] in ('27','28','29','30','41','42','43s','44','G47'))!=(batch=='b'):continue
   proof=read(f)
   for r in proof['plan']:add(r)
   old=HOME/f.name.replace('proof','old')
   if old.exists():
    for r in read(old):add(dict(r,pin=proof['pin']))
+ if batch=='c':
+  for r in read(HOME/'legacy.json'):add(r)
  if batch=='b':
   from fixtures import fixtures
   for r in fixtures():add(r)
