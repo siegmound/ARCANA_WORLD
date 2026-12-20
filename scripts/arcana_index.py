@@ -81,6 +81,7 @@ def records(db, head):
             key = phase + '/' + role.upper()
             add('artifacts', key, phase, 'custody', 'RECEIPT', src,
                 'DERIVED' if role == 'github' else 'ARCHIVE',
+                filename=path.split('/')[-1][6:].replace('_','-') + '-' + role + '.tar.zst',
                 role=role, visibility='private' if role == 'fair' else 'public',
                 restore=restore, hash_status='RECEIPT', **{k: a.get(k, UNKNOWN) for k in
                 ('archive_sha256', 'manifest_sha256', 'archive_bytes', 'files', 'root')})
@@ -89,6 +90,15 @@ def records(db, head):
         add('gates', 'R46-H/' + k, 'R46-H', 'history', v, src)
     for k, v in receipts[-1]['tests'].items():
         add('tests', 'QA/' + k, 'R46-H', 'verification', 'RECORDED', src, result=v)
+    for path, in db.execute("SELECT path FROM tracked WHERE path LIKE 'docs/arcana/R6%R4%202612%.md' ORDER BY path"):
+        match = re.search(r'_R(40_CONTINUATION|4[0-6][SCHI]?)_', path)
+        if match:
+            tag = match[1]
+            phase = {'40_CONTINUATION':'R40-continuation','43S':'R43-S','45C':'R45-C',
+                     '46H':'R46-H','46I':'R46-I'}.get(tag,'R'+tag)
+            add('documents', path, phase, 'report', 'REFERENCE', path)
+            if phase in phases:
+                edge(path,phase,'documents',path)
     for phase, path in [('R3', 'outputs/v0_6D1_R3_26/R3_26_H3_CANONICAL_BRIDGE_AUTHORITY.json'),
                         ('R4', 'contracts/R4_34_GEONOMICS_RUNTIME_SELECTOR_AUTHORITY_FREEZE_NATIVE_PARAMETER_MATERIALIZATION_PREFLIGHT_CONTRACT.json'),
                         ('R5', 'R5_7_FINAL_BLOCK_SEAL_AUTHORITY.json')]:
@@ -121,7 +131,7 @@ def records(db, head):
                     'SAME_ABI_NUMERIC', abi=cp['abi'], oracle=catalog['oracle'])
                 edge('pivot/' + key, 'R46-H/FAIR', 'restore_requires', src)
             edge(key, 'pivot/' + cp['pivot'], 'numeric_query', src)
-    edge('viewer', FINAL, 'viewer_reads', 'VIEWER_DATA_INDEX.md')
+    edge('viewer', catalog['checkpoints'][104]['checkpoint'], 'viewer_reads', 'VIEWER_DATA_INDEX.md')
     for kind in ('events', 'rejected', 'accepted'):
         for i, event in enumerate(catalog[kind]):
             key = f'R44/{kind}/{i:03}'
@@ -154,6 +164,8 @@ def validate(db):
     for k in graph:
         visit(k, set())
     files = set(k for k, in db.execute('SELECT path FROM tracked'))
+    for ref, in db.execute('SELECT DISTINCT evidence FROM edges'):
+        require(ref in files, 'missing edge evidence')
     for path, data in db.execute('SELECT locator,detail FROM search_docs'):
         require(path in files and json.loads(data).get('restore', path) in files, path)
     states = sorted((json.loads(v)['state'] for v, in db.execute('SELECT detail FROM checkpoints')),
@@ -208,6 +220,11 @@ def snapshot(db, meta, inventory, no_fts):
                 db.execute("INSERT INTO locations VALUES (?,?,?,?,?,?,'NOT_CHECKED')",
                            (str(path), r['dev'], r['ino'], r['bytes'], int(r['blocks512'])*512, r['mtime_ns']))
         db.execute('CREATE INDEX by_path ON locations(path)')
+    db.execute("""CREATE VIEW archive_locations AS
+        SELECT id, path, device, inode, logical_size, allocated_size, hash_status,
+        CASE WHEN path IS NULL THEN 'NOT_CHECKED' ELSE 'INVENTORIED' END AS presence
+        FROM artifacts LEFT JOIN locations ON
+        path LIKE '%/' || json_extract(detail,'$.filename') WHERE status='RECEIPT'""")
     if not no_fts and db.execute("SELECT sqlite_compileoption_used('ENABLE_FTS5')").fetchone()[0]:
         db.execute('CREATE VIRTUAL TABLE keywords USING fts5(title)')
         db.execute("INSERT INTO keywords(rowid,title) SELECT rowid,id||' '||phase||' '||domain||' '||status FROM search_docs")
@@ -311,6 +328,9 @@ def main():
     if cmd == 'checkpoint':
         sql.append("kind='checkpoints' AND (id=? OR json_extract(detail,'$.state.time_key')=? OR json_extract(detail,'$.state.clock_hex')=?)")
         params.extend([q]*3)
+    if cmd == 'artifact' and args.private:
+        for location in db.execute('SELECT * FROM archive_locations WHERE id=?',(q,)):
+            print(encode(dict(location)))
     if cmd == 'holds':
         sql.append("kind='holds'")
     if cmd == 'artifact' or re.fullmatch('[a-f0-9]{40}|[a-f0-9]{64}|r6checkpoint_[a-f0-9]{64}', q):
