@@ -1,3 +1,11 @@
+# R46-I · R46I:PUBLISH:1 · 2026-12-20 · verifica remota
+
+<!-- R46I:PUBLISH:1
+{"authority": "D-R46I", "commit": "4bff386e1afb33befd67a86d966125c4d2486a20", "custody": {"campaign": 310164307968, "r46i": 89669632, "stage": "after independent restore and scratch release, before publication receipt", "tree": 569553571840}, "date": "2026-12-20", "export_sha256": "e4ec2bb1069e6d2cc537cc0cac02a45780332d3aa519b18e8538618f009b2cca", "id": "R46I:PUBLISH:1", "parent": "R46I:ADMIN:1", "phase": "R46-I", "physical_advances": 0, "remote": {"counts": {"artifacts": 25, "campaigns": 8, "checkpoints": 149, "cleanup_receipts": 1, "decisions": 3, "documents": 18, "edges": 949, "events": 215, "gates": 15, "holds": 5, "locations": 0, "tests": 14, "tools": 2, "tracked": 51141}, "meta": {"head": "4bff386e1afb33befd67a86d966125c4d2486a20", "inventory": null, "no_fts": false, "schema": 1, "scope": "campaign"}}, "result": "VERIFIED", "tests": 177, "type": "publication"}
+-->
+
+Completata la pubblicazione autorizzata D-R46I del commit amministrativo `4bff386e1afb33befd67a86d966125c4d2486a20` su r6/g36r2-fair-repair-20261127. Clone GitHub indipendente senza oggetti condivisi, SHA, collegamenti operativi, viste, indice e 177 test verificati. Export redatto SHA256 `e4ec2bb1069e6d2cc537cc0cac02a45780332d3aa519b18e8538618f009b2cca`. Nessun nuovo payload LFS. Custodia dopo rilascio del clone di prova, campagna 310164307968 B e albero 569553571840 B. Il riferimento Git di questa registrazione si verifica esternamente. Stesso checkpoint di R46I:ADMIN:1, delta 0 s, canone invariato, hold e gate aperti. R47-P e produzione NOT_AUTHORIZED.
+
 # R46-I · R46I:ADMIN:1 · 2026-12-20 · chiusura amministrativa locale
 
 <!-- R46I:ADMIN:1

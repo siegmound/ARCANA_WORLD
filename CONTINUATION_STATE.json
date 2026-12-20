@@ -20,9 +20,10 @@
   "checkpoint_id": "r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be",
   "clock_s": 1047434469304.6006,
   "custody": {
-    "campaign": 310157291520,
-    "stage": "after cleanup batch",
-    "tree": 569545293824
+    "campaign": 310164307968,
+    "r46i": 89669632,
+    "stage": "after independent restore and scratch release, before publication receipt",
+    "tree": 569553571840
   },
   "evidence_refs": {
     "R44": "2e5e6344290a4f048a3c0719a9e2766695ad4fa8",
@@ -104,10 +105,53 @@
   "parent_closure": "277ea4fc0f919f2313a84ab12a77eb5f29dafe7d",
   "physical_advances": 0,
   "production_authorization": "NOT_AUTHORIZED",
-  "publication": null,
+  "publication": {
+    "authority": "D-R46I",
+    "commit": "4bff386e1afb33befd67a86d966125c4d2486a20",
+    "custody": {
+      "campaign": 310164307968,
+      "r46i": 89669632,
+      "stage": "after independent restore and scratch release, before publication receipt",
+      "tree": 569553571840
+    },
+    "date": "2026-12-20",
+    "export_sha256": "e4ec2bb1069e6d2cc537cc0cac02a45780332d3aa519b18e8538618f009b2cca",
+    "id": "R46I:PUBLISH:1",
+    "parent": "R46I:ADMIN:1",
+    "phase": "R46-I",
+    "physical_advances": 0,
+    "remote": {
+      "counts": {
+        "artifacts": 25,
+        "campaigns": 8,
+        "checkpoints": 149,
+        "cleanup_receipts": 1,
+        "decisions": 3,
+        "documents": 18,
+        "edges": 949,
+        "events": 215,
+        "gates": 15,
+        "holds": 5,
+        "locations": 0,
+        "tests": 14,
+        "tools": 2,
+        "tracked": 51141
+      },
+      "meta": {
+        "head": "4bff386e1afb33befd67a86d966125c4d2486a20",
+        "inventory": null,
+        "no_fts": false,
+        "schema": 1,
+        "scope": "campaign"
+      }
+    },
+    "result": "VERIFIED",
+    "tests": 177,
+    "type": "publication"
+  },
   "repo": "siegmound/ARCANA_WORLD",
   "schema": "ARCANA.continuation/1",
-  "status": "LOCAL_VERIFIED",
+  "status": "REMOTE_VERIFIED",
   "status_by_lineage": {
     "R3": "R3.26 bridge",
     "R4": "R4.34 selector",
