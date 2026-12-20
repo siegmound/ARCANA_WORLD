@@ -20,6 +20,8 @@ jobs:
           lfs: false
       - name: Check Git, SOURCE geometry and historical catalog
         run: python3 experiments/portable_seal/check.py
+      - name: Verify the entire R46-I Git inventory
+        run: python3 experiments/portable_seal/git_inventory.py
       - name: Run isolated storage fixtures
         run: |
           python3 -m venv "$RUNNER_TEMP/qa"

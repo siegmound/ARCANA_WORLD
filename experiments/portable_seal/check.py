@@ -40,5 +40,17 @@ def run():
         print('INDEX_VERIFIED')
 
 
+def verify_viewer():
+    base = 'visualization/exports/VIEW1B_T0_V1/'
+    manifest = json.loads(git('show',BASE+':'+base+'manifest.json'))
+    require(len(manifest['arrays'])==30,'viewer array count')
+    for item in manifest['arrays']:
+        f = item['file']
+        raw = git('show',BASE+':'+base+f['path'])
+        require(len(raw)==f['bytes'] and hashlib.sha256(raw).hexdigest()==f['sha256'],f['path'])
+    print('VIEWER_T0_DEMO_30_PASS')
+
+
 if __name__ == '__main__':
     run()
+    verify_viewer()
