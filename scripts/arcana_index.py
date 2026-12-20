@@ -172,8 +172,10 @@ def validate(db):
                     key=lambda x: x['clock_s'])
     require(len(states) == 149 and states[-1]['checkpoint'] == FINAL and
             states[-1]['clock_s'] == 1047434469304.6006, 'endpoint')
+    parents = set(map(tuple, db.execute("SELECT src,dst FROM edges WHERE kind='parent'")))
     prev, clock = None, -1
     for cp in states:
+        require((cp['checkpoint'], cp['parent_checkpoint']) in parents or prev is None, 'parent graph')
         require(cp['parent_checkpoint'] == prev and cp['clock_s'] > clock and
                 float.fromhex(cp['clock_hex']) == cp['clock_s'], 'lineage')
         modes = {'nominal', 'lower_viscosity', 'upper_viscosity'}
@@ -191,7 +193,7 @@ def snapshot(db, meta, inventory, no_fts):
     CREATE TABLE search_docs(id TEXT PRIMARY KEY,kind,phase,domain,status,locator,fidelity,availability,detail);
     CREATE TABLE edges(src,dst,kind,evidence,admission,PRIMARY KEY(src,dst,kind));
     CREATE TABLE locations(path,device INTEGER,inode INTEGER,logical_size INTEGER,
-        allocated_size INTEGER,mtime_ns INTEGER,hash_status DEFAULT 'NOT_CHECKED');
+        allocated_size INTEGER,mtime_ns INTEGER,artifact_id TEXT,hash_status DEFAULT 'NOT_CHECKED');
     """)
     db.execute('INSERT INTO meta VALUES (?)', (encode(meta),))
     for table in TABLES:
@@ -207,6 +209,8 @@ def snapshot(db, meta, inventory, no_fts):
                    (path, oid, None if size == '-' else int(size), category))
     records(db, meta['head'])
     if inventory:
+        names = {json.loads(v)['filename']: k for k,v in db.execute(
+            "SELECT id,detail FROM artifacts WHERE status='RECEIPT'")}
         with gzip.open(inventory, 'rt') as stream:
             for r in csv.DictReader(stream):
                 path = Path(r['path'])
@@ -217,14 +221,14 @@ def snapshot(db, meta, inventory, no_fts):
                         'ARCANA_WORLD_R46H_DEV', 'ARCANA_WORLD_R44_DEV', 'ARCANA_R45C',
                         'ARCANA_R46H', 'ARCANA_R46I')):
                     continue
-                db.execute("INSERT INTO locations VALUES (?,?,?,?,?,?,'NOT_CHECKED')",
-                           (str(path), r['dev'], r['ino'], r['bytes'], int(r['blocks512'])*512, r['mtime_ns']))
-        db.execute('CREATE INDEX by_path ON locations(path)')
+                db.execute("INSERT INTO locations VALUES (?,?,?,?,?,?,?,'NOT_CHECKED')",
+                           (str(path), r['dev'], r['ino'], r['bytes'], int(r['blocks512'])*512, r['mtime_ns'], names.get(path.name) if len(path.parts)==2 else None))
+        db.execute('CREATE INDEX by_artifact ON locations(artifact_id) WHERE artifact_id IS NOT NULL')
     db.execute("""CREATE VIEW archive_locations AS
         SELECT id, path, device, inode, logical_size, allocated_size, hash_status,
         CASE WHEN path IS NULL THEN 'NOT_CHECKED' ELSE 'INVENTORIED' END AS presence
         FROM artifacts LEFT JOIN locations ON
-        path LIKE '%/' || json_extract(detail,'$.filename') WHERE status='RECEIPT'""")
+        artifact_id=id WHERE status='RECEIPT'""")
     if not no_fts and db.execute("SELECT sqlite_compileoption_used('ENABLE_FTS5')").fetchone()[0]:
         db.execute('CREATE VIRTUAL TABLE keywords USING fts5(title)')
         db.execute("INSERT INTO keywords(rowid,title) SELECT rowid,id||' '||phase||' '||domain||' '||status FROM search_docs")
@@ -293,6 +297,13 @@ def main():
                 require([tuple(x) for x in db.execute(sql)] == expected.execute(sql).fetchall(), table)
             if args.inventory:
                 require(digest(args.inventory) == meta['inventory'], 'inventory')
+                with gzip.open(args.inventory, 'rt') as stream:
+                    if meta['scope'] == 'tree':
+                        rows = iter(db.execute('SELECT path,device,inode,logical_size,allocated_size,mtime_ns FROM locations ORDER BY rowid'))
+                        for r in csv.DictReader(stream):
+                            require(tuple(next(rows)) == (r['path'], int(r['dev']), int(r['ino']),
+                                    int(r['bytes']), int(r['blocks512'])*512, int(r['mtime_ns'])), 'locator')
+                        require(next(rows, None) is None, 'extra path')
         print(encode(dict(meta=meta, counts={t: db.execute(f'SELECT count(*) FROM {t}').fetchone()[0]
                      for t in TABLES + ['tracked', 'locations', 'edges']})))
         return
