@@ -1,0 +1,20 @@
+{
+  "schema": "ARCANA_R45C_MSRS_V2_CANDIDATE",
+  "physical_advances": 0,
+  "original_authority": "2e5e6344290a4f048a3c0719a9e2766695ad4fa8",
+  "final_checkpoint": "r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be",
+  "clock_s": 1047434469304.6006,
+  "mandatory_reference": ["R40 physical_campaign, prestress_volume16 and phase_reference", "R41 vertical.py", "R42 return_kernel.so", "R43-S Python environment and CausalArchive", "R44 receipt, SHA-locked source, history, all contracts, guard audit and binary return_extended.so", "SOURCE original material-coordinate mesh"],
+  "selected_zero_based_indices": [0,1,3,4,24,25,42,43],
+  "test_successor_parent_indices": [0,3,24,42],
+  "modes": ["nominal","lower_viscosity","upper_viscosity"],
+  "abi": "little-endian x86 long double, nmant 63, itemsize 16, 10 value + 6 pad bytes",
+  "raw": ["u","v","basal","prestrain","heat","stress","ledger","clock","restart_envelope","geo/b","geo/sea","geo/mass"],
+  "geo": "Recompute all derived geometry via FiniteColumns. If any numerical bit differs, store entire original geometry. A missing anchor is UNKNOWN.",
+  "block_max": 8388608,
+  "reference": "content digest or depth-one XOR to same checkpoint nominal with matching field, dtype, layout and shape; preserve closure on export",
+  "transaction": "exclusive flock, immutable fsynced manifests, FULL synchronous SQLite blob journal and three-mode common row in one transaction",
+  "retention": "Every protected ID remains available in the original archive. Keep T0, latest, milestones, both sides of changes in topology, ownership, forcing, constitutive law, irreversible events and operator, plus bounded replay anchors. Retain every original ordered acceptance, rejection and event with its actual clock. No interpolated restart.",
+  "future": "UNKNOWN before physical regime qualification. Use native support and a new patch branch with flux, stock, owner and uncertainty transfers for any authorized refinement.",
+  "bounds": {"wall_seconds_per_execution":14400,"RAM_bytes":500000000000,"disk_bytes":500000000000}
+}
