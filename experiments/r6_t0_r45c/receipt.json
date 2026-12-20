@@ -1,0 +1,172 @@
+{
+  "baseline": "2e5e6344290a4f048a3c0719a9e2766695ad4fa8",
+  "cleanup": "CLEANUP_PASS_SCOPED",
+  "codec": "CODEC_PARTIAL",
+  "raw_stress_control": "CODEC_NO_GAIN",
+  "regression_pre_post": [
+    156,
+    156
+  ],
+  "writer_pre_post": [
+    3,
+    3
+  ],
+  "new_tests": 4,
+  "viewer_frames_pre_post": [
+    18,
+    18
+  ],
+  "catalog": 149,
+  "inherited_histories_receipt": 44,
+  "rejections": 8,
+  "eligibility": 163,
+  "geometry_numeric_exceptions": [
+    [
+      0,
+      "nominal"
+    ],
+    [
+      41,
+      "upper_viscosity"
+    ]
+  ],
+  "msrs_v2_indices": [
+    0,
+    1,
+    3,
+    4,
+    24,
+    25,
+    41,
+    42,
+    43
+  ],
+  "numeric_only_indices": [
+    42,
+    43
+  ],
+  "replayed_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      42,
+      43
+    ]
+  ],
+  "numerical_pair": [
+    42,
+    43
+  ],
+  "preserved_negative_checks": [
+    "geometry reconstruction on nominal index 0",
+    "one-addition clock mismatch before first transition"
+  ],
+  "physical_advances": 0,
+  "production_replacement": false,
+  "campaign": "R6_T0_P1R45C_20261220_NEW01",
+  "status": "LOCAL_VERIFIED_REMOTE_PENDING_EXPLICIT_SCOPE",
+  "cleanup_commit": "9f9d064b33b1d72043efc17c0f0b4b85b8f16357",
+  "scientific_commit": "47ccd363da616ec974d95f8cace988d3ff56dad4",
+  "prepared_evidence_commit": "64e3a39e1b8e5576a9d838321f0b0db64e762d85",
+  "archives": {
+    "fair": {
+      "root": "R6_T0_P1R45C_20261220_NEW01",
+      "files": 154,
+      "manifest_sha256": "056a481ea263bf4069d9217ed657cccd20de2d54b962ef5b4f52b02dbca62859",
+      "archive_sha256": "ba67bf2bda5bb90d0df9cf1f12a6176af4714ea0725591ec13677434190eb222",
+      "archive_bytes": 5448984671,
+      "bytes": 5570293598,
+      "exact_inventory_and_every_sha256": true
+    },
+    "github": {
+      "root": "R6_T0_P1R45C_20261220_NEW01",
+      "files": 30,
+      "manifest_sha256": "38aab76dfb4634201e1ea8280892fb39b75afac2ddc28e3c0e167983f50e8557",
+      "archive_sha256": "929ccea01e6cab30c66b65e3cd43ff7bf1e20f842de983af060360e8eac4875e",
+      "archive_bytes": 2306902,
+      "bytes": 9440056,
+      "exact_inventory_and_every_sha256": true
+    }
+  },
+  "staging": {
+    "paths": [
+      "fair-stage",
+      "github-stage",
+      "work/msrs_v2",
+      "work/numerical",
+      "work/heldout41/msrs_v2",
+      "work/tests-pre",
+      "work/tests-post",
+      "work/writer-pre",
+      "work/writer-post",
+      "work/packtests",
+      "work/packtests2",
+      "work/mpl"
+    ],
+    "before": 16634019840,
+    "after": 11173851136,
+    "freed": 5460168704,
+    "survivors": [
+      "r45c-fair.tar.zst",
+      "fair-restore",
+      "github-restore",
+      "r45c-github.tar.zst"
+    ]
+  },
+  "cleanup_metrics": {
+    "status": "CLEANUP_PASS_SCOPED",
+    "before": 403550236672,
+    "after": 393326727168,
+    "released": 10223509504,
+    "retained": "FAIR archives and independent fresh restores, runtime, original logs, viewer roots, Git/LFS",
+    "categories": {
+      "DUPLICATE_VERIFIED": 18,
+      "DELETE_TEMPORARY": 17,
+      "REBUILDABLE_CACHE": 1
+    },
+    "entries": 60658,
+    "receipts": {
+      "reviewed.json": "41e722ba63d209656bed6fdb34d5a1736a0cb5b13c470e02fdcfe5c88f45f30b",
+      "release.jsonl": "23238d7bbb61ef63f8ef9cd9234709d03f54a5535fcf73d5bb57d983d8a391fc",
+      "custody_inventory.csv": "c72d1640f81c68f93794bfeeb48749cd0215dc410ccfd4f8681dba9d4e74e17e",
+      "post_cleanup.csv": "8b8922fb5b75fe79fcc985db36b14e9249250c28c1e9e1f9c3cb992dca89e95f",
+      "snapshot.json": "86cae16e36432fd0c0c8b7b238c1a4bc972fa8ecedc4f77c4f60586c7883cea4",
+      "allocated_before.csv": "5d6acffae9f9887afa4963e1a45ba9a4a457fe153bba5345c96fb0c48fdce8a5",
+      "isolate.py": "929db0d42474b4263f319b25d097877becc4c96428df7740ca474ca858e3810f",
+      "release.py": "80360386d67752527e86691297bce5796b418241fe4c8451879f70c6b3eb1e56"
+    },
+    "release_manifest_files_including_manifests": 31372
+  },
+  "sampled_peak": {
+    "rss": 59512508416,
+    "pss": 36249186304,
+    "r45": 16634019840
+  },
+  "native_restore_instances": 33,
+  "scope": "R40 initial and continuation through R45-C, active worktree and two viewers, unrelated legacy and shared installations excluded",
+  "measured_before_closure_bytes": 404500680704,
+  "storage_capacity_scenarios": {
+    "100ka": "CENTRAL_CONDITIONAL",
+    "1Ma": "LEAN_CONDITIONAL",
+    "21Ma": "BLOCKED",
+    "210Ma": "BLOCKED"
+  },
+  "final_checkpoint": "r6checkpoint_ad7337d039d61a10f3bf31901e5e0a091521454648da8a0d9a12d8d76eea80be",
+  "clock_s": 1047434469304.6006,
+  "history_id": "r6hist_19ed2b3a3f9664f52892004dd23c5503577909d0f55010873c0695cc359b84c3",
+  "branch_id": "r6branch_ccc26bafa2cdefd31efb62e8385a4723b157b890aab889f52873f45fc6c3a6a1",
+  "CANON_R_G_SCOPE": "PASS",
+  "T0-R-D": "CLOSED_1_OF_8",
+  "WORLD_HISTORY_advances": 0,
+  "M01": 0
+}
