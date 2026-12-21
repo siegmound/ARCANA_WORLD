@@ -1,0 +1,3 @@
+# Confronti dinamici
+
+Dopo un controllo preliminare della fattibilità del raccordo sul riferimento γ=1, prima delle evoluzioni si fissano due bersagli, γ di riferimento 1 e 8, w=0,8 e coefficiente di momento 0,95. Non si scarta nessuna radice rilevata in [0,35,1,6]. Griglie 320 e 640. Si riprendono soglia e prefisso di 316. Si segnala separatamente un raggio già insufficiente al tempo zero. La verifica riguarda il cono Z=1,30. Massa e integrale del momento radiale vanno confrontati al bordo del cono iniziale, senza includere la parete esterna. Non si interpreta il coefficiente del momento come velocità fisica. Il test statico usa il modello di 307 a γ=1 e 8, dati centrali 0, 0,6, 0,9, 0,99, 1, 1,01, arresto prudenziale a f=0,02 o r=2.

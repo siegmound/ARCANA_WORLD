@@ -1,0 +1,3 @@
+# Criteri della v0.3.90
+
+Si riutilizzano gli eventi della v0.3.89 e gli stati della v0.3.88. Nessun nuovo fit. Si valuta lo stress 5D di Q sulle superfici temporali di x, φ, X e sul piano centrale. Condizioni necessarie locali di pura tensione tangente sono ρ+pΩ=0 e pL−pΩ=0. Si controllano anche flussi. Per φ si verifica la forza richiesta per seguire un livello in moto e la possibilità di selezionare un minimo mediante una risposta esclusivamente lineare. La sonda di forza non costituisce un nuovo campo evoluto. Sulla superficie fissa si misura il limite di spessore nullo con densità regolare. La mancanza di una legge per w_M non viene colmata con una funzione scelta per produrre una brana.

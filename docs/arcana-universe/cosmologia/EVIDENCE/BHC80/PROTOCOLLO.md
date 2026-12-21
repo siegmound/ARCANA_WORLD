@@ -1,0 +1,3 @@
+# Prima delle evoluzioni
+
+In unità del 307, confronto 5D e controllo 6D a uguale raggio de Sitter. γ=1,8. Griglie 320 e 640. Parete flow del 316, w=0,8 e v=0,95, cono Z=1,30. Aggiungere momenti trasversi uniformi di norma 0,10 o 0,25 lungo y, φ, a o a componenti uguali. Confrontare direzioni a parità di energia e flusso puntuali. Confrontare separatamente il riferimento senza eccitazione. Ripetere l'impulso wide con uguale norma del momento iniziale distribuita lungo x oppure sui quattro campi. Controlli piatto e de Sitter. Vincoli e soglia del 316. Registrare intervallo di prima perdita e segni delle espansioni. Nessuna inferenza di stabilità da serie interrotte. Confronto 6D esplorativo, senza modifica di Level 1.

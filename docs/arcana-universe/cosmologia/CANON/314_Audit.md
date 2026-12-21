@@ -1,0 +1,13 @@
+# 314 — Decisione e riproducibilità
+
+**v0.3.77 · CANDIDATE. Stabilizzazione non dimostrata.** Il ramo scalare minimale resta utilizzabile per un centro locale. Non si autorizza un universo discendente. Restano invariati 00–311, le regole del capitolo 273 e le soglie di riapertura di 282.
+
+42 configurazioni includono 14 impulsi, 22 semi contraenti, 4 controlli espandenti e 2 soluzioni esatte. 168 esecuzioni su griglie 80, 160, 320 e adattiva 80→320, più sei a 640 e 36 coni di prosecuzione (6 estensioni, 2 configurazioni già incluse, 3 risoluzioni). Totale 210 integrazioni, non 210 modelli indipendenti. Il ramo adattivo raffina in 40 dei 42 casi prima del termine accettato. I risultati principali provengono dalle griglie fisse per evitare di confondere interpolazione e convergenza.
+
+Le soluzioni di controllo sono Minkowski e de Sitter contraente con r=z/(1+t), τ=log(1+t), x=1 per de Sitter. report.py controlla i riferimenti e l'assenza di regioni anti-intrappolate campionate nei casi non espandenti. Il confronto con 309 è indicativo per le diverse sezioni. Il picco centrale wide0 a 640 vale 0,84913 contro 0,84844 del solutore PG a 480.
+
+Il codice arresta su tempo limite, energia sopra 100, valore assoluto di s sopra 2,5, errore assiale sopra 0,01 o residuo di massa sopra 0,03. I coni hanno anche un limite di estensione. Il riepilogo usa solo il prefisso campionato prima che un residuo nullo, assiale o di massa raggiunga 0,01 o che energia o valore assoluto di s raggiungano i rispettivi limiti. Una riga terminale grezza può essere inaffidabile e non va usata come prova. Queste tolleranze numeriche non rappresentano il cutoff fisico. I massimi memorizzati includono i passi intermedi fino all'ultimo campione ammesso. Se la sonda z=1 è fuori dal dominio i suoi zeri sono segnaposto.
+
+La soglia fissa non prova un decadimento né l'assenza di stati metastabili più piccoli. I test non coprono tutte le fasi dei mediatori, y dinamico, stabilizzazione gravitazionale, backreaction della brana o effetti quantistici. Nessuna caratterizzazione tardiva della mass inflation è possibile dai soli campioni a z=1 o dalla crescita della densità. Mancano una ricostruzione dei raggi a lungo tempo, stabilità rispetto al cutoff e una prova di raccordo. Non è stato eseguito un audit degli spell.
+
+Per discriminare un sostegno reale dal semplice moto iniziale della parete, confrontare profili con uguale massa e uguale flusso radiale iniziale, includendo eccitazioni di campo oltre alle velocità. Usare misure distinte di energia, volume e durata. Monitorare la massa su raggi nulli identificati dai dati iniziali. Non inferire nuove leggi da un'estensione insufficiente del dominio numerico.
